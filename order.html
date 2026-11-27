@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلب كتب سلسلة اليقين في الرياضيات: الدفع عند الاستلام</title>
+<meta name="description" content="كتب «سلسلة اليقين في الرياضيات» للسنوات الأربع من التعليم المتوسط: اطلبها في دقيقة، والدفع عند الاستلام في 58 ولاية.">
+<meta property="og:title" content="اطلب كتب سلسلة اليقين في الرياضيات: الدفع عند الاستلام">
+<meta property="og:description" content="كتب «سلسلة اليقين في الرياضيات» للسنوات الأربع من التعليم المتوسط: اطلبها في دقيقة، والدفع عند الاستلام في 58 ولاية.">
+<meta property="og:image" content="https://sidougf.github.io/img/feature.jpg">
+<meta name="theme-color" content="#5B21B6">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.ohero{background:linear-gradient(160deg,var(--violet) 0%,var(--violet2) 55%,var(--sky) 100%);color:#fff;padding:22px 0 34px}
+.ohero h1{font-size:38px;margin:14px 0 6px}
+.ohero .lead{font-size:20px;margin:0}
+.trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.trust span{background:#ffffff26;border:1px solid #ffffff55;border-radius:999px;padding:4px 14px;font-size:17px}
+.olayout{display:grid;grid-template-columns:1fr 330px;gap:22px;align-items:start;margin:26px auto 40px}
+.ostep{background:#fff;border-radius:22px;padding:18px;box-shadow:0 6px 18px #5B21B61a;margin-bottom:18px}
+.ostep h2{font-size:24px;margin:0 0 4px;text-align:right}
+.ostep .hint{color:var(--muted);font-size:16px;margin:0 0 12px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:700;margin-left:8px}
+.lvls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.lvls button{font:inherit;font-size:16px;border:2px solid #DDD6FE;background:#F5F3FF;color:var(--violet);border-radius:999px;padding:4px 14px;cursor:pointer}
+.lvls button:hover{border-color:var(--violet2)}
+.obooks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ob{border:2px solid #EDE9FE;border-radius:16px;padding:8px;text-align:center;transition:border-color .15s,box-shadow .15s}
+.ob.on{border-color:var(--violet2);box-shadow:0 0 0 3px #7C3AED22}
+.ob img{width:100%;aspect-ratio:210/297;object-fit:cover;border-radius:8px;background:#EDE9FE}
+.ob b{display:block;font-size:15px;line-height:1.4;margin-top:6px;min-height:42px}
+.ob span{display:block;font-size:14px;color:var(--muted)}
+.ob .pr{color:var(--violet);font-weight:700}
+.qty{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:6px}
+.qty button{width:34px;height:34px;border-radius:10px;border:0;background:#EDE9FE;color:var(--violet);font:700 22px/1 Amiri,serif;cursor:pointer}
+.qty output{min-width:26px;font-weight:700;font-size:19px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fields .full{grid-column:1/-1}
+label.f{display:block;font-weight:700;font-size:17px}
+label.f small{font-weight:400;color:var(--muted)}
+.f input,.f select,.f textarea{display:block;width:100%;margin-top:4px;font:inherit;font-size:18px;padding:9px 12px;border:2px solid #DDD6FE;border-radius:12px;background:#fff;color:var(--ink)}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--violet2)}
+.f .err{display:none;color:#B42318;font-size:15px;font-weight:400}
+.f.bad input,.f.bad select{border-color:#B42318}
+.f.bad .err{display:block}
+.tel{direction:ltr;text-align:right}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choice label{border:2px solid #DDD6FE;border-radius:14px;padding:10px 12px;cursor:pointer;display:flex;gap:8px;align-items:flex-start;font-size:17px}
+.choice label:has(input:checked){border-color:var(--violet2);background:#F5F3FF}
+.choice input{margin-top:7px;accent-color:var(--violet2)}
+.choice small{display:block;color:var(--muted);font-size:15px}
+.sum{position:sticky;top:14px;background:#fff;border-radius:22px;padding:18px;box-shadow:0 6px 18px #5B21B61a}
+.sum h2{font-size:22px;margin:0 0 8px;text-align:right}
+.sum ul{list-style:none;margin:0;padding:0;font-size:16px}
+.sum li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed #EDE9FE;padding:5px 0}
+.sum .empty{color:var(--muted)}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:19px;margin-top:10px}
+.sum .btn{width:100%;justify-content:center;margin-top:14px}
+.sum .msg{font-size:15px;margin-top:8px;color:#B42318;min-height:1em}
+.cod{background:#FEF3C7;border-radius:14px;padding:8px 12px;font-size:15px;margin-top:12px}
+.done{display:none;max-width:720px;margin:30px auto 50px;background:#fff;border-radius:24px;padding:26px;box-shadow:0 8px 24px #5B21B622;text-align:center}
+.done h2{margin-top:6px}
+.done .big{font-size:56px;line-height:1}
+.done pre{text-align:right;white-space:pre-wrap;background:#F5F3FF;border-radius:14px;padding:12px;font:inherit;font-size:16px;direction:rtl}
+.done .btns{justify-content:center;margin-top:12px}
+.oid{direction:ltr;unicode-bidi:isolate;font-weight:700;color:var(--violet)}
+.bdi{unicode-bidi:isolate}
+.mbar{display:none}
+@media (max-width:860px){.mbar{display:flex;position:fixed;inset:auto 0 0 0;z-index:9;background:#fff;box-shadow:0 -6px 18px #1E1B4B22;padding:8px 16px;align-items:center;justify-content:space-between;gap:10px;font-size:17px}.mbar .btn{padding:9px 16px;font-size:18px}body{padding-bottom:70px}}
+@media (max-width:860px){.olayout{grid-template-columns:1fr}.sum{position:static}.obooks{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.fields,.choice{grid-template-columns:1fr}.ohero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header class="ohero"><div class="wrap">
+<a class="brand" href="./" style="color:#fff;text-decoration:none"><img src="img/icon-128.png" alt="">الجامع - Aljami</a>
+<h1>اطلب كتب «سلسلة اليقين في الرياضيات»</h1>
+<p class="lead">املأ الاستمارة في دقيقة: نتّصل بك لتأكيد الطلب، وتدفع عند الاستلام.</p>
+<div class="trust"><span>💵 الدفع عند الاستلام</span><span>🚚 التوصيل إلى 58 ولاية</span><span>📞 تأكيد هاتفي قبل الإرسال</span><span>📘 من السنة الأولى إلى الرابعة متوسط</span></div>
+</div></header>
+<main class="wrap">
+<form id="of" novalidate>
+<div class="olayout"><div>
+<section class="ostep"><h2><span class="num">1</span>اختر الكتب</h2>
+<p class="hint">لكل سنة كتابان: «الجامع في الرياضيات»، و«الوضعيات الإدماجية والفروض والاختبارات». اختر الكمية بالزرّين + و−.</p>
+<div class="lvls"><button type="button" data-pack="1am">+ كتابا السنة الأولى</button><button type="button" data-pack="2am">+ كتابا السنة الثانية</button><button type="button" data-pack="3am">+ كتابا السنة الثالثة</button><button type="button" data-pack="4am">+ كتابا السنة الرابعة</button><button type="button" data-pack="all">+ السلسلة كاملة (8 كتب)</button></div>
+<div class="obooks"><div class="ob" data-id="aljami-1am"><img src="img/aljami-1am.webp" alt="الجامع في الرياضيات، السنة الأولى متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الأولى متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-1am"><img src="img/wadiyat-1am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الأولى متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الأولى متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="aljami-2am"><img src="img/aljami-2am.webp" alt="الجامع في الرياضيات، السنة الثانية متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الثانية متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-2am"><img src="img/wadiyat-2am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الثانية متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الثانية متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="aljami-3am"><img src="img/aljami-3am.webp" alt="الجامع في الرياضيات، السنة الثالثة متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الثالثة متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-3am"><img src="img/wadiyat-3am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الثالثة متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الثالثة متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="aljami-4am"><img src="img/aljami-4am.webp" alt="الجامع في الرياضيات، السنة الرابعة متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الرابعة متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-4am"><img src="img/wadiyat-4am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الرابعة متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الرابعة متوسط</span><span class="pr">السعر عند التأكيد</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div></div></section>
+<section class="ostep"><h2><span class="num">2</span>معلوماتك</h2>
+<p class="hint">نستعمل هذه المعلومات لتأكيد الطلب وتوصيله فقط.</p>
+<div class="fields">
+<label class="f full">الاسم واللقب<input name="name" autocomplete="name" maxlength="60" required><span class="err">اكتب الاسم واللقب.</span></label>
+<label class="f">رقم الهاتف<input name="phone" class="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="0555 12 34 56" maxlength="20" required><span class="err">رقم جزائري من 10 أرقام يبدأ بـ 05 أو 06 أو 07.</span></label>
+<label class="f">رقم هاتف ثانٍ <small>(اختياري)</small><input name="phone2" class="tel" type="tel" inputmode="tel" maxlength="20"><span class="err">رقم غير صحيح.</span></label>
+<label class="f">الولاية<select name="wilaya" required><option value="">اختر ولايتك</option><option value="01 أدرار">01 - أدرار</option><option value="02 الشلف">02 - الشلف</option><option value="03 الأغواط">03 - الأغواط</option><option value="04 أم البواقي">04 - أم البواقي</option><option value="05 باتنة">05 - باتنة</option><option value="06 بجاية">06 - بجاية</option><option value="07 بسكرة">07 - بسكرة</option><option value="08 بشار">08 - بشار</option><option value="09 البليدة">09 - البليدة</option><option value="10 البويرة">10 - البويرة</option><option value="11 تمنراست">11 - تمنراست</option><option value="12 تبسة">12 - تبسة</option><option value="13 تلمسان">13 - تلمسان</option><option value="14 تيارت">14 - تيارت</option><option value="15 تيزي وزو">15 - تيزي وزو</option><option value="16 الجزائر">16 - الجزائر</option><option value="17 الجلفة">17 - الجلفة</option><option value="18 جيجل">18 - جيجل</option><option value="19 سطيف">19 - سطيف</option><option value="20 سعيدة">20 - سعيدة</option><option value="21 سكيكدة">21 - سكيكدة</option><option value="22 سيدي بلعباس">22 - سيدي بلعباس</option><option value="23 عنابة">23 - عنابة</option><option value="24 قالمة">24 - قالمة</option><option value="25 قسنطينة">25 - قسنطينة</option><option value="26 المدية">26 - المدية</option><option value="27 مستغانم">27 - مستغانم</option><option value="28 المسيلة">28 - المسيلة</option><option value="29 معسكر">29 - معسكر</option><option value="30 ورقلة">30 - ورقلة</option><option value="31 وهران">31 - وهران</option><option value="32 البيض">32 - البيض</option><option value="33 إليزي">33 - إليزي</option><option value="34 برج بوعريريج">34 - برج بوعريريج</option><option value="35 بومرداس">35 - بومرداس</option><option value="36 الطارف">36 - الطارف</option><option value="37 تندوف">37 - تندوف</option><option value="38 تيسمسيلت">38 - تيسمسيلت</option><option value="39 الوادي">39 - الوادي</option><option value="40 خنشلة">40 - خنشلة</option><option value="41 سوق أهراس">41 - سوق أهراس</option><option value="42 تيبازة">42 - تيبازة</option><option value="43 ميلة">43 - ميلة</option><option value="44 عين الدفلى">44 - عين الدفلى</option><option value="45 النعامة">45 - النعامة</option><option value="46 عين تموشنت">46 - عين تموشنت</option><option value="47 غرداية">47 - غرداية</option><option value="48 غليزان">48 - غليزان</option><option value="49 تيميمون">49 - تيميمون</option><option value="50 برج باجي مختار">50 - برج باجي مختار</option><option value="51 أولاد جلال">51 - أولاد جلال</option><option value="52 بني عباس">52 - بني عباس</option><option value="53 عين صالح">53 - عين صالح</option><option value="54 عين قزام">54 - عين قزام</option><option value="55 تقرت">55 - تقرت</option><option value="56 جانت">56 - جانت</option><option value="57 المغير">57 - المغير</option><option value="58 المنيعة">58 - المنيعة</option></select><span class="err">اختر الولاية.</span></label>
+<label class="f">البلدية<input name="commune" maxlength="60" required><span class="err">اكتب البلدية.</span></label>
+<label class="f full">العنوان <small>(الحيّ، الشارع، رقم المنزل أو علامة قريبة)</small><input name="address" autocomplete="street-address" maxlength="160"><span class="err">اكتب العنوان للتوصيل إلى المنزل.</span></label>
+</div></section>
+<section class="ostep"><h2><span class="num">3</span>طريقة التوصيل</h2>
+<div class="choice">
+<label><input type="radio" name="delivery" value="home" checked><span>إلى المنزل<small>التوصيل: يُحدَّد عند التأكيد</small></span></label>
+<label><input type="radio" name="delivery" value="desk"><span>إلى مكتب شركة التوصيل في ولايتك<small>التوصيل: يُحدَّد عند التأكيد</small></span></label>
+</div>
+<div class="fields" style="margin-top:12px">
+<label class="f">أنا<select name="who"><option>وليّ أمر</option><option>أستاذ</option><option>تلميذ</option><option>مكتبة أو مؤسسة</option></select></label>
+<label class="f">من نصحك بالكتب؟ <small>(اختياري)</small><input name="by" maxlength="60"></label>
+<label class="f full">ملاحظة <small>(اختياري: وقت مناسب للاتصال، طلب خاصّ…)</small><textarea name="note" rows="2" maxlength="300"></textarea></label>
+</div></section>
+</div>
+<aside class="sum" aria-live="polite"><h2>ملخّص الطلب</h2>
+<ul id="lines"><li class="empty">لم تختر أيّ كتاب بعد.</li></ul>
+<div class="tot"><span>عدد الكتب</span><span id="count">0</span></div>
+<div class="tot" id="totrow"><span>المجموع</span><span id="total">—</span></div>
+<button class="btn gold" type="submit" id="send">✓ أكّد الطلب</button>
+<div class="msg" id="msg"></div>
+<div class="cod">💵 لا تدفع شيئاً الآن: الدفع نقداً عند استلام الكتب.</div>
+</aside></div>
+<div class="mbar" id="mbar"><span>الكتب: <b id="mcount">0</b> · <span id="mtotal">اختر كتبك</span></span><button class="btn gold" type="submit">✓ أكّد الطلب</button></div>
+</form>
+<section class="done" id="done"><div class="big">✅</div>
+<h2 id="dtitle">وصل طلبك</h2>
+<p id="dtext"></p>
+<p>رقم الطلب: <span class="oid" id="oid"></span></p>
+<pre id="otext"></pre>
+<div class="btns" id="dbtns"></div>
+<p><a href="./">← العودة إلى الصفحة الرئيسية</a></p>
+</section>
+</main>
+<footer><div class="wrap"><p>إعداد الأستاذ قفاف سيدأحمد، مؤلّف سلسلة «اليقين في الرياضيات». جميع الحقوق محفوظة.</p>
+<p><a href="privacy.html">سياسة الخصوصية</a></p></div></footer>
+<script>
+const C = {"endpoint": "", "prices": {"aljami": 0, "wadiyat": 0}, "delivery": {"home": 0, "desk": 0}, "facebook": "https://www.facebook.com/profile.php?id=61594746641087", "whatsapp": "", "books": [{"id": "aljami-1am", "title": "الجامع في الرياضيات", "level": "السنة الأولى متوسط", "kind": "aljami"}, {"id": "wadiyat-1am", "title": "الوضعيات الإدماجية والفروض والاختبارات", "level": "السنة الأولى متوسط", "kind": "wadiyat"}, {"id": "aljami-2am", "title": "الجامع في الرياضيات", "level": "السنة الثانية متوسط", "kind": "aljami"}, {"id": "wadiyat-2am", "title": "الوضعيات الإدماجية والفروض والاختبارات", "level": "السنة الثانية متوسط", "kind": "wadiyat"}, {"id": "aljami-3am", "title": "الجامع في الرياضيات", "level": "السنة الثالثة متوسط", "kind": "aljami"}, {"id": "wadiyat-3am", "title": "الوضعيات الإدماجية والفروض والاختبارات", "level": "السنة الثالثة متوسط", "kind": "wadiyat"}, {"id": "aljami-4am", "title": "الجامع في الرياضيات", "level": "السنة الرابعة متوسط", "kind": "aljami"}, {"id": "wadiyat-4am", "title": "الوضعيات الإدماجية والفروض والاختبارات", "level": "السنة الرابعة متوسط", "kind": "wadiyat"}]};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const Q = {}; C.books.forEach(b => Q[b.id] = 0);
+const fmt = n => n.toLocaleString('fr-FR').replace(/ | /g, ' ') + ' دج';
+const book = id => C.books.find(b => b.id === id);
+function setQ(id, n) {
+  Q[id] = Math.max(0, Math.min(99, n));
+  const el = $(`.ob[data-id="${id}"]`); el.querySelector('output').textContent = Q[id]; el.classList.toggle('on', Q[id] > 0);
+  render(); save();
+}
+$$('.ob').forEach(el => el.addEventListener('click', e => {
+  const d = e.target.closest('button'); const id = el.dataset.id;
+  if (d) setQ(id, Q[id] + +d.dataset.d); else if (!Q[id]) setQ(id, 1);
+}));
+$$('[data-pack]').forEach(b => b.addEventListener('click', () => {
+  C.books.filter(x => b.dataset.pack === 'all' || x.id.endsWith(b.dataset.pack)).forEach(x => setQ(x.id, Q[x.id] + 1));
+}));
+function items() { return C.books.filter(b => Q[b.id] > 0).map(b => ({ id: b.id, title: b.title, level: b.level, qty: Q[b.id], price: C.prices[b.kind] || 0 })); }
+function money() {
+  const it = items(), dv = document.querySelector('[name=delivery]:checked').value;
+  const known = it.every(x => x.price > 0), sub = it.reduce((a, x) => a + x.price * x.qty, 0), ship = C.delivery[dv] || 0;
+  return { known, sub, ship, total: known && ship ? sub + ship : 0 };
+}
+function render() {
+  const it = items(), m = money();
+  $('#lines').innerHTML = it.length ? it.map(x => `<li><span>${x.qty} × ${x.title} <small class="bdi">(${x.level})</small></span><span>${x.price ? fmt(x.price * x.qty) : ''}</span></li>`).join('')
+    : '<li class="empty">لم تختر أيّ كتاب بعد.</li>';
+  const n = it.reduce((a, x) => a + x.qty, 0); $('#count').textContent = n; $('#mcount').textContent = n;
+  $('#mtotal').textContent = !n ? 'اختر كتبك' : m.total ? fmt(m.total) : 'الدفع عند الاستلام';
+  $('#total').textContent = !it.length ? '—' : m.total ? fmt(m.total) : m.known ? fmt(m.sub) + ' + التوصيل' : 'يُؤكَّد هاتفياً';
+}
+$$('[name=delivery]').forEach(r => r.addEventListener('change', () => { render(); save(); }));
+const F = $('#of'), v = n => F.elements[n].value.trim();
+const norm = p => p.replace(/[\s.\-]/g, '').replace(/^(\+|00)213/, '0');
+const okPhone = p => /^0[567]\d{8}$/.test(norm(p));
+const ltr = s => '\u2066' + s + '\u2069';   // رقم يُقرأ من اليسار داخل نصّ عربي (لا مجموعات مقلوبة)
+function check() {
+  const bad = [];
+  const mark = (n, b) => { F.elements[n].closest('.f').classList.toggle('bad', b); if (b) bad.push(n); };
+  mark('name', v('name').length < 3);
+  mark('phone', !okPhone(v('phone')));
+  mark('phone2', !!v('phone2') && !okPhone(v('phone2')));
+  mark('wilaya', !v('wilaya'));
+  mark('commune', v('commune').length < 2);
+  mark('address', document.querySelector('[name=delivery]:checked').value === 'home' && v('address').length < 4);
+  return bad;
+}
+F.addEventListener('input', e => { const f = e.target.closest('.f'); if (f && f.classList.contains('bad')) check(); save(); });
+function text(o) {
+  const L = ['طلب كتب «سلسلة اليقين في الرياضيات»', 'رقم الطلب: ' + o.id, ''];
+  o.items.forEach(x => L.push(`• ${x.qty} × ${x.title} (${x.level})`));
+  L.push('', 'الاسم: ' + o.name, 'الهاتف: ' + ltr(o.phone) + (o.phone2 ? ' / ' + ltr(o.phone2) : ''), 'الولاية: ' + o.wilaya, 'البلدية: ' + o.commune);
+  L.push('التوصيل: ' + (o.delivery === 'home' ? 'إلى المنزل: ' + o.address : 'إلى مكتب شركة التوصيل' + (o.address ? ' (' + o.address + ')' : '')));
+  if (o.total) L.push('المجموع: ' + fmt(o.total));
+  if (o.by) L.push('نصحه: ' + o.by);
+  if (o.note) L.push('ملاحظة: ' + o.note);
+  L.push('الدفع عند الاستلام.');
+  return L.join('\n');
+}
+F.addEventListener('submit', async e => {
+  e.preventDefault();
+  const msg = $('#msg'), it = items();
+  if (!it.length) { msg.textContent = 'اختر كتاباً واحداً على الأقلّ.'; $('.obooks').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+  const bad = check();
+  if (bad.length) { msg.textContent = 'أكمل الخانات المعلَّمة بالأحمر.'; F.elements[bad[0]].focus(); return; }
+  msg.textContent = '';
+  const m = money();
+  const o = { id: 'Y' + Date.now().toString(36).toUpperCase().slice(-6), date: new Date().toISOString(), items: it,
+    name: v('name'), phone: norm(v('phone')), phone2: v('phone2') ? norm(v('phone2')) : '', wilaya: v('wilaya'), commune: v('commune'), address: v('address'),
+    delivery: document.querySelector('[name=delivery]:checked').value, who: v('who'), by: v('by'), note: v('note'),
+    subtotal: m.known ? m.sub : 0, shipping: m.ship, total: m.total, page: location.href };
+  const btn = $('#send'); btn.disabled = true; btn.textContent = 'يُرسَل الطلب…';
+  let sent = false;
+  if (C.endpoint) {
+    try { await fetch(C.endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(o) }); sent = true; }
+    catch (err) { sent = false; }
+  }
+  btn.disabled = false; btn.textContent = '✓ أكّد الطلب';
+  done(o, sent);
+});
+function done(o, sent) {
+  const t = text(o);
+  $('#oid').textContent = o.id; $('#otext').textContent = t;
+  const b = [];
+  if (sent) {
+    $('#dtitle').textContent = 'وصل طلبك، شكراً لك!';
+    $('#dtext').textContent = 'سنتّصل بك على الرقم ' + ltr(o.phone) + ' لتأكيد الطلب قبل إرساله. احتفظ برقم الطلب.';
+  } else {
+    $('#dtitle').textContent = 'طلبك جاهز: بقيت خطوة واحدة';
+    $('#dtext').textContent = 'أرسل هذا الملخّص إلينا لنؤكّد طلبك هاتفياً: انسخه، ثم الصقه في رسالة.';
+    if (C.whatsapp) b.push(`<a class="btn gold" href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent(t)}" target="_blank" rel="noopener">أرسله عبر واتساب</a>`);
+    if (C.facebook) b.push(`<a class="btn gold" href="${C.facebook}" target="_blank" rel="noopener">أرسله عبر فيسبوك</a>`);
+  }
+  b.unshift('<button class="btn white" type="button" id="copy" style="border:2px solid #DDD6FE">📋 انسخ الطلب</button>');
+  $('#dbtns').innerHTML = b.join('');
+  $('#copy').onclick = async () => { try { await navigator.clipboard.writeText(t); $('#copy').textContent = '✓ نُسخ'; } catch (e) { const r = document.createRange(); r.selectNodeContents($('#otext')); getSelection().removeAllRanges(); getSelection().addRange(r); } };
+  F.style.display = 'none'; $('#mbar').style.display = 'none'; document.body.style.paddingBottom = '0'; $('#done').style.display = 'block'; scrollTo({ top: 0, behavior: 'smooth' });
+  try { localStorage.removeItem('yaqinOrder'); localStorage.setItem('yaqinLastOrder', JSON.stringify(o)); } catch (e) {}
+}
+// مسودّة على هذا الجهاز فقط (إن أغلق الزبون الصفحة قبل الإرسال)
+function save() { try { localStorage.setItem('yaqinOrder', JSON.stringify({ q: Q, f: Object.fromEntries(['name', 'phone', 'phone2', 'wilaya', 'commune', 'address', 'who', 'by', 'note'].map(n => [n, F.elements[n].value])), d: document.querySelector('[name=delivery]:checked').value })); } catch (e) {} }
+(function load() {
+  let s = null; try { s = JSON.parse(localStorage.getItem('yaqinOrder') || 'null'); } catch (e) {}
+  const pre = new URLSearchParams(location.search).get('b');
+  if (s) { Object.entries(s.f || {}).forEach(([n, x]) => { if (F.elements[n]) F.elements[n].value = x; }); const r = document.querySelector(`[name=delivery][value="${s.d}"]`); if (r) r.checked = true; }
+  C.books.forEach(b => { const n = s && s.q ? +s.q[b.id] || 0 : 0; if (n) { Q[b.id] = n; } });
+  if (pre) pre.split(',').forEach(id => { if (id in Q && !Q[id]) Q[id] = 1; });
+  C.books.forEach(b => { const el = $(`.ob[data-id="${b.id}"]`); el.querySelector('output').textContent = Q[b.id]; el.classList.toggle('on', Q[b.id] > 0); });
+  render();
+})();
+</script>
+
+</body>
+</html>

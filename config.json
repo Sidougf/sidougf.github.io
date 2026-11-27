@@ -12,9 +12,11 @@
     "reportEmail": ""
   },
   "contact": {
+    "facebook": "https://www.facebook.com/profile.php?id=61594746641087",
+    "community": "https://chat.whatsapp.com/CC9zsnhMNUD7w5JpiYIcJO",
     "whatsapp": "",
     "email": "",
-    "orderUrl": ""
+    "orderUrl": "https://sidougf.github.io/order.html"
   },
   "sponsors": [],
   "competition": null,
@@ -31,5 +33,6 @@
     "enabled": true,
     "contact": ""
   },
+  "offline_daily": 15,
   "bem_date": "2027-06-01"
 }
