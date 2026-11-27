@@ -69,24 +69,86 @@ label.f small{font-weight:400;color:var(--muted)}
 .bdi{unicode-bidi:isolate}
 .mbar{display:none}
 @media (max-width:860px){.mbar{display:flex;position:fixed;inset:auto 0 0 0;z-index:9;background:#fff;box-shadow:0 -6px 18px #1E1B4B22;padding:8px 16px;align-items:center;justify-content:space-between;gap:10px;font-size:17px}.mbar .btn{padding:9px 16px;font-size:18px}body{padding-bottom:70px}}
+.ogrid{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:center}
+.hbooks{position:relative;height:300px}
+.hbooks img{position:absolute;width:160px;border-radius:10px;box-shadow:0 14px 30px #0006}
+.hbooks img:nth-child(1){right:0;top:20px;transform:rotate(6deg)}
+.hbooks img:nth-child(2){right:90px;top:0;transform:rotate(-4deg);z-index:2}
+.hbooks img:nth-child(3){right:180px;top:30px;transform:rotate(-10deg)}
+.ohero .btns{margin-top:16px}
+.msec{background:#fff;border-radius:22px;padding:20px;box-shadow:0 6px 18px #5B21B61a;margin:22px 0}
+.msec h2{font-size:28px;margin:0 0 12px;text-align:center}
+.center{text-align:center}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.why div{background:#F5F3FF;border-radius:16px;padding:12px}
+.why span{font-size:30px}
+.why b{display:block;font-size:19px}
+.why p{margin:4px 0 0;font-size:16px;color:var(--muted)}
+.three3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 6px;text-align:center;font-size:28px}
+.three3 div{border:2px dashed #C4B5FD;border-radius:16px;padding:8px}
+.three3 b{display:block;font-size:18px}
+.three3 small{display:block;font-size:14px;color:var(--muted)}
+.offers{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.offer{border:2px solid #EDE9FE;border-radius:18px;padding:12px 10px;text-align:center;display:flex;flex-direction:column;gap:4px;align-items:center}
+.offer.star{border-color:var(--gold);background:#FFFBEB}
+.offer b{font-size:18px}
+.offer .old{text-decoration:line-through;color:var(--muted);font-size:16px}
+.offer .new{font-size:24px;font-weight:700;color:var(--violet)}
+.offer .save{background:#DCFCE7;color:#166534;border-radius:999px;padding:0 12px;font-size:15px;font-weight:700}
+.offer .btn{font-size:16px;padding:8px 12px;margin-top:6px}
+.offer small{font-size:13px;color:var(--muted)}
+.ob details{text-align:right;font-size:14px;margin-top:6px}
+.ob summary{cursor:pointer;color:var(--violet2);font-weight:700;text-align:center}
+.ob details ul{padding-inline-start:16px;margin:6px 0}
+.ob .hook{font-weight:700;margin:6px 0 0}
+.ob .par{background:#FEF3C7;border-radius:10px;padding:6px;margin:4px 0 0}
+.appgrid{display:grid;grid-template-columns:1.3fr .7fr;gap:18px;align-items:center}
+.app h2{text-align:right}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fe{display:grid;grid-template-columns:48px 1fr;gap:0 10px;align-items:start;background:#F5F3FF;border-radius:14px;padding:8px}
+.fe img{width:48px;height:48px;grid-row:span 2}
+.fe b{font-size:17px}
+.fe p{margin:0;font-size:15px;color:var(--muted)}
+.soon2{background:#EDE9FE;color:var(--violet);border:2px dashed #C4B5FD;font-size:17px;padding:8px 14px}
+.shots2{display:flex;gap:10px;justify-content:center}
+.shots2 img{width:46%;max-width:190px;border-radius:16px;box-shadow:0 8px 20px #0003}
+.faq details{border-bottom:1px solid #EDE9FE;padding:8px 2px}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px}
+.faq p{margin:6px 0 0;color:var(--muted)}
+.cta{background:linear-gradient(160deg,var(--violet),var(--violet2));color:#fff;border-radius:22px;padding:22px;text-align:center;margin:22px 0}
+.cta h2{margin:0 0 12px;font-size:26px}
+@media (max-width:980px){.offers{grid-template-columns:repeat(2,1fr)}.offer.star{grid-column:1/-1}}
+@media (max-width:860px){.ogrid,.appgrid{grid-template-columns:1fr}.hbooks{display:none}.why{grid-template-columns:1fr 1fr}.feats{grid-template-columns:1fr}}
+@media (max-width:520px){.why{grid-template-columns:1fr}.three3{font-size:22px}.msec{padding:14px}.msec h2{font-size:24px}}
 @media (max-width:860px){.olayout{grid-template-columns:1fr}.sum{position:static}.obooks{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.fields,.choice{grid-template-columns:1fr}.ohero h1{font-size:30px}}
 </style>
 </head>
 <body>
-<header class="ohero"><div class="wrap">
-<a class="brand" href="./" style="color:#fff;text-decoration:none"><img src="img/icon-128.png" alt="">الجامع - Aljami</a>
-<h1>اطلب كتب «سلسلة اليقين في الرياضيات»</h1>
-<p class="lead">املأ الاستمارة في دقيقة: نتّصل بك لتأكيد الطلب، وتدفع عند الاستلام.</p>
-<div class="trust"><span>💵 الدفع عند الاستلام</span><span>🚚 التوصيل إلى 69 ولاية</span><span>📞 تأكيد هاتفي قبل الإرسال</span><span>📘 من السنة الأولى إلى الرابعة متوسط</span></div>
-</div></header>
+<header class="ohero"><div class="wrap ogrid"><div>
+<a class="brand" href="./" style="color:#fff;text-decoration:none"><img src="img/icon-128.png" alt="">سلسلة اليقين في الرياضيات</a>
+<h1>رياضيات أوضح لابنك،<br>من أوّل درس إلى يوم الشهادة</h1>
+<p class="lead">لكل سنة من التعليم المتوسط كتابان: دروس في صفحة واحدة، وتمارين متدرّجة بحلول مفصّلة، ووضعيات وفروض واختبارات بحلولها. ومعها تطبيق «الجامع» مجّاناً.</p>
+<div class="btns"><a class="btn gold" href="#choose">📚 اختر كتب ابنك</a><a class="btn white" href="#offers">🎁 عروض التوفير</a></div>
+<div class="trust"><span>💵 الدفع عند الاستلام</span><span>🚚 التوصيل إلى 69 ولاية</span><span>📞 نتّصل بك قبل الإرسال</span><span>📱 تطبيق «الجامع» مجّاني</span></div>
+</div><div class="hbooks" aria-hidden="true"><img src="img/aljami-4am.webp" alt=""><img src="img/wadiyat-3am.webp" alt=""><img src="img/aljami-1am.webp" alt=""></div></div></header>
 <main class="wrap">
+<section class="msec"><h2>لماذا يرتاح ابنك مع هذه الكتب؟</h2><div class="why">
+<div><span>📄</span><b>درس في صفحة واحدة</b><p>قاعدة واضحة، ثم مثال، ثم مثال مضادّ: يفهم بدل أن يحفظ.</p></div>
+<div><span>🪜</span><b>تمارين متدرّجة بحلولها</b><p>ثلاثة تمارين لكل درس من السهل إلى الأصعب، وحلّ مفصّل خطوة بخطوة يقارن به عمله.</p></div>
+<div><span>🧩</span><b>وضعيات وفروض واختبارات</b><p>وضعيات إدماجية بخمس خطوات للحلّ، وفروض الفصول الثلاثة واختباراتها بحلولها وسلّم التنقيط.</p></div>
+<div><span>🎓</span><b>تحضير الشهادة</b><p>في الرابعة متوسط: 10 مواضيع مقترحة في «الجامع» و5 في «الوضعيات»، بحلولها المفصّلة.</p></div>
+</div>
+<div class="three3"><div>📘<b>كتاب</b><small>دروس وتمارين بحلولها</small></div><div>✍️<b>كرّاس محاولة</b><small>يكتب فيه ابنك ويحاول</small></div><div>📱<b>تطبيق «الجامع»</b><small>مجّاني، مرتبط بصفحات الكتاب</small></div></div>
+<p class="center"><b>كل كتاب «3 في 1»</b>، على المنهاج الجزائري للتعليم المتوسط، بالألوان، من إعداد الأستاذ قفاف سيدأحمد.</p>
+</section>
+<section class="msec" id="offers"><h2>عروض التوفير</h2><p class="center">خذ الكتابين من السنة نفسها، «الجامع في الرياضيات» و«الوضعيات الإدماجية والفروض والاختبارات»، فينقص من ثمنهما <bdi dir="ltr">100</bdi> دج (و<bdi dir="ltr">150</bdi> دج في الرابعة متوسط). يُحسب التخفيض تلقائياً في ملخّص طلبك، ويتكرّر مع كل زوج.</p><div class="offers"><div class="offer"><b>كتابا السنة الأولى</b><span class="old"><bdi dir="ltr">1 700</bdi> دج</span><span class="new"><bdi dir="ltr">1 600</bdi> دج</span><span class="save">وفّر <bdi dir="ltr">100</bdi> دج</span><button type="button" class="btn gold" data-pack="1am">أضفهما إلى طلبي</button></div><div class="offer"><b>كتابا السنة الثانية</b><span class="old"><bdi dir="ltr">1 700</bdi> دج</span><span class="new"><bdi dir="ltr">1 600</bdi> دج</span><span class="save">وفّر <bdi dir="ltr">100</bdi> دج</span><button type="button" class="btn gold" data-pack="2am">أضفهما إلى طلبي</button></div><div class="offer"><b>كتابا السنة الثالثة</b><span class="old"><bdi dir="ltr">1 700</bdi> دج</span><span class="new"><bdi dir="ltr">1 600</bdi> دج</span><span class="save">وفّر <bdi dir="ltr">100</bdi> دج</span><button type="button" class="btn gold" data-pack="3am">أضفهما إلى طلبي</button></div><div class="offer"><b>كتابا السنة الرابعة</b><span class="old"><bdi dir="ltr">2 600</bdi> دج</span><span class="new"><bdi dir="ltr">2 450</bdi> دج</span><span class="save">وفّر <bdi dir="ltr">150</bdi> دج</span><button type="button" class="btn gold" data-pack="4am">أضفهما إلى طلبي</button></div><div class="offer star"><b>⭐ السلسلة كاملة (8 كتب)</b><span class="old"><bdi dir="ltr">7 700</bdi> دج</span><span class="new"><bdi dir="ltr">7 250</bdi> دج</span><span class="save">وفّر <bdi dir="ltr">450</bdi> دج</span><button type="button" class="btn gold" data-pack="all">أضفها كلّها</button><small>للعائلة التي فيها أكثر من تلميذ، وللأستاذ والمكتبة</small></div></div></section>
 <form id="of" novalidate>
 <div class="olayout"><div>
-<section class="ostep"><h2><span class="num">1</span>اختر الكتب</h2>
-<p class="hint">لكل سنة كتابان: «الجامع في الرياضيات»، و«الوضعيات الإدماجية والفروض والاختبارات». اختر الكمية بالزرّين + و−.</p>
+<section class="ostep" id="choose"><h2><span class="num">1</span>اختر الكتب</h2>
+<p class="hint">لكل سنة كتابان: «الجامع في الرياضيات»، و«الوضعيات الإدماجية والفروض والاختبارات». اختر الكمية بالزرّين + و−، واضغط «ماذا في الكتاب؟» لترى محتواه.</p>
 <div class="lvls"><button type="button" data-pack="1am">+ كتابا السنة الأولى</button><button type="button" data-pack="2am">+ كتابا السنة الثانية</button><button type="button" data-pack="3am">+ كتابا السنة الثالثة</button><button type="button" data-pack="4am">+ كتابا السنة الرابعة</button><button type="button" data-pack="all">+ السلسلة كاملة (8 كتب)</button></div>
-<div class="obooks"><div class="ob" data-id="aljami-1am"><img src="img/aljami-1am.webp" alt="الجامع في الرياضيات، السنة الأولى متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الأولى متوسط</span><span class="pr"><bdi dir="ltr">1 000</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-1am"><img src="img/wadiyat-1am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الأولى متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الأولى متوسط</span><span class="pr"><bdi dir="ltr">700</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="aljami-2am"><img src="img/aljami-2am.webp" alt="الجامع في الرياضيات، السنة الثانية متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الثانية متوسط</span><span class="pr"><bdi dir="ltr">1 000</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-2am"><img src="img/wadiyat-2am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الثانية متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الثانية متوسط</span><span class="pr"><bdi dir="ltr">700</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="aljami-3am"><img src="img/aljami-3am.webp" alt="الجامع في الرياضيات، السنة الثالثة متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الثالثة متوسط</span><span class="pr"><bdi dir="ltr">1 000</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-3am"><img src="img/wadiyat-3am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الثالثة متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الثالثة متوسط</span><span class="pr"><bdi dir="ltr">700</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="aljami-4am"><img src="img/aljami-4am.webp" alt="الجامع في الرياضيات، السنة الرابعة متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الرابعة متوسط</span><span class="pr"><bdi dir="ltr">1 500</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div><div class="ob" data-id="wadiyat-4am"><img src="img/wadiyat-4am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الرابعة متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الرابعة متوسط</span><span class="pr"><bdi dir="ltr">1 100</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div></div></div></section>
+<div class="obooks"><div class="ob" data-id="aljami-1am"><img src="img/aljami-1am.webp" alt="الجامع في الرياضيات، السنة الأولى متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الأولى متوسط</span><span class="pr"><bdi dir="ltr">1 000</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">من الابتدائي إلى المتوسط.. بخطوة واحدة كل يوم</p><ul><li>درس في صفحة: حوصلة المورد، مثال مباشر، ومثال مضادّ</li><li>ثلاثة تمارين لكل درس: غرس البذرة، رعاية النبتة، قطف الثمرة</li><li>حلّ مفصّل خطوة بخطوة في «نفكّر ونحلّ معاً»</li><li>تمارين شاملة ووضعيات إدماجية و«خريطة الكنز» في آخر كل مقطع</li><li>تقييم ذاتي بعد كل درس: ممتاز، متوسط، أحتاج مراجعة</li></ul><p class="par">👪 تقييم ذاتي بعد كل درس يُظهر لكم بوضوح أين يحتاج ابنكم إلى دعم.</p></details></div><div class="ob" data-id="wadiyat-1am"><img src="img/wadiyat-1am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الأولى متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الأولى متوسط</span><span class="pr"><bdi dir="ltr">700</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">من نصّ الوضعية إلى الحلّ.. بخمس خطوات واضحة</p><ul><li>21 وضعية: لكل مقطع وضعيتان لتعلّم الإدماج ووضعية إدماجية</li><li>«خمس خطوات لحلّ أيّ وضعية» تقودك من النصّ إلى الجواب</li><li>حلول مفصّلة ومنهجية تقارن بها عملك</li><li>سلّم تنقيط يعلّمك كيف تُمنح العلامة</li><li>الفروض الثلاثة واختبارات الفصول الثلاثة بحلولها</li></ul><p class="par">👪 ابنكم يتدرّب على فهم النصّ وتنظيم الحلّ، وهما أكثر ما يُفقد التلاميذ النقاط.</p></details></div><div class="ob" data-id="aljami-2am"><img src="img/aljami-2am.webp" alt="الجامع في الرياضيات، السنة الثانية متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الثانية متوسط</span><span class="pr"><bdi dir="ltr">1 000</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">السنة التي تتّسع فيها الرياضيات.. ليتّسع فهمك معها</p><ul><li>درس في صفحة: حوصلة المورد، مثال مباشر، ومثال مضادّ</li><li>ثلاثة تمارين لكل درس: غرس البذرة، رعاية النبتة، قطف الثمرة</li><li>حلّ مفصّل خطوة بخطوة في «نفكّر ونحلّ معاً»</li><li>تمارين شاملة ووضعيات إدماجية و«خريطة الكنز» في آخر كل مقطع</li><li>تقييم ذاتي بعد كل درس: ممتاز، متوسط، أحتاج مراجعة</li></ul><p class="par">👪 مراجعة ما قبل الاختبار صارت أسهل: كل مقطع يُختم بتمارين شاملة ووضعيات إدماجية وخريطة تلخيصية.</p></details></div><div class="ob" data-id="wadiyat-2am"><img src="img/wadiyat-2am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الثانية متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الثانية متوسط</span><span class="pr"><bdi dir="ltr">700</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">حين تتعلّم أن تحلّ وضعية.. تتعلّم أن تفكّر</p><ul><li>21 وضعية: لكل مقطع وضعيتان لتعلّم الإدماج ووضعية إدماجية</li><li>«خمس خطوات لحلّ أيّ وضعية» تقودك من النصّ إلى الجواب</li><li>حلول مفصّلة ومنهجية تقارن بها عملك</li><li>سلّم تنقيط يعلّمك كيف تُمنح العلامة</li><li>الفروض الثلاثة واختبارات الفصول الثلاثة بحلولها</li></ul><p class="par">👪 تدريب منهجي على الوضعيات، مع فروض واختبارات بحلولها تطمئنكم على مستوى ابنكم.</p></details></div><div class="ob" data-id="aljami-3am"><img src="img/aljami-3am.webp" alt="الجامع في الرياضيات، السنة الثالثة متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الثالثة متوسط</span><span class="pr"><bdi dir="ltr">1 000</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">لا تكتفِ بأن ترى.. تعلّم كيف تُثبت</p><ul><li>درس في صفحة: حوصلة المورد، مثال مباشر، ومثال مضادّ</li><li>ثلاثة تمارين لكل درس: غرس البذرة، رعاية النبتة، قطف الثمرة</li><li>حلّ مفصّل خطوة بخطوة في «نفكّر ونحلّ معاً»</li><li>تمارين شاملة ووضعيات إدماجية و«خريطة الكنز» في آخر كل مقطع</li><li>تقييم ذاتي بعد كل درس: ممتاز، متوسط، أحتاج مراجعة</li></ul><p class="par">👪 السنة الثالثة تمهّد للشهادة؛ وهذا الكتاب يعوّد ابنكم على الدقّة والترتيب في كتابة الحلّ.</p></details></div><div class="ob" data-id="wadiyat-3am"><img src="img/wadiyat-3am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الثالثة متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الثالثة متوسط</span><span class="pr"><bdi dir="ltr">700</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">مثلّثات وقوى وحساب حرفي.. بالفهم لا بالحفظ</p><ul><li>21 وضعية: لكل مقطع وضعيتان لتعلّم الإدماج ووضعية إدماجية</li><li>«خمس خطوات لحلّ أيّ وضعية» تقودك من النصّ إلى الجواب</li><li>حلول مفصّلة ومنهجية تقارن بها عملك</li><li>سلّم تنقيط يعلّمك كيف تُمنح العلامة</li><li>الفروض الثلاثة واختبارات الفصول الثلاثة بحلولها</li></ul><p class="par">👪 يتعلّم ابنكم الترتيب والدقّة في صياغة الحلّ، وهي مهارات تنفعه في الشهادة وبعدها.</p></details></div><div class="ob" data-id="aljami-4am"><img src="img/aljami-4am.webp" alt="الجامع في الرياضيات، السنة الرابعة متوسط" loading="lazy"><b>الجامع في الرياضيات</b><span>السنة الرابعة متوسط</span><span class="pr"><bdi dir="ltr">1 500</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">سنة الشهادة.. ادخل الامتحان وأنت جرّبته من قبل</p><ul><li>درس في صفحة: حوصلة المورد، مثال مباشر، ومثال مضادّ</li><li>ثلاثة تمارين لكل درس: غرس البذرة، رعاية النبتة، قطف الثمرة</li><li>حلّ مفصّل خطوة بخطوة في «نفكّر ونحلّ معاً»</li><li>تمارين شاملة ووضعيات إدماجية و«خريطة الكنز» في آخر كل مقطع</li><li>10 مواضيع مقترحة للشهادة بحلولها المفصّلة</li></ul><p class="par">👪 كتاب واحد يجمع دروس السنة وتدريب الامتحان، فيغنيكم عن البحث بين مصادر متفرّقة.</p></details></div><div class="ob" data-id="wadiyat-4am"><img src="img/wadiyat-4am.webp" alt="الوضعيات الإدماجية والفروض والاختبارات، السنة الرابعة متوسط" loading="lazy"><b>الوضعيات الإدماجية والفروض والاختبارات</b><span>السنة الرابعة متوسط</span><span class="pr"><bdi dir="ltr">1 100</bdi> دج</span><div class="qty"><button type="button" data-d="-1" aria-label="أنقص">−</button><output>0</output><button type="button" data-d="1" aria-label="زِد">+</button></div><details><summary>ماذا في الكتاب؟</summary><p class="hook">جرّب الامتحان.. قبل الامتحان</p><ul><li>ثلاثة مواضيع مقترحة لكل فرض ولكل اختبار في الفصول الثلاثة (18 موضوعاً)</li><li>5 مواضيع مقترحة لشهادة التعليم المتوسط</li><li>حلّ مفصّل ومنهجي لكل تمرين</li><li>سلّم تنقيط يعلّمك كيف تقدّر علامتك</li><li>«أصحّح أخطائي»: لتتعلّم من كل ملاحظة</li></ul><p class="par">👪 مرجع للتدريب في البيت قبل الشهادة، بحلول يمكن لابنكم مراجعتها بمفرده.</p></details></div></div></section>
 <section class="ostep"><h2><span class="num">2</span>معلوماتك</h2>
 <p class="hint">نستعمل هذه المعلومات لتأكيد الطلب وتوصيله فقط.</p>
 <div class="fields">
@@ -103,7 +165,7 @@ label.f small{font-weight:400;color:var(--muted)}
 <label><input type="radio" name="delivery" value="desk"><span>إلى مكتب شركة التوصيل في ولايتك<small id="ddesk">أرخص في الغالب، وتستلم الكتب من المكتب</small></span></label>
 </div>
 <div class="fields" style="margin-top:12px">
-<label class="f">أنا<select name="who"><option>وليّ أمر</option><option>أستاذ</option><option>تلميذ</option><option>مكتبة أو مؤسسة</option></select></label>
+<label class="f">أنا<select name="who"><option>وليّ أمر</option><option>أستاذ</option><option>مكتبة أو مؤسسة</option></select></label>
 <label class="f">من نصحك بالكتب؟ <small>(اختياري)</small><input name="by" maxlength="60"></label>
 <label class="f full">ملاحظة <small>(اختياري: وقت مناسب للاتصال، طلب خاصّ…)</small><textarea name="note" rows="2" maxlength="300"></textarea></label>
 </div></section>
@@ -118,6 +180,22 @@ label.f small{font-weight:400;color:var(--muted)}
 </aside></div>
 <div class="mbar" id="mbar"><span>الكتب: <b id="mcount">0</b> · <span id="mtotal">اختر كتبك</span></span><button class="btn gold" type="submit">✓ أكّد الطلب</button></div>
 </form>
+<section class="msec app"><div class="appgrid"><div>
+<h2>📱 تطبيق «الجامع - Aljami» مجّاني لابنك</h2>
+<p>مع الكتب يأتي تطبيق للتلاميذ من السنة الأولى إلى الرابعة متوسط، <b>مرتبط صفحة بصفحة بكتب «الجامع»</b>: يلعب ابنك ويتعلّم، ويعود إلى صفحة الدرس في الكتاب كلّما احتاج. مجّاني، بلا حساب، ويعمل دون إنترنت.</p>
+<div class="feats"><div class="fe"><img src="img/f-map.webp" alt="" loading="lazy"><b>خريطة مغامرة على المنهاج</b><p>عالم لكل مقطع من دروس المتوسط، ووضعية إدماجية في آخر كل عالم.</p></div><div class="fe"><img src="img/f-bulb.webp" alt="" loading="lazy"><b>يقوده ولا يعطيه الجواب</b><p>بعد الخطأ سؤال موجِّه، ثم خطوة أقرب، ثم حلّ مفصّل وصفحة الدرس في الكتاب.</p></div><div class="fe"><img src="img/f-eagle.webp" alt="" loading="lazy"><b>نسر يكبر مع ابنك</b><p>يكبر رفيقه كلّما تعلّم، فيحفّزه دون ضغط ولا عقاب.</p></div><div class="fe"><img src="img/f-cap.webp" alt="" loading="lazy"><b>اختبار الشهادة التجريبي</b><p>لتلاميذ الرابعة: اختبار بمؤقّت وعلامة على 20، مثل يوم الامتحان.</p></div></div>
+<p><span class="btn soon2">قريباً على Google Play</span> <a href="./">اكتشف التطبيق ←</a></p>
+</div><div class="shots2"><img src="img/shot1.webp" alt="لقطة من تطبيق الجامع" loading="lazy"><img src="img/shot3.webp" alt="لقطة من تطبيق الجامع" loading="lazy"></div></div></section>
+<section class="msec faq"><h2>أسئلة يطرحها الأولياء</h2>
+<details><summary>كيف أدفع؟</summary><p>نقداً عند استلام الكتب، لموظّف شركة التوصيل أو في مكتبها. لا تدفع شيئاً عبر الإنترنت.</p></details>
+<details><summary>كم ثمن التوصيل؟</summary><p>يظهر لك ثمنه حين تختار ولايتك في الاستمارة: إلى باب منزلك، أو إلى مكتب شركة التوصيل في ولايتك، وهو أرخص في الغالب.</p></details>
+<details><summary>متى تصلني الكتب؟</summary><p>نتّصل بك بعد الطلب لنؤكّده معك، ونخبرك بموعد الإرسال. ولا نرسل شيئاً قبل أن تؤكّد.</p></details>
+<details><summary>ما الفرق بين الكتابين؟</summary><p>«الجامع في الرياضيات» فيه دروس السنة كلّها بتمارينها وحلولها. و«الوضعيات الإدماجية والفروض والاختبارات» فيه التدريب على الوضعيات، والفروض والاختبارات بحلولها. والكتابان معاً يغطّيان السنة كاملة، ولذلك خفّضنا ثمنهما معاً.</p></details>
+<details><summary>هل تطبيق «الجامع» مجّاني فعلاً؟</summary><p>نعم، مجّاني بلا اشتراك، وبلا حساب، ويعمل دون إنترنت، وتقدّم ابنك يبقى في الهاتف فقط.</p></details>
+<details><summary>أنا أستاذ أو مكتبة: هل لكم ثمن خاصّ للكمّيات؟</summary><p>اختر «أستاذ» أو «مكتبة أو مؤسسة» في خانة «أنا»، واكتب الكمّية التي تريدها في الملاحظة: نتّصل بك بعرض للكمّيات.</p></details>
+<details><summary>هل يمكنني تعديل طلبي أو إلغاؤه؟</summary><p>نعم، عند اتصالنا بك للتأكيد، قبل إرسال الكتب.</p></details>
+</section>
+<section class="cta"><h2>ابدأ السنة بالكتب التي تشرح لابنك ما لم يفهمه في القسم</h2><a class="btn gold" href="#choose">📚 اطلب الآن، والدفع عند الاستلام</a></section>
 <section class="done" id="done"><div class="big">✅</div>
 <h2 id="dtitle">وصل طلبك</h2>
 <p id="dtext"></p>
@@ -141,10 +219,12 @@ function setQ(id, n) {
   render(); save();
 }
 $$('.ob').forEach(el => el.addEventListener('click', e => {
+  if (e.target.closest('details')) return;
   const d = e.target.closest('button'); const id = el.dataset.id;
   if (d) setQ(id, Q[id] + +d.dataset.d); else if (!Q[id]) setQ(id, 1);
 }));
 $$('[data-pack]').forEach(b => b.addEventListener('click', () => {
+  if (b.closest('#offers')) setTimeout(() => $('#choose').scrollIntoView({ behavior: 'smooth' }), 50);
   C.books.filter(x => b.dataset.pack === 'all' || x.id.endsWith(b.dataset.pack)).forEach(x => setQ(x.id, Q[x.id] + 1));
 }));
 function items() { return C.books.filter(b => Q[b.id] > 0).map(b => ({ id: b.id, title: b.title, level: b.level, qty: Q[b.id], price: C.prices[b.id] || 0 })); }
@@ -160,7 +240,7 @@ function money() {
 function render() {
   const it = items(), m = money();
   $('#lines').innerHTML = it.length ? it.map(x => `<li><span>${x.qty} × ${x.title} <small class="bdi">(${x.level})</small></span><span>${x.price ? fmt(x.price * x.qty) : ''}</span></li>`).join('')
-    + (m.disc ? `<li><span>تخفيض «كتابا السنة»</span><span>− ${fmt(m.disc)}</span></li>` : '')
+    + (m.disc ? `<li><span>تخفيض «كتابا السنة» <small>(الجامع + الوضعيات من السنة نفسها)</small></span><span>− ${fmt(m.disc)}</span></li>` : '')
     + (m.ship ? `<li><span>التوصيل (${document.querySelector('[name=delivery]:checked').value === 'home' ? 'إلى المنزل' : 'إلى المكتب'})</span><span>${fmt(m.ship)}</span></li>` : '')
     : '<li class="empty">لم تختر أيّ كتاب بعد.</li>';
   $('#dhome').textContent = m.w && m.fee[0] ? 'التوصيل إلى ولايتك: ' + fmt(m.fee[0]) : m.w ? 'التوصيل: يُحدَّد عند التأكيد' : 'اختر ولايتك لمعرفة ثمن التوصيل';
@@ -238,7 +318,7 @@ function done(o, sent) {
   b.unshift('<button class="btn white" type="button" id="copy" style="border:2px solid #DDD6FE">📋 انسخ الطلب</button>');
   $('#dbtns').innerHTML = b.join('');
   $('#copy').onclick = async () => { try { await navigator.clipboard.writeText(t); $('#copy').textContent = '✓ نُسخ'; } catch (e) { const r = document.createRange(); r.selectNodeContents($('#otext')); getSelection().removeAllRanges(); getSelection().addRange(r); } };
-  F.style.display = 'none'; $('#mbar').style.display = 'none'; document.body.style.paddingBottom = '0'; $('#done').style.display = 'block'; scrollTo({ top: 0, behavior: 'smooth' });
+  F.style.display = 'none'; $('#mbar').style.display = 'none'; $$('.msec,.cta').forEach(s => s.style.display = 'none'); document.body.style.paddingBottom = '0'; $('#done').style.display = 'block'; scrollTo({ top: 0, behavior: 'smooth' });
   try { localStorage.removeItem('yaqinOrder'); localStorage.setItem('yaqinLastOrder', JSON.stringify(o)); } catch (e) {}
 }
 // مسودّة على هذا الجهاز فقط (إن أغلق الزبون الصفحة قبل الإرسال)
