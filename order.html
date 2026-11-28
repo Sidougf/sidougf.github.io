@@ -14,7 +14,11 @@
 <style>
 .ohero{background:linear-gradient(160deg,var(--violet) 0%,var(--violet2) 55%,var(--sky) 100%);color:#fff;padding:22px 0 34px}
 .ohero h1{font-size:clamp(28px,3.1vw,40px);margin:14px 0 6px;line-height:1.35}
-@media (min-width:861px){.ohero h1{white-space:nowrap}.ogrid{grid-template-columns:1.6fr .6fr}}
+@media (min-width:861px){.ogrid{grid-template-columns:minmax(0,1fr) 440px}}
+.ohero h1,.ohero p{text-wrap:balance}
+.ogrid>div:first-child{min-width:0;position:relative;z-index:4}
+@media (min-width:861px){.ogrid{column-gap:48px}.hbooks{transform:scale(.88) translateX(-18px);transform-origin:50% 40%}}
+@media (min-width:861px) and (max-width:1000px){.hbooks{transform:scale(.78) translateX(-30px)}}
 .ohero .lead{font-size:20px;margin:0}
 .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .trust span{background:#ffffff26;border:1px solid #ffffff55;border-radius:999px;padding:4px 14px;font-size:17px}
@@ -184,6 +188,7 @@ label.f small{font-weight:400;color:var(--muted)}
 .check li::before{content:'✅';position:absolute;right:0;top:6px}
 .hint2{color:var(--muted);font-size:16px;margin:6px 0 0}
 .samples a{display:contents}
+.pray{font-size:20px;color:var(--violet);font-weight:700}
 .freeall{background:#DCFCE7;border-radius:14px;padding:8px 12px;color:#14532D}
 .tcorner{background:linear-gradient(160deg,#EDE9FE,#fff)}
 .tcgrid{display:grid;grid-template-columns:1.4fr .6fr;gap:16px;align-items:center}
@@ -261,6 +266,7 @@ label.f small{font-weight:400;color:var(--muted)}
 <div class="qrline"><img src="img/qr-aljami.svg" alt="رمز QR لتطبيق الجامع" width="120" height="120"><div>
 <b>امسح الرمز بهاتف ابنك</b>، أو افتح الرابط:<br><a href="https://sidougf.github.io/" dir="ltr">sidougf.github.io/</a><br>
 <span class="btn soon2">قريباً على Google Play</span></div></div>
+<p class="pray">📱 تطبيق «الجامع» مجّاني، ولو لم تشترِ شيئاً… 🤲 وادعُ لنا بظهر الغيب.</p>
 </div><div class="shots2"><img src="img/shot1.webp" alt="لقطة من تطبيق الجامع" loading="lazy"><img src="img/shot3.webp" alt="لقطة من تطبيق الجامع" loading="lazy"></div></div></section>
 <section class="msec faq"><h2>أسئلة يطرحها الأولياء</h2>
 <details><summary>كيف أدفع؟</summary><p>نقداً عند استلام الكتب، لموظّف شركة التوصيل أو في مكتبها. لا تدفع شيئاً عبر الإنترنت.</p></details>
