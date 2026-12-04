@@ -444,6 +444,8 @@ function save() { try { localStorage.setItem(KEY, JSON.stringify({ q: Q, f: Obje
   C.items.forEach(b => show(b.id));
   render();
 })();
+// ثمن التوصيل الحالي من ورقة «التوصيل» (يغيّره المؤلف دون إعادة نشر الصفحة)؛ وإن تعذّر فالمضمَّن
+if (C.endpoint) fetch(C.endpoint + '?cfg=1').then(r => r.json()).then(j => { if (j && j.delivery && Object.keys(j.delivery).length) { C.delivery = j.delivery; render(); } }).catch(() => {});
 </script>
 
 </body>
