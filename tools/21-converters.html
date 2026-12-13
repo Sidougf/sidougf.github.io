@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محوّل الوحدات والكسور والنسب — مجاناً | سلسلة اليقين</title>
+<meta name="description" content="تحويل الطول والكتلة والكسور إلى نسب مئوية واختزالها">
+<meta name="keywords" content="تحويل الوحدات,الكسور,النسبة المئوية,اختزال">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Amiri,serif;background:#0b1e3a;color:#f5ecd7;font-size:19px}
+header{text-align:center;padding:26px 16px;background:linear-gradient(180deg,#10294f,#0b1e3a)}
+header img{width:100px;height:100px;border-radius:50%;border:4px solid #d4af37;object-fit:cover}
+h1{color:#d4af37;margin:8px 0 4px;font-size:33px}h2{color:#d4af37}.wrap{max-width:980px;margin:auto;padding:16px}
+.card{background:#12294d;border:1px solid #d4af37;border-radius:14px;padding:18px;margin:18px 0}
+table{width:100%;border-collapse:collapse;background:#fff;color:#111;margin:10px 0}
+th,td{border:1px solid #bbb;padding:6px;text-align:center}th{background:#e8dcc0}
+input,textarea,select{font-family:Amiri,serif;font-size:17px;padding:7px;border-radius:8px;border:1px solid #999;width:100%;margin:4px 0}
+td input{border:none;text-align:center;background:transparent;margin:0}
+button{font-family:Amiri,serif;font-size:18px;background:#d4af37;color:#0b1e3a;border:none;border-radius:10px;padding:10px 18px;margin:6px 4px;cursor:pointer;font-weight:700}
+button.alt{background:#f5ecd7}.err{color:#ff9c9c}.ok{color:#9fe6a8}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.apps a{display:block;background:#0b1e3a;border:1px solid #d4af37;border-radius:12px;padding:16px;color:#f5ecd7;text-decoration:none;text-align:center}
+.apps b{color:#d4af37;font-size:22px}footer{text-align:center;padding:24px;color:#cbbd93}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.tool{display:block;background:#12294d;border:1px solid #d4af37;border-radius:12px;padding:16px;color:#f5ecd7;text-decoration:none}
+.tool b{color:#d4af37;font-size:21px}.sheet{background:#fff;color:#111;border-radius:10px;padding:18px;margin:12px 0}
+.cert{border:6px double #d4af37;text-align:center;padding:28px;margin:14px 0;background:#fffdf4;color:#111}
+.bar{background:#d4af37;height:22px;border-radius:6px}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:160px}
+@media print{button,.noprint,header,footer{display:none}body{background:#fff;color:#000}.card{border:none;background:#fff;color:#000}}</style></head><body>
+<header><img src="../teacher.jpg" alt="الأستاذ قفاف سيد أحمد"><h1>محوّل الوحدات والكسور والنسب</h1><p>تحويل الطول والكتلة والكسور إلى نسب مئوية واختزالها</p></header>
+<div class="wrap"><section class="card"><div class="row"><input id="v" type="number" value="250"><select id="from"><option value="0.001">مم</option><option value="0.01">سم</option><option value="1" selected>م</option><option value="1000">كم</option></select>
+<select id="to"><option value="0.001">مم</option><option value="0.01" selected>سم</option><option value="1">م</option><option value="1000">كم</option></select></div>
+<button onclick="conv()">حوّل الطول</button>
+<div class="row"><input id="a" type="number" value="6" placeholder="البسط"><input id="b" type="number" value="8" placeholder="المقام"></div>
+<button onclick="frac()">اختزل واحسب النسبة</button><div id="o"></div></section><section class="card noprint"><h2>تطبيقا اليقين — مجاني</h2><div class="apps">
+<a href="../app.html"><b>تطبيق التلميذ</b><br>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
+<a href="../app.html"><b>تطبيق الأستاذ</b><br>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
+<a href="https://math.getyaquen.com/"><b>سلسلة اليقين في الرياضيات</b><br>كتب 1م–4م ودروس وتمارين بالحل — احجز نسختك الآن</a>
+</div><p><a href="index.html" style="color:#d4af37">كل الأدوات المجانية</a></p></section></div>
+<footer>الأستاذ قفاف سيد أحمد — سلسلة اليقين في الرياضيات · أداة مجانية تعمل في متصفحك، لا تُرسل بياناتك إلى أي خادم</footer>
+<script>
+function el(id){return document.getElementById(id)}
+function num(v){var x=parseFloat(String(v).replace(',','.'));return isNaN(x)?null:x}
+function lines(id){return el(id).value.split('\n').map(function(s){return s.trim()}).filter(Boolean)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function avg(a){return a.length?a.reduce(function(x,y){return x+y},0)/a.length:0}
+function fmt(x){return (Math.round(x*100)/100).toString()}
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t}return a||1}
+function conv(){var v=num(el('v').value)||0;el('o').innerHTML='<h3>النتيجة: '+fmt(v*parseFloat(el('from').value)/parseFloat(el('to').value))+'</h3>'}
+function frac(){var a=num(el('a').value)||0,b=num(el('b').value)||1;var g=gcd(a,b);
+el('o').innerHTML='<h3>'+a+'/'+b+' = '+(a/g)+'/'+(b/g)+' = '+fmt(a/b)+' = '+fmt(a*100/b)+'%</h3>'}
+</script></body></html>
