@@ -75,6 +75,15 @@ ul.report{margin:8px 0;padding-inline-start:22px}
 .rel a{display:block;background:#f4f8fc;border:1px solid #d7e0ea;border-radius:12px;padding:14px;color:#10294f;text-decoration:none;font-weight:700}
 ol.how li{margin:6px 0}
 footer{text-align:center;padding:24px;color:#5a6b7d}
+.detected{display:none;background:#e7f6ee;border:1px solid #7fc79b;color:#14532d;border-radius:14px;padding:14px 18px;margin:14px 0;font-weight:700}
+.sheetpills{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.sheetpills button{background:#eef2f7;color:#10294f;border:1px solid #b9c9da;min-height:44px;padding:8px 16px;font-size:18px}
+.sheetpills button.on{background:#10294f;color:#fff;border-color:#d4af37}
+.stickybar{position:sticky;bottom:12px;background:#0b1e3a;border:1px solid #d4af37;border-radius:16px;padding:12px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 28px rgba(11,30,58,.35);z-index:5}
+.stickybar span{color:#f5ecd7;font-weight:700}
+.stickybar button{margin:0}
+.switch{display:flex;gap:10px;align-items:center;background:#f4f8fc;border:1px solid #d7e0ea;border-radius:14px;padding:12px 16px;margin:12px 0;font-weight:700;color:#10294f}
+.switch input{width:26px;height:26px;accent-color:#1479c9}
 @media(max-width:640px){body{font-size:18px}.hero h1{font-size:29px}.wrap{padding:10px}button{width:100%;margin:6px 0}.phrase{grid-template-columns:86px 1fr}.phrase input:last-child{grid-column:2}.topbar a{display:none}}
 @media print{button,.tabs,.topbar,.hero,.noprint,footer{display:none}body{background:#fff}.card,.tabbody{box-shadow:none}}
 </style></head><body>
@@ -103,12 +112,14 @@ footer{text-align:center;padding:24px;color:#5a6b7d}
 <p class="fname" id="fname"></p>
 </div>
 
+<div class="detected" id="detected"></div>
+<label class="switch"><input type="checkbox" id="allsheets" checked onchange="reprocess()"> معالجة كل أوراق الملف (كل الأقسام) دفعة واحدة</label>
 <div class="row">
 <div><div class="step"><span class="n">02</span><b>اختر المستوى</b></div>
 <select id="level" onchange="reprocess()">
 <option value="10">ابتدائي — العلامة من 10</option>
-<option value="20" selected>متوسط — العلامة من 20</option>
-<option value="20">ثانوي — العلامة من 20</option>
+<option value="20m" selected>متوسط — العلامة من 20</option>
+<option value="20s">ثانوي — العلامة من 20</option>
 </select></div>
 <div><div class="step"><span class="n">03</span><b>اختر لغة الملاحظات</b></div>
 <select id="lang" onchange="setLang()">
@@ -129,10 +140,12 @@ footer{text-align:center;padding:24px;color:#5a6b7d}
 <div class="dist" id="xdist"></div>
 <h3 style="color:#10294f;margin:14px 0 4px">تقرير الأخطاء</h3>
 <ul class="report" id="xreport"></ul>
-<h3 style="color:#10294f;margin:14px 0 4px">معاينة النتائج</h3>
+<h3 style="color:#10294f;margin:14px 0 4px">معاينة النتائج حسب الورقة (القسم)</h3>
+<div class="sheetpills" id="sheetpills"></div>
+<div class="stats" id="sheetstats"></div>
 <div class="scroll"><table id="xpreview"></table></div>
-<button id="dl" onclick="downloadXlsx()">⬇️ نزّل الملف المعدّل edited_yaqin.xlsx</button>
-<button class="alt" onclick="window.print()">🖨️ طباعة التقرير</button>
+<div class="stickybar noprint"><span id="dlsummary"></span><button id="dl" onclick="downloadXlsx()">⬇️ نزّل الملف المعدّل edited_yaqin.xlsx</button>
+<button class="alt" onclick="window.print()">🖨️ طباعة التقرير</button></div>
 <p class="hint">بعد التنزيل أدرج الملف في فضاء الرقمنة بالطريقة المعتادة في مؤسستك، واحتفظ دائماً بنسخة من الملف الأصلي قبل المعالجة.</p>
 </div>
 </section>
@@ -155,7 +168,8 @@ footer{text-align:center;padding:24px;color:#5a6b7d}
 <h2>كيف أحجز ملاحظات الرقمنة؟</h2>
 <ol class="how">
 <li>احجز العلامات أولاً في ملف الرقمنة المستخرج من الفضاء الرسمي (التقويم، الفروض، الاختبار) وتأكد أنها كاملة.</li>
-<li>اختر الملف هنا، ثم الطور ولغة الملاحظات، وراجع عبارات كل مجال وعدّلها إن شئت.</li>
+<li>أفلت الملف هنا فقط: تُكتشف المرحلة واللغة تلقائياً من عناوين الأعمدة، وتُعالج كل الأوراق (الأقسام) دفعة واحدة.</li>
+<li>معدل المادة في المتوسط والثانوي يُحسب: ((تقويم النشاطات + الفرض) ÷ 2 + الاختبار × 2) ÷ 3، وتُملأ التقديرات وتُضاف الإرشادات إن غابت، مع بقاء رقم التعريف وتاريخ الميلاد كما هما تماماً.</li>
 <li>راجع المعاينة وتقرير الأخطاء وإحصائيات القسم، صحّح ما يظهر من أخطاء في ملفك الأصلي عند الحاجة.</li>
 <li>نزّل الملف المعدّل ثم أدرجه في فضاء الرقمنة بالطريقة المعتادة في مؤسستك.</li>
 </ol>
@@ -225,7 +239,7 @@ function bandLabel(i,max){
   return fmt(lo)+' – '+(i===6?fmt(hi):'أقل من '+fmt(hi));
 }
 function renderPhrases(){
-  var lang=el('lang').value, max=+el('level').value;
+  var lang=el('lang').value, max=parseInt(el('level').value,10)||20;
   el('phrases').innerHTML=PHRASES[lang].map(function(p,i){
     return '<div class="phrase"><span class="band">'+bandLabel(i,max)+'</span>'
       +'<input id="ph'+i+'" value="'+esc(p[0])+'" aria-label="الإرشاد">'
@@ -237,8 +251,9 @@ function renderPhrases(){
 }
 function setLang(){renderPhrases();if(wbIn)processWb()}
 /* ---- معالجة ملف الرقمنة ---- */
-var wbIn=null, wbOut=null, fileName='';
-function reprocess(){renderPhrases();if(wbIn)processWb()}
+var wbIn=null, wbOut=null, fileName='', wbBuf=null, sheetResults=[], curSheet=0, detectedInfo='';
+function maxMark(){return parseInt(el('level').value,10)||20}
+function reprocess(){renderPhrases();if(wbBuf||wbIn)processWb()}
 function ensureXLSX(cb){
   if(typeof XLSX!=='undefined'){cb(true);return}
   var sc=document.createElement('script');
@@ -254,7 +269,7 @@ function handleFile(f){
   ensureXLSX(function(ok){
     if(!ok){el('fname').textContent='⚠️ تعذر تحميل قارئ Excel، تحقق من اتصالك بالإنترنت ثم أعد اختيار الملف.';return}
     f.arrayBuffer().then(function(buf){
-      try{wbIn=XLSX.read(buf);el('fname').textContent='📄 '+f.name;processWb()}
+      try{wbBuf=buf;wbIn=XLSX.read(buf);autoDetect();el('fname').textContent='📄 '+f.name;processWb()}
       catch(e){el('fname').textContent='⚠️ تعذرت قراءة الملف. تأكد أنه ملف Excel سليم بصيغة xlsx.'}
     });
   });
@@ -265,70 +280,144 @@ var drop=el('drop');
 ['dragleave','drop'].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove('over')})});
 drop.addEventListener('drop',function(e){handleFile(e.dataTransfer.files[0])});
 
+function norm(c){return String(c==null?'':c).replace(/[ً-ٰٟ]/g,'').replace(/\s+/g,' ').trim()}
+function sheetRows(ws){return XLSX.utils.sheet_to_json(ws,{header:1,defval:'',raw:true})}
+function findHeader(rows){
+  for(var r=0;r<Math.min(rows.length,15);r++){
+    var h=rows[r].map(norm).join(' | ');
+    if(/(رقم التعريف|اللقب|الاسم|التقديرات|الإرشادات|تقويم|الفرض|الاختبار|appr|nom|name|grade)/i.test(h))return r;
+  }
+  return 0;
+}
+function autoDetect(){
+  var allText='', maxSeen=0;
+  wbIn.SheetNames.forEach(function(sn){
+    var rows=sheetRows(wbIn.Sheets[sn]);
+    var hi=findHeader(rows);
+    allText+=' '+rows.slice(0,hi+2).map(function(r){return r.map(norm).join(' ')}).join(' ');
+    rows.forEach(function(r){r.forEach(function(c){var n=Number(c);if(!isNaN(n)&&n>maxSeen&&n<=20)maxSeen=n})});
+  });
+  var lang='ar';
+  if(/(appréciation|remarque|nom|prénom|naissance|devoir|composition)/i.test(allText))lang='fr';
+  else if(/(appreciation|remark|surname|first name|birth|test|exam)/i.test(allText))lang='en';
+  var level='20m', levelName='التعليم المتوسط';
+  if(/(ابتدائي|primaire|primary|\/\s*10)/i.test(allText)&&!/تقويم النشاطات/.test(allText)){level='10';levelName='التعليم الابتدائي'}
+  else if(/(ثانوي|lycée|secondary)/i.test(allText)){level='20s';levelName='التعليم الثانوي'}
+  el('level').value=level; el('lang').value=lang;
+  var langName=lang==='ar'?'العربية':(lang==='fr'?'الفرنسية':'الإنجليزية');
+  detectedInfo='✓ تم اكتشاف الطور ('+levelName+') واللغة ('+langName+') تلقائياً من الملف — '+wbIn.SheetNames.length+' ورقة (قسم). يمكنك تغييرهما إن لزم، ثم نزّل الملف المعدّل.';
+  var d=el('detected'); d.textContent=detectedInfo; d.style.display='block';
+  renderPhrases();
+}
+function colFind(head,res){for(var i=0;i<head.length;i++){for(var j=0;j<res.length;j++){if(res[j].test(head[i]))return i}}return -1}
+function parseMark(s,max,errs,ctx){
+  s=String(s).trim(); if(s==='')return null;
+  if(/^-+$/.test(s)){errs.push(ctx+': شرطة «-» في خانة علامة، احذفها واكتب العلامة');return null}
+  if(/^\d+,\d+$/.test(s)){errs.push(ctx+': فاصلة بدل النقطة العشرية «'+s+'»، اكتبها '+s.replace(',','.'));return parseFloat(s.replace(',','.'))}
+  var n=Number(s);
+  if(isNaN(n)||!/^-?\d/.test(s)){errs.push(ctx+': قيمة غير رقمية في خانة علامة «'+s+'»');return null}
+  if(n<0||n>max){errs.push(ctx+': علامة خارج المجال 0–'+max+' «'+s+'»');return null}
+  return n;
+}
 function processWb(){
-  var max=+el('level').value, scale=max/20;
-  var wb=wbIn, errs=[], pupils=[], dist=[0,0,0,0,0,0,0];
-  wb.SheetNames.forEach(function(sn){
-    var ws=wb.Sheets[sn];
-    var rows=XLSX.utils.sheet_to_json(ws,{header:1,defval:''});
-    var hi=rows.findIndex(function(r){return r.some(function(c){return /إرشادات|تقديرات|ملاحظات|الاسم|اللقب/.test(String(c))})});
-    if(hi<0)hi=0;
-    var head=(rows[hi]||[]).map(function(c){return String(c).trim()});
-    var ir=head.findIndex(function(c){return /إرشادات|ملاحظات/.test(c)});
-    var ap=head.findIndex(function(c){return /تقديرات/.test(c)});
-    if(ir<0){ir=head.length;ws[XLSX.utils.encode_cell({r:hi,c:ir})]={t:'s',v:'الإرشادات'};head[ir]='الإرشادات'}
-    if(ap<0){ap=ir+1;ws[XLSX.utils.encode_cell({r:hi,c:ap})]={t:'s',v:'التقديرات'};head[ap]='التقديرات'}
-    var nameCol=head.findIndex(function(c){return /الاسم|اللقب|nom|name/i.test(c)});
-    var avgCol=head.findIndex(function(c){return /^المعدل$|معدل المادة|moyenne|average/i.test(c)});
-    var idCol=head.findIndex(function(c){return /^(رقم|الترتيب|#|n°|id)$/i.test(c)});
+  var max=maxMark(), scale=max/20;
+  var wb=wbBuf?XLSX.read(wbBuf):wbIn; /* نسخة جديدة كل مرة: لا تراكم ولا مساس بالأصل */
+  var all=el('allsheets').checked;
+  sheetResults=[]; var totErrs=[], totPupils=[], totDist=[0,0,0,0,0,0,0];
+  wb.SheetNames.forEach(function(sn,si){
+    var ws=wb.Sheets[sn], rows=sheetRows(ws), hi=findHeader(rows);
+    var head=(rows[hi]||[]).map(norm);
+    var res={name:sn,pupils:[],errs:[],dist:[0,0,0,0,0,0,0],processed:all||si===curSheet};
+    if(!res.processed){sheetResults.push(res);return}
+    var ir=colFind(head,[/الإرشادات|الارشادات|ملاحظات|remarque|remark/i]);
+    var ap=colFind(head,[/التقديرات|تقديرات|appréciation|appreciation/i]);
+    var last=head.length; while(last>0&&head[last-1]==='')last--;
+    if(ap<0){ap=last++;ws[XLSX.utils.encode_cell({r:hi,c:ap})]={t:'s',v:'التقديرات'}}
+    if(ir<0){ir=last++;ws[XLSX.utils.encode_cell({r:hi,c:ir})]={t:'s',v:'الإرشادات'}}
+    var idCol=colFind(head,[/رقم التعريف|رقم التسجيل|matricule|id/i]);
+    var famCol=colFind(head,[/^اللقب$|اللقب|nom de famille|surname/i]);
+    var givCol=colFind(head,[/^الاسم$|الاسم|prénom|first name/i]);
+    var nameCol=givCol>=0?givCol:colFind(head,[/الاسم واللقب|nom et prénom|full name/i]);
+    var taqCol=colFind(head,[/تقويم النشاطات|التقويم المستمر|تقويم|évaluation continue|continuous/i]);
+    var fardCol=colFind(head,[/الفرض|فرض|devoir|quiz/i]);
+    var examCol=colFind(head,[/الاختبار|اختبار|composition|exam/i]);
+    var avgCol=colFind(head,[/^المعدل$|معدل المادة|moyenne|average/i]);
+    var skip={}; [ir,ap,idCol,famCol,givCol].forEach(function(c){if(c>=0)skip[c]=1});
     for(var r=hi+1;r<rows.length;r++){
       var row=rows[r];
       if(!row.some(function(c){return String(c).trim()!==''}))continue;
-      var name=nameCol>=0?String(row[nameCol]||'').trim():'';
-      var marks=[], avg=null;
-      row.forEach(function(c,ci){
-        if(ci===ir||ci===ap||ci===nameCol||ci===idCol)return;
-        var s=String(c).trim(); if(s==='')return;
-        if(/^-+$/.test(s)){errs.push('سطر '+(r+1)+(name?' ('+name+')':'')+': شرطة «-» في خانة علامة، احذفها واكتب العلامة');return}
-        var isAvg=(ci===avgCol);
-        if(/^\d+,\d+$/.test(s)){
-          errs.push('سطر '+(r+1)+(name?' ('+name+')':'')+': فاصلة بدل النقطة العشرية «'+s+'»، اكتبها '+s.replace(',','.'));
-          var v=parseFloat(s.replace(',','.'));
-          if(isAvg)avg=v; else marks.push(v);
-          return;
-        }
-        var n=Number(s);
-        if(!isNaN(n)&&/^-?\d/.test(s)){
-          if(n<0||n>max)errs.push('سطر '+(r+1)+(name?' ('+name+')':'')+': علامة خارج المجال 0–'+max+' «'+s+'»');
-          else if(isAvg)avg=n; else marks.push(n);
-        }
-      });
-      if(avg===null&&marks.length)avg=marks.reduce(function(a,b){return a+b},0)/marks.length;
-      if(avg===null){errs.push('سطر '+(r+1)+(name?' ('+name+')':'')+': لا علامات، الخانات فارغة');continue}
-      if(avg<0||avg>max){errs.push('سطر '+(r+1)+(name?' ('+name+')':'')+': المعدل خارج المجال 0–'+max);continue}
+      var name=((famCol>=0?String(row[famCol]||'').trim():'')+' '+(nameCol>=0&&nameCol!==famCol?String(row[nameCol]||'').trim():'')).trim();
+      if(!name&&idCol>=0)name=String(row[idCol]||'').trim();
+      if(!name)continue;
+      var ctx='ورقة '+sn+'، سطر '+(r+1)+' ('+name+')';
+      /* رقم التعريف نصاً كما هو، دون أي تغيير في أرقامه */
+      if(idCol>=0){var idc=ws[XLSX.utils.encode_cell({r:r,c:idCol})];
+        if(idc&&idc.v!==''&&idc.v!=null){idc.t='s';idc.v=String(idc.v);idc.z='@'}}
+      var taq=taqCol>=0?parseMark(row[taqCol],max,res.errs,ctx):null;
+      var fard=fardCol>=0?parseMark(row[fardCol],max,res.errs,ctx):null;
+      var exam=examCol>=0?parseMark(row[examCol],max,res.errs,ctx):null;
+      var avg=null, marks=[taq,fard,exam].filter(function(x){return x!==null});
+      if(taq!==null&&fard!==null&&exam!==null&&max===20){
+        avg=((taq+fard)/2+exam*2)/3; /* معدل المادة: ((تقويم+فرض)/2 + اختبار×2)/3 */
+      }else if(avgCol>=0){
+        avg=parseMark(row[avgCol],max,res.errs,ctx);
+        if(avg!==null)marks=[avg];
+      }
+      if(avg===null&&marks.length<3){
+        var extra=[];
+        row.forEach(function(c,ci){if(skip[ci]||ci===taqCol||ci===fardCol||ci===examCol||ci===avgCol)return;
+          if(/ميلاد|naissance|birth/i.test(head[ci]||''))return;
+          var s=String(c).trim(); if(/^\d{4}-\d{2}-\d{2}/.test(s))return;
+          var v=parseMark(c,max,[],ctx); if(v!==null)extra.push(v)});
+        if(avg===null&&extra.length&&!marks.length){marks=extra;avg=extra.reduce(function(a,b){return a+b},0)/extra.length}
+        else if(avg===null&&marks.length)avg=marks.reduce(function(a,b){return a+b},0)/marks.length;
+      }
+      if(avg===null){res.errs.push(ctx+': لا علامات، الخانات فارغة');continue}
       var bi=6;
       for(var i=0;i<7;i++){if(avg>=BAND_EDGES[i]*scale&&avg<BAND_EDGES[i+1]*scale+(i===6?0.01:0)){bi=i;break}}
-      dist[bi]++;
+      res.dist[bi]++; totDist[bi]++;
       var ph=el('ph'+bi).value, apv=el('ap'+bi).value;
-      ws[XLSX.utils.encode_cell({r:r,c:ir})]={t:'s',v:ph};
       ws[XLSX.utils.encode_cell({r:r,c:ap})]={t:'s',v:apv};
-      pupils.push({name:name||('سطر '+(r+1)),marks:marks,avg:avg,bi:bi,ph:ph,ap:apv});
+      ws[XLSX.utils.encode_cell({r:r,c:ir})]={t:'s',v:ph};
+      var pu={name:name,marks:marks,avg:avg,bi:bi,ph:ph,ap:apv,sheet:sn};
+      res.pupils.push(pu); totPupils.push(pu);
     }
+    /* توسيع مجال الورقة إن أضفنا عموداً */
+    var ref=XLSX.utils.decode_range(ws['!ref']||'A1');
+    if(last-1>ref.e.c){ref.e.c=last-1;ws['!ref']=XLSX.utils.encode_range(ref)}
+    totErrs=totErrs.concat(res.errs);
+    sheetResults.push(res);
   });
   wbOut=wb;
-  renderResult(pupils,dist,errs,max);
+  if(curSheet>=sheetResults.length)curSheet=0;
+  renderResult(totPupils,totDist,totErrs,max);
 }
-function renderResult(pupils,dist,errs,max){
-  el('xresult').style.display='';
+function statCards(pupils,max){
   var avgs=pupils.map(function(p){return p.avg});
   var classAvg=avgs.length?avgs.reduce(function(a,b){return a+b},0)/avgs.length:0;
   var pass=avgs.filter(function(a){return a>=max/2}).length;
-  el('xstats').innerHTML=
-    '<div class="stat"><b>'+pupils.length+'</b><span>تلميذ عولج</span></div>'
+  return '<div class="stat"><b>'+pupils.length+'</b><span>تلميذ عولج</span></div>'
     +'<div class="stat"><b>'+fmt(classAvg)+'</b><span>معدل القسم من '+max+'</span></div>'
     +'<div class="stat"><b>'+(avgs.length?fmt(Math.max.apply(null,avgs)):'—')+'</b><span>أعلى معدل</span></div>'
     +'<div class="stat"><b>'+(avgs.length?fmt(Math.min.apply(null,avgs)):'—')+'</b><span>أدنى معدل</span></div>'
-    +'<div class="stat"><b>'+(avgs.length?Math.round(pass*100/avgs.length)+'%':'—')+'</b><span>نسبة الحاصلين على المعدل</span></div>'
+    +'<div class="stat"><b>'+(avgs.length?Math.round(pass*100/avgs.length)+'%':'—')+'</b><span>نسبة الحاصلين على المعدل</span></div>';
+}
+function showSheet(i){curSheet=i;if(!el('allsheets').checked){processWb();return}renderSheet()}
+function renderSheet(){
+  var max=maxMark(), res=sheetResults[curSheet]||{pupils:[],name:''};
+  el('sheetpills').innerHTML=sheetResults.map(function(r,i){
+    return '<button type="button" class="'+(i===curSheet?'on':'')+'" onclick="showSheet('+i+')">📄 '+esc(r.name)+' ('+r.pupils.length+')</button>';
+  }).join('');
+  el('sheetstats').innerHTML=statCards(res.pupils,max);
+  el('xpreview').innerHTML='<tr><th>التلميذ</th><th>تقويم / فرض / اختبار</th><th>معدل المادة</th><th>التقديرات</th><th>الإرشادات</th></tr>'
+    +res.pupils.map(function(p){
+      return '<tr><td>'+esc(p.name)+'</td><td dir="ltr">'+p.marks.map(fmt).join(' ; ')+'</td><td><b>'+fmt(p.avg)+'</b></td><td>'+esc(p.ap)+'</td><td style="text-align:right">'+esc(p.ph)+'</td></tr>';
+    }).join('');
+}
+function renderResult(pupils,dist,errs,max){
+  el('xresult').style.display='';
+  el('xstats').innerHTML=statCards(pupils,max)
+    +'<div class="stat"><b>'+sheetResults.filter(function(r){return r.processed}).length+'</b><span>ورقة (قسم) عولجت</span></div>'
     +'<div class="stat"><b>'+errs.length+'</b><span>تنبيه في التقرير</span></div>';
   var maxDist=Math.max.apply(null,dist.concat([1]));
   el('xdist').innerHTML=dist.map(function(c,i){
@@ -339,10 +428,8 @@ function renderResult(pupils,dist,errs,max){
   el('xreport').innerHTML=errs.length
     ? errs.map(function(e){return '<li class="err">⚠️ '+esc(e)+'</li>'}).join('')
     : '<li class="ok">✅ لا أخطاء. الملف جاهز للتنزيل والإدراج في الرقمنة.</li>';
-  el('xpreview').innerHTML='<tr><th>التلميذ</th><th>العلامات</th><th>المعدل</th><th>الإرشادات</th><th>التقديرات</th></tr>'
-    +pupils.map(function(p){
-      return '<tr><td>'+esc(p.name)+'</td><td dir="ltr">'+p.marks.map(fmt).join(' ; ')+'</td><td><b>'+fmt(p.avg)+'</b></td><td style="text-align:right">'+esc(p.ph)+'</td><td>'+esc(p.ap)+'</td></tr>';
-    }).join('');
+  el('dlsummary').textContent='✅ عولج '+pupils.length+' تلميذاً في '+sheetResults.filter(function(r){return r.processed}).length+' ورقة — رقم التعريف وتاريخ الميلاد كما هما';
+  renderSheet();
   el('xresult').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function downloadXlsx(){
@@ -360,21 +447,27 @@ function loadSample(){
   });
 }
 function buildSample(){
-  var data=[['رقم','الاسم واللقب','التقويم','الفرض','الاختبار','الإرشادات','التقديرات'],
-    [1,'أمين بن عمر',12,14,13,'',''],
-    [2,'سارة حمدي',16,15,17,'',''],
-    [3,'يوسف قادري',8,9,7,'',''],
-    [4,'مريم زروقي','14,5',15,16,'',''],
-    [5,'خالد بن يوسف','-',10,11,'',''],
-    [6,'نور الهدى عمراني',19,18,20,'',''],
-    [7,'إسلام بوقرة',5,6,4,'',''],
-    [8,'ليان مرابط',11,12,10,'','']];
-  var ws=XLSX.utils.aoa_to_sheet(data);
+  function sheet(rows){
+    var head=['رقم التعريف','اللقب','الاسم','تاريخ الميلاد','معدل تقويم النشاطات /20','الفرض /20','الاختبار /20','التقديرات'];
+    var ws=XLSX.utils.aoa_to_sheet([[],[],[],[],[],[],[],head].concat(rows));
+    rows.forEach(function(_,i){var c=ws[XLSX.utils.encode_cell({r:8+i,c:0})];c.t='s';c.z='@'});
+    return ws;
+  }
   wbIn=XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wbIn,ws,'القسم');
+  XLSX.utils.book_append_sheet(wbIn,sheet([
+    ['11014320103528','مثال','أمين','2014-10-21',19,18,10,''],
+    ['10014320101089','تجريبي','سارة','2014-04-08',10,4,13.5,''],
+    ['10015320100007','نموذج','يوسف','2015-01-01',15,8,10,''],
+    ['14015320102857','عينة','مريم','2015-03-17',10,5,3.5,'']]),'220002');
+  XLSX.utils.book_append_sheet(wbIn,sheet([
+    ['11013320100371','مثال','ليلى','2013-02-04',12,7,5.5,''],
+    ['11013200103282','تجريبي','خالد','2013-06-03',14,9,5.5,''],
+    ['11014031901794','نموذج','نور','2014-06-18',10,8,10,'']]),'220003');
+  wbBuf=XLSX.write(wbIn,{type:'array',bookType:'xlsx'});
+  wbIn=XLSX.read(wbBuf);
   fileName='مثال-جاهز.xlsx';
-  el('fname').textContent='📄 مثال جاهز للتجربة — فيه خطآن مقصودان (فاصلة وشرطة) لترى تقرير الأخطاء';
-  processWb();
+  el('fname').textContent='📄 مثال جاهز بهيكل ملف الرقمنة الحقيقي (ورقتان، بيانات وهمية)';
+  autoDetect(); processWb();
 }
 /* ---- الوضع اليدوي ---- */
 var SAMPLE_PASTE='أمين بن عمر؛12؛14؛13\nسارة حمدي؛16؛15؛17\nيوسف قادري؛8؛9؛7';
