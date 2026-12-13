@@ -1,0 +1,64 @@
+# سلسلة اليقين — Math Compass
+
+> Free educational tools, maths lessons and books by Sid Ahmed Gueffaf (قفاف سيد أحمد), Algerian middle-school maths teacher. Tools run entirely in the browser; no data is sent to a server.
+
+## Free tools (50)
+
+- [حجز وإدراج ملاحظات الرقمنة Excel — تقديرات الأساتذة مجانًا](https://math.getyaquen.com/tools/01-marks-raqmana.html): حجز وإدراج ملاحظات الرقمنة والتقديرات تلقائياً في ملف Excel للابتدائي والمتوسط والثانوي: اختر الملف، اختر المستوى واللغة، راجع المعاينة والأخطاء وإحصائيات القسم، ثم نزّل الملف المعدّل. مجانًا، والمعالجة داخل متصفحك دون رفع نقاط التلاميذ إلى أي خادم.
+- [كشف النقاط للطباعة — أداة مجانية](https://math.getyaquen.com/tools/02-bulletins.html): إنشاء كشوف نقاط التلاميذ جاهزة للطباعة بالتوقيع والختم. رتّب التلاميذ حسب المعدل واطبع كشف كل تلميذ في صفحة A4 نظيفة.
+- [حساب المعدل بالمعاملات — أداة مجانية](https://math.getyaquen.com/tools/03-average-coefficients.html): حساب المعدل الفصلي والسنوي بمعاملات المواد للمتوسط. أدخل علامة كل مادة ومعاملها فيظهر المعدل الفصلي والسنوي فوراً.
+- [قوائم الأقسام والأفواج — أداة مجانية](https://math.getyaquen.com/tools/04-class-lists.html): توزيع التلاميذ على الأقسام والأفواج بعدل وتوازن. وازن الأقسام حسب الجنس والمعدل ثم اطبع قائمة كل فوج على حدة.
+- [مذكرة تحضير درس رياضيات — أداة مجانية](https://math.getyaquen.com/tools/05-lesson-prep.html): قالب مذكرة تحضير درس رسمي قابل للملء والطباعة للأساتذة. املأ الكفاءة والوضعية والأنشطة مرة واحدة واحفظ المذكرة للطباعة.
+- [فروض واختبارات رياضيات بالتصحيح — أداة مجانية](https://math.getyaquen.com/tools/06-test-generator.html): إنشاء فرض رياضيات مع التصحيح وسلم التنقيط من بنك تمارين. اختر المستوى والمقطع وعدد التمارين فيتولد فرض كامل مع الحل.
+- [جدول التوقيت الأسبوعي — أداة مجانية](https://math.getyaquen.com/tools/07-timetable.html): إنشاء جدول توقيت الأستاذ أو القسم قابل للطباعة. ضع الحصص في شبكة الأسبوع واطبع جدول الأستاذ أو القسم مباشرة.
+- [سجل الغيابات والتأخرات — أداة مجانية](https://math.getyaquen.com/tools/08-absence-register.html): سجل شهري لغيابات وتأخرات التلاميذ مع الإحصاء. سجّل الغياب والتأخر يوماً بيوم واحسب نسبة الحضور آخر الشهر.
+- [محضر مجلس القسم — أداة مجانية](https://math.getyaquen.com/tools/09-council-minutes.html): إنشاء محضر مجلس القسم مع ملاحظات تلقائية حسب المعدلات. أدخل معدلات القسم فتُقترح الملاحظات ويُطبع المحضر جاهزاً للإمضاء.
+- [شهادات تقدير وتفوق جاهزة — أداة مجانية](https://math.getyaquen.com/tools/10-certificates.html): إنشاء شهادات تقدير وتفوق بالأسماء دفعة واحدة للطباعة. الصق أسماء المتفوقين فتتولد شهادات أنيقة جاهزة للقص والتوزيع.
+- [حساب معدل شهادة التعليم المتوسط BEM — أداة مجانية](https://math.getyaquen.com/tools/11-bem-calculator.html): حساب المعدل المتوقع في BEM وكم تحتاج للنجاح. جرّب علامات متوقعة واعرف كم تحتاج في كل مادة لبلوغ النجاح.
+- [ملاحظات كشف النقاط والإرشادات والتقديرات — أداة مجانية](https://math.getyaquen.com/tools/12-report-remarks.html): عبارات إرشادات وتقديرات جاهزة حسب معدل التلميذ. اختر المعدل فتحصل على تقدير وإرشاد مناسبين لكشف النقاط.
+- [قائمة أدوات الدخول المدرسي — أداة مجانية](https://math.getyaquen.com/tools/13-supplies-list.html): قائمة الأدوات والوثائق المدرسية للولي قابلة للطباعة. علّم ما اشتريته من أدوات ووثائق واطبع القائمة للولي أو التلميذ.
+- [استدعاء ولي التلميذ — أداة مجانية](https://math.getyaquen.com/tools/14-parent-summons.html): إنشاء استدعاءات وإشعارات الأولياء دفعة واحدة للطباعة. الصق الأسماء وسبب الاستدعاء فتُطبع الاستدعاءات دفعة واحدة.
+- [التوزيع السنوي للدروس — أداة مجانية](https://math.getyaquen.com/tools/15-annual-plan.html): توزيع المقاطع والدروس على أسابيع السنة قابل للطباعة. وزّع المقاطع والدروس على أسابيع السنة مع العطل والفروض.
+- [حساب معدل التلميذ — أداة مجانية](https://math.getyaquen.com/tools/16-student-average.html): احسب معدلك وكم تحتاج في الفرض القادم لبلوغ هدفك. أدخل علاماتك وهدفك فيحسب معدلك وكم تحتاج في الفرض القادم.
+- [اختبار تشخيصي رياضيات — أداة مجانية](https://math.getyaquen.com/tools/17-diagnostic-test.html): اختبار رياضيات تشخيصي لكل مستوى مع تصحيح فوري ونتيجة. أجب عن أسئلة قصيرة فيظهر مستواك ونقاط ضعفك مع التصحيح.
+- [جدول مراجعة شهادة التعليم المتوسط — أداة مجانية](https://math.getyaquen.com/tools/18-bem-revision-plan.html): خطة مراجعة يومية لشهادة التعليم المتوسط قابلة للطباعة. قسّم دروس السنة على أيام المراجعة قبل الشهادة واطبع الخطة.
+- [ملخص قواعد الرياضيات للمتوسط — أداة مجانية](https://math.getyaquen.com/tools/19-rule-cards.html): بطاقات قواعد رياضيات مجانية للطباعة لكل مستوى متوسط. اطبع بطاقات القواعد الأساسية لكل مستوى متوسط والصقها في الكراس.
+- [تمارين حساب ذهني — أداة مجانية](https://math.getyaquen.com/tools/20-mental-maths.html): مولّد تمارين حساب ذهني يومية مع الإجابات. ولّد تمارين حساب ذهني يومية بمستوى متدرج مع الإجابات للتصحيح.
+- [تحويل الوحدات والكسور — أداة مجانية](https://math.getyaquen.com/tools/21-converters.html): تحويل الطول والكتلة والكسور إلى نسب مئوية واختزالها. حوّل الأطوال والكتل والسعات واختزل الكسور وحولها إلى نسب.
+- [رسم الدوال وجدول القيم — أداة مجانية](https://math.getyaquen.com/tools/22-function-plotter.html): رسم دالة خطية أو تربيعية مع جدول قيمها. أدخل معادلتي الدالة فيُرسم المنحنى ويُبنى جدول القيم تلقائياً.
+- [حساب PGCD وPPCM — أداة مجانية](https://math.getyaquen.com/tools/23-pgcd.html): حساب القاسم المشترك الأكبر PGCD والمضاعف المشترك بخوارزمية إقليدس. أدخل عددين فيظهر PGCD وPPCM مع خطوات خوارزمية إقليدس كاملة.
+- [تحدي رياضيات للتلاميذ — أداة مجانية](https://math.getyaquen.com/tools/24-weekly-challenge.html): تحدي رياضيات أسبوعي للتلاميذ مع التحقق من الإجابة والمشاركة. انشر تحدي الأسبوع وشاركه مع التلاميذ وتحقق من الإجابة فوراً.
+- [اختيار الشعبة بعد شهادة التعليم المتوسط — أداة مجانية](https://math.getyaquen.com/tools/25-stream-guide.html): مساعدة الأولياء والتلاميذ على اختيار الشعبة في الثانوي حسب الميول والمعدلات. قارن الشعب حسب معدلاتك وميولك قبل اختيار التوجيه في الثانوي.
+- [التحقق من صحة المعلومات قبل الرقمنة — أداة مجانية](https://math.getyaquen.com/tools/26-raqmana-audit.html): فحص أسماء وتواريخ ونقاط التلاميذ وكشف التكرار قبل الرقمنة. افحص الأسماء والتواريخ والنقاط واكشف التكرار قبل رفع الملف.
+- [إحصائيات نجاح التلاميذ — أداة مجانية](https://math.getyaquen.com/tools/27-success-stats.html): حساب نسبة النجاح ومعدل كل قسم ومادة مع رسم بياني. احسب نسبة النجاح ومعدل كل قسم ومادة مع رسم بياني واضح.
+- [تقرير زيارة تفتيش الأستاذ — أداة مجانية](https://math.getyaquen.com/tools/28-inspection-report.html): قالب تقرير زيارة صفية أو تفتيش جاهز للملء والطباعة. املأ ملاحظات الزيارة الصفية واطبع التقرير بصيغة رسمية مرتبة.
+- [سجل المكتبة المدرسية — أداة مجانية](https://math.getyaquen.com/tools/29-library-register.html): سجل بسيط لإعارة كتب ووسائل المؤسسة مع تتبع الإرجاع. تتبع إعارة الكتب والوسائل وتواريخ الإرجاع دون دفتر ورقي.
+- [بطاقة التلميذ للطباعة — أداة مجانية](https://math.getyaquen.com/tools/30-student-cards.html): إنشاء بطاقات تلميذ وانخراط بالأسماء جاهزة للطباعة والقص. الصق الأسماء والأقسام فتُطبع بطاقات التلاميذ جاهزة للقص.
+- [حاسبة معدل البكالوريا بالمعاملات — مجانًا](https://math.getyaquen.com/tools/31-bac-average.html): حساب معدل البكالوريا حسب الشعبة والمعاملات الرسمية: أدخل علامات المواد فيظهر المعدل وكم تحتاج للنجاح أو لتقدير أعلى.
+- [حاسبة التقويم المستمر ومعدل المادة — مجانًا](https://math.getyaquen.com/tools/32-continuous-assessment.html): حساب التقويم المستمر ومعدل المادة في المتوسط والثانوي: أدخل التقويم والفرض والاختبار فيظهر معدل المادة فوراً.
+- [حاسبة المعدل الفصلي لكل مادة — مجانًا](https://math.getyaquen.com/tools/33-term-subject-average.html): حساب المعدل الفصلي لكل مادة بالمعاملات: أدخل معدلات المواد فيظهر المعدل العام للفصل وكم تحتاج لهدفك.
+- [جدول سلم التنقيط والتصحيح — مجانًا](https://math.getyaquen.com/tools/34-grading-scale.html): جدول سلم التنقيط والتصحيح جاهز للطباعة: حوّل عدد الإجابات الصحيحة إلى علامة من عشرين أو من عشرة فوراً.
+- [قرعة اختيار تلميذ عشوائياً — مجانًا](https://math.getyaquen.com/tools/35-random-name-picker.html): قرعة اختيار تلميذ عشوائياً للمشاركة أو التصحيح دون تكرار: الصق أسماء القسم واختر اسماً بضغطة واحدة.
+- [مولّد مجموعات عشوائية متوازنة — مجانًا](https://math.getyaquen.com/tools/36-random-groups.html): مولّد مجموعات عشوائية متوازنة للقسم: الصق الأسماء واختر عدد المجموعات فيتوزع التلاميذ بعدل بضغطة واحدة.
+- [مؤقت القسم والعد التنازلي — مجانًا](https://math.getyaquen.com/tools/37-classroom-timer.html): مؤقت القسم والعد التنازلي الكبير للسبورة: مؤقت واضح للفروض والأنشطة مع تنبيه صوتي عند انتهاء الوقت.
+- [حاسبة الكسور بخطوات الحل — مجانًا](https://math.getyaquen.com/tools/38-fractions-calculator.html): حاسبة الكسور بخطوات الحل: جمع وطرح وضرب وقسمة الكسور مع الاختزال إلى أبسط صورة وشرح كل خطوة.
+- [Equation Solver with Steps — Free](https://math.getyaquen.com/tools/39-equation-solver.html): Solve linear and quadratic equations step by step for free: enter the coefficients and see every step, the discriminant and the solutions.
+- [Calculateur de Pourcentage — Gratuit](https://math.getyaquen.com/tools/40-percentage-calculator.html): Calculateur de pourcentage gratuit : calculer un pourcentage, une augmentation ou une réduction avec le détail du calcul.
+- [Calculadora de Áreas y Volúmenes — Gratis](https://math.getyaquen.com/tools/41-area-volume.html): Calculadora de áreas y volúmenes gratuita: áreas de figuras planas y volúmenes de cuerpos geométricos con las fórmulas paso a paso.
+- [حاسبة الإحصاء: الوسط والوسيط والمنوال — مجانًا](https://math.getyaquen.com/tools/42-statistics.html): حاسبة الإحصاء: الوسط الحسابي والوسيط والمنوال والمدى من قائمة أعداد، مع ترتيب القيم وشرح كل مؤشر.
+- [تحليل عدد إلى عوامل أولية — مجانًا](https://math.getyaquen.com/tools/43-prime-factorization.html): تحليل عدد إلى جداء عوامل أولية بخطوات القسمة المتتالية: أدخل العدد فيظهر التحليل الكامل مرتباً.
+- [Calculateur Pythagore — Gratuit](https://math.getyaquen.com/tools/44-pythagoras.html): Calculateur Pythagore gratuit : calculer l&#x27;hypoténuse ou un côté de l&#x27;angle droit avec le théorème de Pythagore, étapes comprises.
+- [Trigonometry Calculator — Free](https://math.getyaquen.com/tools/45-trigonometry.html): Trigonometry calculator in degrees: sin, cos and tan with the inverse functions and a clear right-triangle explanation.
+- [Generador de Fichas de Operaciones — Gratis](https://math.getyaquen.com/tools/46-worksheet-generator.html): Generador de fichas de operaciones imprimibles: sumas, restas, multiplicaciones y divisiones con soluciones para corregir.
+- [جداول الضرب للطباعة والحفظ — مجانًا](https://math.getyaquen.com/tools/47-multiplication-tables.html): جداول الضرب من واحد إلى اثني عشر جاهزة للطباعة والحفظ، مع اختبار سريع للتحقق من إتقان كل جدول.
+- [Maths Flashcards Generator — Free](https://math.getyaquen.com/tools/48-flashcards.html): Printable maths flashcards generator: times tables, fractions and vocabulary cards ready to print, cut and practise.
+- [Papier Millimétré à Imprimer — Gratuit](https://math.getyaquen.com/tools/49-graph-paper.html): Papier millimétré et quadrillé à imprimer en A4 : choisissez la taille des carreaux et imprimez une feuille propre pour vos graphiques.
+- [مخطط جلوس القسم — مجانًا](https://math.getyaquen.com/tools/50-seating-plan.html): مخطط جلوس القسم قابل للطباعة: وزّع التلاميذ على الطاولات في مخطط واضح يعلّق في القسم أو يحفظ عند الأستاذ.
+
+## Pages
+
+- [Algerian site](https://math.getyaquen.com/): سلسلة اليقين books 1AM-4AM, student and teacher apps (مجاني).
+- [Gulf](https://math.getyaquen.com/gulf.html): الرياضيات بوضوح.
+- [Français](https://math.getyaquen.com/fr.html): Maths 3e et 4e.
+- [English](https://math.getyaquen.com/en.html): Grade 7 and Grade 8 maths.
+- [Español](https://math.getyaquen.com/es.html): matemáticas en español.
