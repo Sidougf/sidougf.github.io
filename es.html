@@ -1,45 +1,73 @@
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matemáticas 1.º ESO | Brújula de Mates — lecciones y ejercicios resueltos</title>
-<meta name="description" content="Matemáticas de ESO paso a paso: fracciones, enteros, porcentajes y álgebra, con ejercicios resueltos cada día para practicar sin miedo.">
+<meta name="description" content="Matemáticas de la ESO paso a paso: fracciones, teorema de Pitágoras, números enteros, porcentajes y ecuaciones, con ejercicios resueltos cada día.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matemáticas 1.º ESO | Brújula de Mates — lecciones y ejercicios resueltos">
+<meta property="og:description" content="Matemáticas de la ESO paso a paso: fracciones, teorema de Pitágoras, números enteros, porcentajes y ecuaciones, con ejercicios resueltos cada día.">
+<meta property="og:url" content="https://math.getyaquen.com/es.html">
+<meta property="og:image" content="teacher.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%230a1a38' stroke='%23d9a93b' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%23f0c75e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Amiri',serif;background:radial-gradient(1200px 600px at 50% -10%,#16305e 0%,#0a1a38 55%,#06122a 100%);color:#f5eeda;min-height:100vh}
-.wrap{max-width:640px;margin:0 auto;padding:40px 20px 32px;text-align:center}
-.badge{width:104px;height:104px;margin:0 auto 18px;border:4px solid #d9a93b;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:700;color:#f0c75e;background:#0d2147;box-shadow:0 0 0 6px rgba(217,169,59,.15)}
-h1{font-size:40px;line-height:1.25;color:#fff}
-.promise{font-size:21px;color:#e8d9ae;margin:10px 0 26px;line-height:1.6}
-.btn{display:block;background:linear-gradient(180deg,#f0c75e,#d9a93b);color:#1a1405;text-decoration:none;font-size:21px;font-weight:700;padding:15px 18px;border-radius:14px;margin:12px 0}
-.btn.alt{background:#122a55;color:#f5eeda;border:1px solid #d9a93b}
-.card{background:rgba(255,255,255,.05);border:1px solid rgba(217,169,59,.45);border-radius:16px;padding:20px;margin:26px 0;text-align:start}
-.card h2{font-size:26px;color:#f0c75e;margin-bottom:10px;text-align:center}
-.card p{font-size:19px;line-height:1.7}
-.book{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(217,169,59,.25)}
-.book:last-child{border-bottom:none}
-.book b{font-size:20px}
-.book a{background:#d9a93b;color:#1a1405;text-decoration:none;font-weight:700;padding:8px 16px;border-radius:10px;white-space:nowrap}
-.gift{font-size:19px;color:#e8d9ae;margin:6px 0 0;line-height:1.7}
-footer{margin-top:30px;font-size:17px;color:#b9c4dd}
-@media(max-width:480px){h1{font-size:32px}.promise{font-size:19px}}
+:root{--gold:#d9a93b;--gold2:#f0c75e;--ink:#f5eeda;--mut:#b9c4dd;--card:rgba(255,255,255,.05);--line:rgba(217,169,59,.45)}
+html{scroll-behavior:smooth}
+body{font-family:'Amiri',serif;background:radial-gradient(1200px 620px at 50% -10%,#16305e 0%,#0a1a38 55%,#06122a 100%);color:var(--ink);min-height:100vh;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:44px 20px 36px}
+.hero{text-align:center;padding:14px 0 8px}
+.photo{width:168px;height:168px;object-fit:cover;border-radius:50%;border:5px solid var(--gold);box-shadow:0 0 0 8px rgba(217,169,59,.16),0 18px 40px rgba(0,0,0,.45);background:#fff}
+h1{font-size:46px;line-height:1.25;color:#fff;margin-top:18px}
+.promise{font-size:22px;color:#e8d9ae;margin:10px auto 24px;max-width:640px}
+.cta{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;text-decoration:none;font-size:22px;font-weight:700;padding:15px 34px;border-radius:14px;box-shadow:0 10px 24px rgba(217,169,59,.35);transition:transform .15s,box-shadow .15s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(217,169,59,.45)}
+.trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:28px 0 6px}
+.trust span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 18px;font-size:18px;color:#e8d9ae}
+section{margin-top:38px}
+h2{font-size:30px;color:var(--gold2);text-align:center;margin-bottom:6px}
+.sub{text-align:center;color:var(--mut);font-size:19px;margin-bottom:20px}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.book{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center;transition:transform .15s,border-color .15s}
+.book:hover{transform:translateY(-3px);border-color:var(--gold2)}
+.book img{width:150px;max-width:80%;border-radius:8px;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.book h3{font-size:23px;color:#fff;margin:12px 0 4px}
+.book p{color:var(--mut);font-size:17px;margin-bottom:14px}
+.buy{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;text-decoration:none;font-weight:700;font-size:19px;padding:10px 26px;border-radius:11px;transition:transform .15s}
+.buy:hover{transform:translateY(-2px)}
+.soon{display:flex;align-items:center;justify-content:center;min-height:190px;font-size:26px;color:var(--gold2);border:1px dashed var(--line);border-radius:18px;background:var(--card);text-align:center;padding:20px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.lesson{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 14px;text-align:center;text-decoration:none;color:var(--ink);font-size:20px;font-weight:700;transition:transform .15s,border-color .15s,background .15s}
+.lesson:hover{transform:translateY(-3px);border-color:var(--gold2);background:rgba(217,169,59,.1)}
+.lesson small{display:block;font-weight:400;color:var(--mut);font-size:16px;margin-top:5px}
+.gift{background:linear-gradient(160deg,rgba(217,169,59,.18),rgba(217,169,59,.05));border:1px solid var(--gold);border-radius:20px;padding:28px 24px;text-align:center}
+.gift p{font-size:20px;color:#e8d9ae;max-width:600px;margin:0 auto 18px}
+.channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.btn{display:block;text-align:center;background:#122a55;color:var(--ink);border:1px solid var(--gold);text-decoration:none;font-size:20px;font-weight:700;padding:14px 16px;border-radius:14px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#1a3868}
+.btn.main{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;border:none}
+footer{margin-top:44px;padding-top:20px;border-top:1px solid rgba(217,169,59,.3);text-align:center;font-size:17px;color:var(--mut)}
+@media(max-width:520px){h1{font-size:34px}.promise{font-size:20px}.photo{width:140px;height:140px}h2{font-size:26px}}
 </style>
 </head>
 <body>
 <main class="wrap">
-<div class="badge">B</div>
+<header class="hero">
+<img class="photo" src="teacher.jpg" alt="Brújula de Mates" width="168" height="168">
 <h1>Brújula de Mates</h1>
-<p class="promise">Las matemáticas de la ESO explicadas paso a paso, con ejercicios resueltos cada día.</p>
-<a class="btn" href="https://www.instagram.com/brujulademates">Síguenos en Instagram</a>
-<a class="btn alt" href="https://t.me/brujulademates">Canal de Telegram</a>
-<a class="btn alt" href="https://brujulademates.blogspot.com/">El blog: lecciones y ejercicios escritos</a>
-<a class="btn alt" href="https://www.pinterest.com/brujulademates">Pinterest: fichas y ejercicios</a>
-<section class="card"><h2>Nuestro libro</h2><p>El libro de ejercicios está en camino: próximamente. Sigue el canal y serás de los primeros en saberlo.</p></section>
-<p class="gift">Regalo gratuito: ejercicios resueltos nuevos cada día en el blog y en nuestras redes.</p>
-<footer>Brújula de Mates — Sid Ahmed Gueffaf</footer>
+<p class="promise">Las matemáticas de la ESO explicadas paso a paso, con ejemplos resueltos cada día para entender, practicar y aprobar con confianza.</p>
+<a class="cta" href="https://brujulademates.blogspot.com/">Ver las lecciones en el blog</a>
+<div class="trust"><span>Profesor de matemáticas</span><span>Lecciones cada día</span><span>Ejercicios resueltos paso a paso</span></div>
+</header>
+<section><h2>Nuestros libros</h2><p class="sub">El primer libro está en camino</p><div class="soon">Libro próximamente<br>Sigue el canal y serás el primero en saberlo</div></section>
+<section><h2>Lecciones esenciales</h2><p class="sub">Los temas que más cuentan en la ESO</p><div class="lessons"><a class="lesson" href="https://brujulademates.blogspot.com/">Fracciones<small>sumar, multiplicar y dividir</small></a><a class="lesson" href="https://brujulademates.blogspot.com/">Teorema de Pitágoras<small>hallar el lado que falta</small></a><a class="lesson" href="https://brujulademates.blogspot.com/">Números enteros<small>sumar y restar</small></a><a class="lesson" href="https://brujulademates.blogspot.com/">Porcentajes<small>descuentos y aumentos</small></a><a class="lesson" href="https://brujulademates.blogspot.com/">Ecuaciones<small>resolver paso a paso</small></a></div></section>
+<section class="gift"><h2>Regalo gratuito</h2><p>Ejercicios resueltos nuevos cada día en Telegram y el blog, sin pagar nada, para repasar y afianzar tu lección.</p><a class="cta" href="https://t.me/brujulademates">Recibe tu regalo en Telegram</a></section>
+<section><h2>Síguenos en todas partes</h2><div class="channels"><a class="btn main" href="https://brujulademates.blogspot.com/">El blog: lecciones y ejercicios escritos</a><a class="btn" href="https://www.instagram.com/brujulademates">Instagram</a><a class="btn" href="https://t.me/brujulademates">Canal de Telegram</a><a class="btn" href="https://www.pinterest.com/brujulademates">Pinterest</a></div></section>
+<footer>Brújula de Mates — Sid Ahmed Gueffaf, profesor de matemáticas</footer>
 </main>
 </body>
 </html>
