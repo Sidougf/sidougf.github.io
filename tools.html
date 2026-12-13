@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أدوات الأستاذ المجانية — إدخال النقاط والتحقق قبل الرقمنة | سلسلة اليقين</title>
+<meta name="description" content="أدوات مجانية للأساتذة والإداريين: إدخال نقاط التلاميذ وحساب المعدلات والرتب، والتحقق من صحة المعلومات قبل رفعها إلى الرقمنة. تعمل دون إنترنت.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Amiri,serif;background:#0b1e3a;color:#f5ecd7}
+header{text-align:center;padding:28px 16px;background:linear-gradient(180deg,#10294f,#0b1e3a)}
+header img{width:110px;height:110px;border-radius:50%;border:4px solid #d4af37;object-fit:cover}
+h1{color:#d4af37;margin:10px 0 4px;font-size:34px}h2{color:#d4af37}
+.wrap{max-width:980px;margin:auto;padding:16px}
+.card{background:#12294d;border:1px solid #d4af37;border-radius:14px;padding:18px;margin:18px 0}
+table{width:100%;border-collapse:collapse;background:#fff;color:#111}
+th,td{border:1px solid #bbb;padding:6px;text-align:center}th{background:#e8dcc0}
+input,textarea,select{font-family:Amiri,serif;font-size:17px;padding:7px;border-radius:8px;border:1px solid #999;width:100%}
+td input{border:none;text-align:center;background:transparent}
+button{font-family:Amiri,serif;font-size:18px;background:#d4af37;color:#0b1e3a;border:none;border-radius:10px;padding:10px 18px;margin:6px 4px;cursor:pointer;font-weight:700}
+button.alt{background:#f5ecd7}
+.err{color:#ff9c9c}.ok{color:#9fe6a8}li{margin:4px 0}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.apps a{display:block;background:#0b1e3a;border:1px solid #d4af37;border-radius:12px;padding:16px;color:#f5ecd7;text-decoration:none;text-align:center}
+.apps b{color:#d4af37;font-size:22px}
+footer{text-align:center;padding:24px;color:#cbbd93}
+@media print{button,.noprint{display:none}body{background:#fff;color:#000}.card{border:none;background:#fff}}
+</style>
+</head>
+<body>
+<header>
+<img src="teacher.jpg" alt="الأستاذ قفاف سيد أحمد">
+<h1>أدوات الأستاذ المجانية</h1>
+<p>إدخال النقاط وحساب المعدلات والرتب، والتحقق من المعلومات قبل رفعها إلى الرقمنة — في صفحة واحدة، مجاناً، وتعمل دون إنترنت.</p>
+</header>
+<div class="wrap">
+
+<section class="card">
+<h2>١) إدخال النقاط والمعدلات والرتب</h2>
+<p>أدخل أسماء التلاميذ ونقاطهم (من 20). يُحسب المجموع والمعدل والرتبة تلقائياً.</p>
+<label>عدد المواد/الفروض: <input id="ncols" type="number" value="3" min="1" max="10" style="width:80px"></label>
+<button onclick="build()">إنشاء الجدول</button>
+<button class="alt" onclick="addRow()">+ تلميذ</button>
+<button class="alt" onclick="calc()">احسب المعدلات والرتب</button>
+<button class="alt" onclick="exportCSV()">تصدير CSV</button>
+<button class="alt" onclick="window.print()">طباعة</button>
+<div style="overflow:auto"><table id="tbl"></table></div>
+<p id="summary"></p>
+</section>
+
+<section class="card">
+<h2>٢) التحقق من صحة المعلومات قبل الرقمنة</h2>
+<p>الصق الأسطر من ملفك (الاسم؛ تاريخ الميلاد؛ النقطة) سطراً لكل تلميذ، أو استعمل جدول النقاط أعلاه. نفحص: الحقول الناقصة، صيغة التاريخ، النقاط خارج 0–20، والأسماء المكررة.</p>
+<textarea id="data" rows="8" placeholder="مثال:&#10;أمين بن عمر؛2012-03-15؛14.5&#10;سارة حداد؛2012/07/02؛17"></textarea>
+<button onclick="verify()">تحقق الآن</button>
+<button class="alt" onclick="verifyTable()">تحقق من جدول النقاط</button>
+<ul id="report"></ul>
+</section>
+
+<section class="card">
+<h2>٣) ملء الإرشادات والتقديرات في ملف الرقمنة Excel</h2>
+<p>اختر ملف الرقمنة xlsx (ابتدائي/متوسط/ثانوي). يُعالج داخل متصفحك فقط، لا يُرفع إلى أي خادم. نكشف الأخطاء (فارغ، غير رقمي، فاصلة، أكبر من العلامة القصوى، شرطة)، نملأ الإرشادات والتقديرات حسب مجال المعدل، ونعطيك تقرير تحقق وإحصائيات القسم، ثم تنزّل الملف المعدّل.</p>
+<label>الطور: <select id="level" style="width:180px"><option value="20">متوسط / ثانوي (على 20)</option><option value="10">ابتدائي (على 10)</option></select></label>
+<input type="file" id="xlsx" accept=".xlsx">
+<div id="phrases"></div>
+<button onclick="processXlsx()">عالج واملأ الملاحظات</button>
+<button class="alt" id="dl" style="display:none" onclick="downloadXlsx()">تنزيل الملف المعدّل</button>
+<p id="xstats"></p><ul id="xreport"></ul>
+</section>
+
+<section class="card noprint">
+<h2>تطبيقا اليقين — مجاني</h2>
+<div class="apps">
+<a href="https://math.getyaquen.com/app.html"><b>تطبيق التلميذ</b><br>مجاني — دروس وتمارين الرياضيات<br>تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
+<a href="https://math.getyaquen.com/"><b>تطبيق الأستاذ</b><br>مجاني لمقتني المذكرات<br>تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
+<a href="https://math.getyaquen.com/"><b>سلسلة اليقين في الرياضيات</b><br>كتب التلميذ والوضعيات 1م – 4م<br>تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
+</div>
+</section>
+
+</div>
+<footer>الأستاذ قفاف سيد أحمد — سلسلة اليقين في الرياضيات · math.getyaquen.com</footer>
+<script>
+let cols=3;
+function build(){cols=Math.min(10,Math.max(1,+document.getElementById('ncols').value||3));
+let h='<tr><th>الرقم</th><th>اسم التلميذ</th>';for(let i=1;i<=cols;i++)h+='<th>نقطة '+i+'</th>';
+h+='<th>المجموع</th><th>المعدل</th><th>الرتبة</th></tr>';
+document.getElementById('tbl').innerHTML=h;for(let i=0;i<10;i++)addRow();}
+function addRow(){const t=document.getElementById('tbl');const r=t.insertRow();
+r.insertCell().textContent=r.rowIndex;
+let c=r.insertCell();c.innerHTML='<input placeholder="الاسم">';
+for(let i=0;i<cols;i++){c=r.insertCell();c.innerHTML='<input type="number" step="0.25" min="0" max="20">';}
+r.insertCell();r.insertCell();r.insertCell();}
+function rows(){return [...document.getElementById('tbl').rows].slice(1);}
+function calc(){let data=rows().map(r=>{const ins=r.querySelectorAll('input');
+const marks=[...ins].slice(1).map(i=>i.value===''?null:+i.value);
+const valid=marks.filter(m=>m!==null&&!isNaN(m));
+const sum=valid.reduce((a,b)=>a+b,0);const avg=valid.length?sum/valid.length:null;
+return{r,name:ins[0].value.trim(),sum,avg};});
+let sorted=[...data].filter(d=>d.avg!==null).sort((a,b)=>b.avg-a.avg);
+sorted.forEach((d,i)=>d.rank=(i>0&&sorted[i-1].avg===d.avg)?sorted[i-1].rank:i+1);
+data.forEach(d=>{const cells=d.r.cells;cells[2+cols].textContent=d.avg===null?'':d.sum.toFixed(2);
+cells[3+cols].textContent=d.avg===null?'':d.avg.toFixed(2);
+cells[4+cols].textContent=d.rank||'';});
+const avgs=sorted.map(d=>d.avg);
+document.getElementById('summary').textContent=avgs.length?
+('عدد التلاميذ المحسوبين: '+avgs.length+' · معدل القسم: '+(avgs.reduce((a,b)=>a+b,0)/avgs.length).toFixed(2)+' · أعلى معدل: '+Math.max(...avgs).toFixed(2)+' · أدنى معدل: '+Math.min(...avgs).toFixed(2)):'';
+return data;}
+function exportCSV(){calc();let out='\ufeffالاسم';for(let i=1;i<=cols;i++)out+=';نقطة '+i;out+=';المجموع;المعدل;الرتبة\n';
+rows().forEach(r=>{const ins=r.querySelectorAll('input');out+=[...ins].map(i=>i.value).join(';')+';'+r.cells[2+cols].textContent+';'+r.cells[3+cols].textContent+';'+r.cells[4+cols].textContent+'\n';});
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/csv'}));a.download='notes.csv';a.click();}
+function check(lines){let errs=[],seen={};
+lines.forEach((ln,i)=>{if(!ln.trim())return;const p=ln.split(/[;،\t]/).map(s=>s.trim());
+const[name,dob,mark]=p;
+if(!name)errs.push('السطر '+(i+1)+': الاسم ناقص');
+else if(seen[name])errs.push('السطر '+(i+1)+': اسم مكرر «'+name+'»');else seen[name]=1;
+if(p.length>=2&&dob&&!/^\d{4}[-/]\d{1,2}[-/]\d{1,2}$/.test(dob))errs.push('السطر '+(i+1)+': صيغة التاريخ غير صحيحة «'+dob+'» (المطلوب سنة-شهر-يوم)');
+if(p.length>=3){const m=parseFloat(String(mark).replace(',','.'));
+if(isNaN(m))errs.push('السطر '+(i+1)+': النقطة ليست عدداً «'+mark+'»');
+else if(m<0||m>20)errs.push('السطر '+(i+1)+': النقطة خارج المجال 0–20 «'+mark+'»');}});
+return errs;}
+function show(errs){document.getElementById('report').innerHTML=errs.length?
+errs.map(e=>'<li class="err">'+e+'</li>').join(''):
+'<li class="ok">لا أخطاء. المعلومات جاهزة للرفع إلى الرقمنة.</li>';}
+function verify(){show(check(document.getElementById('data').value.split('\n')));}
+function verifyTable(){const lines=rows().filter(r=>r.querySelector('input').value.trim())
+.map(r=>{const ins=r.querySelectorAll('input');return ins[0].value+';;'+(ins[1]?ins[1].value:'');});
+show(check(lines));}
+build();
+// --- xlsx الرقمنة ---
+const BANDS=[[0,7,'نتائج ضعيفة، يحتاج إلى متابعة ودعم مكثف','ضعيف'],[7,10,'دون المتوسط، مزيد من الجهد والمراجعة المنتظمة','دون المتوسط'],[10,12,'نتائج متوسطة، يمكن تحسينها بالمثابرة','متوسط'],[12,14,'عمل حسن، واصل على هذا المنوال','حسن'],[14,16,'عمل جيد، أحسنت وواصل التقدم','جيد'],[16,18,'عمل جيد جداً، تميز يستحق التشجيع','جيد جداً'],[18,20.01,'عمل ممتاز، بارك الله فيك','ممتاز']];
+function phraseInputs(){document.getElementById('phrases').innerHTML=BANDS.map((b,i)=>
+'<p>المجال '+b[0]+'–'+Math.min(b[1],20)+': <input id="ph'+i+'" value="'+b[2]+'"> <input id="ap'+i+'" value="'+b[3]+'" style="width:140px"></p>').join('');}
+phraseInputs();
+let wbOut=null;
+function processXlsx(){const f=document.getElementById('xlsx').files[0];
+const rep=document.getElementById('xreport');rep.innerHTML='';
+if(!f){rep.innerHTML='<li class="err">اختر ملف xlsx أولاً</li>';return;}
+const max=+document.getElementById('level').value;const scale=max/20;
+f.arrayBuffer().then(buf=>{const wb=XLSX.read(buf);let errs=[],avgs=[],dist={};
+wb.SheetNames.forEach(sn=>{const ws=wb.Sheets[sn];const rows=XLSX.utils.sheet_to_json(ws,{header:1,defval:''});
+let hi=rows.findIndex(r=>r.some(c=>/إرشادات|تقديرات|ملاحظات/.test(String(c))));
+if(hi<0)hi=0;const head=rows[hi].map(String);
+let ir=head.findIndex(c=>/إرشادات|ملاحظات/.test(c));let ap=head.findIndex(c=>/تقديرات/.test(c));
+if(ir<0){ir=head.length;ws[XLSX.utils.encode_cell({r:hi,c:ir})]={t:'s',v:'الإرشادات'};}
+if(ap<0){ap=ir+1;ws[XLSX.utils.encode_cell({r:hi,c:ap})]={t:'s',v:'التقديرات'};}
+for(let r=hi+1;r<rows.length;r++){const row=rows[r];if(!row.some(c=>String(c).trim()))continue;
+let marks=[];
+row.forEach((c,ci)=>{if(ci===ir||ci===ap)return;const s=String(c).trim();if(s==='')return;
+if(/^-$/.test(s)){errs.push(sn+' سطر '+(r+1)+': شرطة في خانة علامة، احذفها');return;}
+if(/^\d+,\d+$/.test(s)){errs.push(sn+' سطر '+(r+1)+': فاصلة بدل النقطة «'+s+'»');marks.push(parseFloat(s.replace(',','.')));return;}
+const n=Number(s);if(!isNaN(n)&&/^\d/.test(s)){if(n<0||n>max)errs.push(sn+' سطر '+(r+1)+': علامة خارج 0–'+max+' «'+s+'»');else marks.push(n);}});
+if(!marks.length){errs.push(sn+' سطر '+(r+1)+': لا علامات (خانات فارغة)');continue;}
+const avg=marks.reduce((a,b)=>a+b,0)/marks.length;avgs.push(avg);
+const bi=BANDS.findIndex(b=>avg>=b[0]*scale&&avg<b[1]*scale);
+const band=BANDS[bi<0?BANDS.length-1:bi];dist[band[3]]=(dist[band[3]]||0)+1;
+ws[XLSX.utils.encode_cell({r,c:ir})]={t:'s',v:document.getElementById('ph'+(bi<0?6:bi)).value};
+ws[XLSX.utils.encode_cell({r,c:ap})]={t:'s',v:document.getElementById('ap'+(bi<0?6:bi)).value};}});
+wbOut=wb;document.getElementById('dl').style.display='';
+document.getElementById('xstats').textContent=avgs.length?
+('تلاميذ عولجوا: '+avgs.length+' · معدل القسم: '+(avgs.reduce((a,b)=>a+b,0)/avgs.length).toFixed(2)+
+' · التوزيع: '+Object.entries(dist).map(([k,v])=>k+' '+v).join('، ')):'';
+rep.innerHTML=errs.length?errs.map(e=>'<li class="err">'+e+'</li>').join(''):
+'<li class="ok">لا أخطاء. الملف جاهز للتنزيل والإدراج في الرقمنة.</li>';});}
+function downloadXlsx(){if(wbOut)XLSX.writeFile(wbOut,'edited_yaqin.xlsx');}
+</script>
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+</body>
+</html>
