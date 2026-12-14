@@ -3216,62 +3216,6 @@
   "file": "tools/es/temporizador-clase/index.html"
  },
  {
-  "id": "timetable",
-  "kind": "doc",
-  "lang": "ar",
-  "market": "ar",
-  "cat": "admin",
-  "aud": [
-   "admin"
-  ],
-  "name": "مولد جدول التوقيت",
-  "q": "مولد جدول التوقيت للمدرسة وتوزيع ساعات الأساتذة",
-  "url": "https://math.getyaquen.com/tools2/tools/ar/muwallid-jadwal-tawqit/",
-  "file": "tools/ar/muwallid-jadwal-tawqit/index.html"
- },
- {
-  "id": "timetable",
-  "kind": "doc",
-  "lang": "fr",
-  "market": "fr",
-  "cat": "admin",
-  "aud": [
-   "admin"
-  ],
-  "name": "Générateur d’emploi du temps",
-  "q": "Générateur d’emploi du temps scolaire et répartition des heures",
-  "url": "https://math.getyaquen.com/tools2/tools/fr/generateur-emploi-du-temps/",
-  "file": "tools/fr/generateur-emploi-du-temps/index.html"
- },
- {
-  "id": "timetable",
-  "kind": "doc",
-  "lang": "en",
-  "market": "en",
-  "cat": "admin",
-  "aud": [
-   "admin"
-  ],
-  "name": "Timetable generator",
-  "q": "School timetable generator with teacher hours",
-  "url": "https://math.getyaquen.com/tools2/tools/en/school-timetable-generator/",
-  "file": "tools/en/school-timetable-generator/index.html"
- },
- {
-  "id": "timetable",
-  "kind": "doc",
-  "lang": "es",
-  "market": "es",
-  "cat": "admin",
-  "aud": [
-   "admin"
-  ],
-  "name": "Generador de horarios",
-  "q": "Generador de horarios escolares y reparto de horas",
-  "url": "https://math.getyaquen.com/tools2/tools/es/generador-horarios-escolares/",
-  "file": "tools/es/generador-horarios-escolares/index.html"
- },
- {
   "id": "exam-seating",
   "kind": "doc",
   "lang": "ar",
