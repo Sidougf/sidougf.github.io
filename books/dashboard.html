@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة تتبع الكتب الثلاثين</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;background:#111827;color:#f9fafb}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #374151;padding:6px;text-align:start}
+th{background:#1f2937}.bar{height:10px;background:#f59e0b;min-width:2px}
+.card{display:inline-block;background:#1f2937;border-radius:12px;padding:14px 18px;margin:6px}
+input{margin:12px 0;color:#f9fafb}small{color:#9ca3af}</style></head>
+<body>
+<h1>لوحة تتبع الكتب الثلاثين — زيارات / اشتراكات / مبيعات</h1>
+<p>حمّل <code>tracking.csv</code> المحدّث. كل شيء محلي في متصفحك، لا يُرسل شيء لأي خادم.
+الفراغ في CSV = غير مقاس (لا يُحسب صفراً في العرض، ويظهر «—»).</p>
+<input type="file" id="f" accept=".csv">
+<div id="totals"></div><h2>حسب اللغة</h2><div id="bylang"></div>
+<h2>حسب الكتاب</h2><div id="bybook"></div>
+<script>
+function parseCSV(t){const rows=[];let r=[],c='',q=false;
+for(let i=0;i<t.length;i++){const ch=t[i];
+if(q){if(ch=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}
+else if(ch=='"')q=true;else if(ch==','){r.push(c);c=''}
+else if(ch=='\n'){r.push(c);rows.push(r);r=[];c=''}else if(ch!='\r')c+=ch}
+if(c||r.length){r.push(c);rows.push(r)}return rows}
+const num=v=>{const n=parseFloat(v);return isNaN(n)?null:n};
+const fmt=v=>v===null?'—':v.toLocaleString('en-US');
+document.getElementById('f').addEventListener('change',async e=>{
+const text=await e.target.files[0].text();const rows=parseCSV(text);
+const head=rows[0];const idx={};head.forEach((h,i)=>idx[h.trim()]=i);
+const data=rows.slice(1).filter(r=>r.length>3&&r[idx.book_id]);
+const metrics=['visits','newsletter_subs','reservations','sales_units','revenue'];
+const labels={visits:'زيارات',newsletter_subs:'اشتراكات نشرة',reservations:'حجوزات',sales_units:'مبيعات (وحدات)',revenue:'إيراد'};
+let totals={};metrics.forEach(m=>totals[m]=null);
+let lang={};
+data.forEach(r=>{const L=r[idx.language];lang[L]=lang[L]||{n:0};lang[L].n++;
+metrics.forEach(m=>{const v=num(r[idx[m]]);if(v!==null){totals[m]=(totals[m]||0)+v;lang[L][m]=(lang[L][m]||0)+v}})});
+document.getElementById('totals').innerHTML='<div class="card">كتب في الملف<br><b>'+data.length+'</b></div>'+
+metrics.map(m=>'<div class="card">'+labels[m]+'<br><b>'+fmt(totals[m])+'</b></div>').join('');
+document.getElementById('bylang').innerHTML='<table><tr><th>اللغة</th><th>كتب</th>'+metrics.map(m=>'<th>'+labels[m]+'</th>').join('')+'</tr>'+
+Object.entries(lang).map(([L,v])=>'<tr><td>'+L+'</td><td>'+v.n+'</td>'+metrics.map(m=>'<td>'+fmt(v[m]??null)+'</td>').join('')+'</tr>').join('')+'</table>';
+const maxV=Math.max(1,...data.map(r=>num(r[idx.visits])||0));
+document.getElementById('bybook').innerHTML='<table><tr><th>الكتاب</th><th>اللغة</th><th>الحالة</th>'+metrics.map(m=>'<th>'+labels[m]+'</th>').join('')+'<th>زيارات (رسم)</th></tr>'+
+data.map(r=>'<tr><td>'+r[idx.title]+'<br><small>'+r[idx.book_id]+'</small></td><td>'+r[idx.language]+'</td><td>'+r[idx.status]+'</td>'+
+metrics.map(m=>'<td>'+fmt(num(r[idx[m]]))+'</td>').join('')+
+'<td><div class="bar" style="width:'+Math.round(160*(num(r[idx.visits])||0)/maxV)+'px"></div></td></tr>').join('')+'</table>';
+});
+</script></body></html>
