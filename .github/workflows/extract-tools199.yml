@@ -1,0 +1,76 @@
+name: Extract tools 199 reviewed
+on:
+  push:
+    paths:
+      - 'tools-199-reviewed.zip'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract, verify 199, publish
+        run: |
+          python3 - << 'PY'
+          import zipfile, os, re, shutil
+          from pathlib import Path
+          zpath='tools-199-reviewed.zip'
+          z=zipfile.ZipFile(zpath)
+          names=[n for n in z.namelist() if not n.endswith('/') and '__MACOSX' not in n]
+          print('ZIP_FILES',len(names))
+          print('FIRST',names[:5])
+          print('LAST',names[-5:])
+          bad=[n for n in names if '07-timetable' in n.lower()]
+          print('TIMETABLE7_IN_ZIP',bad)
+          assert not bad, 'timetable #7 present in sanitized zip'
+          if os.path.exists('_extract'): shutil.rmtree('_extract')
+          z.extractall('_extract')
+          cands=[]
+          for root,dirs,files in os.walk('_extract'):
+              if '__MACOSX' in root: continue
+              num=[f for f in files if re.match(r'\d{2,3}-.*\.html$',f) and not f.startswith('._')]
+              if num: cands.append((len(num),root,sorted(num)))
+          cands.sort(key=lambda c:c[0],reverse=True)
+          print('CANDIDATES',[(c[0],c[1]) for c in cands])
+          assert cands and cands[0][0]==199, 'expected 199 numbered tools'
+          cand=cands[0][1]
+          print('CANDIDATE_DIR',cand)
+          old_index=''
+          if os.path.exists('tools/index.html'):
+              old_index=Path('tools/index.html').read_text(encoding='utf-8',errors='ignore')
+          if os.path.exists('tools'): shutil.rmtree('tools')
+          shutil.copytree(cand,'tools')
+          if not os.path.exists('tools/index.html') and old_index:
+              Path('tools/index.html').write_text(old_index,encoding='utf-8')
+          for p in ['tools/index.html','tools/sitemap.xml','sitemap.xml']:
+              if os.path.exists(p):
+                  t=Path(p).read_text(encoding='utf-8',errors='ignore')
+                  orig=t
+                  t=re.sub(r'<url>.*?(?:07-timetable).*?</url>','',t,flags=re.S)
+                  t=t.replace('200 \u0623\u062f\u0627\u0629','199 \u0623\u062f\u0627\u0629').replace('200 tools','199 tools')
+                  t=re.sub(r'("numberOfItems"\s*:\s*)200\b',r'\g<1>199',t)
+                  if t!=orig:
+                      Path(p).write_text(t,encoding='utf-8')
+                      print('CLEANED',p)
+          final=sorted(f for f in os.listdir('tools') if re.match(r'\d{2,3}-.*\.html$',f))
+          print('FINAL_COUNT',len(final))
+          print('FINAL_FIRST_LAST',final[:3],final[-3:])
+          print('TOOLS_TOTAL_FILES',len(os.listdir('tools')))
+          assert len(final)==199
+          assert not any('07-timetable' in f.lower() or f.startswith('07-') for f in final)
+          idx=Path('tools/index.html').read_text(encoding='utf-8',errors='ignore')
+          assert '07-timetable' not in idx
+          print('INDEX_HAS_199','199' in idx)
+          shutil.rmtree('_extract')
+          os.remove(zpath)
+          os.remove('.github/workflows/extract-tools199.yml')
+          PY
+      - name: Commit published tools
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short | head -50
+          git diff --cached --quiet || git commit -m "Publish reviewed tools (199, timetable #7 excluded)"
+          git push
