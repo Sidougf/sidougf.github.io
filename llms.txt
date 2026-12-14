@@ -212,3 +212,4 @@
 - [Tabla de múltiplos](https://math.getyaquen.com/tools/198-multiples-table.html): Tabla de múltiplos gratis: introduce los valores y obtén el resultado al instante con la fórmula y pasos claros, imprimible, sin enviar datos.
 - [Grupos equilibrados](https://math.getyaquen.com/tools/199-balanced-groups.html): Grupos equilibrados gratis: introduce los valores y obtén el resultado al instante con la fórmula y pasos claros, imprimible, sin enviar datos.
 - [Ficha de lección imprimible](https://math.getyaquen.com/tools/200-lesson-sheet.html): Ficha de lección imprimible gratis: introduce los valores y obtén el resultado al instante con la fórmula y pasos claros, imprimible, sin enviar datos.
+
