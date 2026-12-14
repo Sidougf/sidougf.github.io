@@ -6,7 +6,7 @@ window.YQ_CONFIG = {
   "SITE_EN": "https://math.getyaquen.com/en.html",
   "SITE_ES": "https://math.getyaquen.com/es.html",
   "APP_STUDENT": "https://math.getyaquen.com/app.html",
-  "APP_TEACHER": "",
+  "APP_TEACHER": "https://math.getyaquen.com/app.html",
   "BOOKS_AR": "https://math.getyaquen.com/gulf.html",
   "BOOKS_GULF": "https://math.getyaquen.com/gulf.html",
   "BOOKS_FR": "https://math.getyaquen.com/fr.html",
