@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حساب معدل الانتقال إلى السنة الأولى ثانوي | أدوات اليقين المجانية</title>
+<meta name="description" content="اعرف هل تنتقل إلى الثانوي بمعدل BEM أو بمعدل الانتقال (معدل الشهادة مع المعدل السنوي).">
+<link rel="canonical" href="https://math.getyaquen.com/tools2/tools/ar/muaddal-intiqal-thanawi/">
+
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta name="theme-color" content="#0f5d4a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أدوات اليقين المجانية">
+<meta property="og:title" content="حساب معدل الانتقال إلى السنة الأولى ثانوي">
+<meta property="og:description" content="اعرف هل تنتقل إلى الثانوي بمعدل BEM أو بمعدل الانتقال (معدل الشهادة مع المعدل السنوي).">
+<meta property="og:url" content="https://math.getyaquen.com/tools2/tools/ar/muaddal-intiqal-thanawi/">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://math.getyaquen.com/tools2/assets/og.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<style>@font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(../../../assets/amiri-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Amiri;font-weight:700;font-display:swap;src:url(../../../assets/amiri-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(../../../assets/amiri-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Amiri;font-weight:700;font-display:swap;src:url(../../../assets/amiri-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#5b6475;--line:#dde2ec;--pri:#0b6e4f;--pri2:#e7f4ee;--acc:#c77d00;--bad:#b42318;--ok:#067647;--r:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Amiri,"Noto Naskh Arabic","Times New Roman",serif}
+[lang=fr] body,[lang=en] body,[lang=es] body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--pri)}
+.wrap{max-width:980px;margin:0 auto;padding:12px 14px 40px}
+header.top{background:var(--pri);color:#fff}
+header.top .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 14px}
+header.top a{color:#fff;text-decoration:none;font-weight:700}
+nav.crumbs{font-size:.85em;color:var(--muted);margin:8px 0}
+nav.crumbs a{color:var(--muted)}
+h1{font-size:1.55em;line-height:1.35;margin:.3em 0 .2em}
+h2{font-size:1.2em;margin:1.2em 0 .4em}
+.lead{color:var(--muted);margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+label.f{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.95em}
+input,select,textarea{font:inherit;font-size:18px;padding:10px 12px;border:1px solid #c9d1de;border-radius:10px;background:#fff;color:var(--ink);width:100%;min-height:48px}
+textarea{min-height:150px;direction:ltr;text-align:start;font-family:ui-monospace,Consolas,monospace;font-size:16px}
+[dir=rtl] textarea.names{direction:rtl}
+input:focus,select:focus,textarea:focus{outline:3px solid #9fd8c2;border-color:var(--pri)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button,.btn{font:inherit;font-size:17px;font-weight:700;min-height:48px;padding:8px 16px;border-radius:12px;border:1px solid var(--pri);background:#fff;color:var(--pri);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button.pri,.btn.pri{background:var(--pri);color:#fff}
+button.wa{border-color:#128c4b;color:#128c4b}
+button:active{transform:translateY(1px)}
+.res{margin-top:12px}
+.res table{width:100%;border-collapse:collapse}
+.res td,.res th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:start;vertical-align:top}
+.res td.v{font-weight:700;font-size:1.1em;color:var(--pri);direction:ltr;unicode-bidi:isolate;text-align:end}
+.err{color:var(--bad);font-weight:700}
+.warn{color:#8a4b00;background:#fff6e5;border:1px solid #f3d19c;border-radius:10px;padding:8px 10px;margin:8px 0}
+.ok{color:var(--ok);font-weight:700}
+.note{font-size:.9em;color:var(--muted)}
+.tbl{overflow:auto;max-width:100%}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:4px;text-align:center}
+.tbl th{background:var(--pri2);font-size:.9em}
+.tbl input,.tbl select{min-height:40px;padding:6px;font-size:16px;border-radius:8px}
+.tbl td.c{font-weight:700;color:var(--pri);white-space:nowrap}
+.tbl td.del button{min-height:44px;padding:2px 10px;border-color:var(--bad);color:var(--bad)}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:10px}
+.sum div{background:var(--pri2);border-radius:10px;padding:8px 10px}
+.sum b{display:block;font-size:1.25em;color:var(--pri);direction:ltr;unicode-bidi:isolate}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px;font-size:20px;direction:ltr}
+.sheet .q{padding:6px 4px;border-bottom:1px dashed var(--line);white-space:nowrap}
+.sheet .q i{color:var(--muted);font-style:normal;font-size:.75em;margin-inline-end:6px}
+.ans{color:var(--ok);font-weight:700}
+.big{font-size:clamp(48px,14vw,120px);text-align:center;font-weight:700;direction:ltr;color:var(--pri)}
+.picked{font-size:clamp(28px,8vw,56px);text-align:center;font-weight:700;color:var(--acc);min-height:1.5em}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.groups ol{margin:0;padding-inline-start:22px}
+.promo{border:2px solid var(--acc);background:#fffaf0}
+.promo h2{margin-top:0;color:#8a4b00}
+.promo .item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px dashed #f1d3a1;padding:8px 0}
+.promo .item:first-of-type{border-top:0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.related ul{columns:2;padding-inline-start:20px}
+footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid var(--line);padding-top:10px}
+.toast{position:fixed;inset-inline:0;bottom:16px;margin:auto;width:max-content;max-width:90%;background:#1d2433;color:#fff;padding:8px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.hide{display:none!important}
+.drop{border:2px dashed #b9c4d6;border-radius:12px;padding:10px;text-align:center;color:var(--muted)}
+@media print{header.top,nav.crumbs,.btns,.promo,.faq,.related,footer,.noprint,.drop,.toast{display:none!important}body{background:#fff;font-size:14px}.card{border:0;box-shadow:none;padding:0}.tbl input,.tbl select{border:0}.tbl td.del,.tbl th.del{display:none}}
+.tiles{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);height:100%}
+.tiles a b{display:block;color:var(--pri)}
+.tiles a span{display:block;font-size:.85em;color:var(--muted)}
+.langs a{font-size:1.1em}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حساب معدل الانتقال إلى الثانوي","alternateName":"حساب معدل الانتقال إلى السنة الأولى ثانوي","url":"https://math.getyaquen.com/tools2/tools/ar/muaddal-intiqal-thanawi/","description":"اعرف هل تنتقل إلى الثانوي بمعدل BEM أو بمعدل الانتقال (معدل الشهادة مع المعدل السنوي).","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"ar","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student, parent"},"dateModified":"2026-12-14"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف تحسب الأداة حساب معدل الانتقال إلى الثانوي؟","acceptedAnswer":{"@type":"Answer","text":"إذا كان معدل BEM 10 أو أكثر فالنجاح مضمون. وإلا: معدل الانتقال = (معدل BEM + المعدل السنوي) ÷ 2، والنجاح إذا بلغ 10."}},{"@type":"Question","name":"ما هو معدل الانتقال؟","acceptedAnswer":{"@type":"Answer","text":"هو متوسط معدل شهادة التعليم المتوسط والمعدل السنوي للسنة الرابعة متوسط، ويُعتمد إذا كان معدل الشهادة أقل من 10."}},{"@type":"Question","name":"هل الأداة مجانية؟","acceptedAnswer":{"@type":"Answer","text":"نعم، مجانية تماما ودون تسجيل أو إعلانات مزعجة."}},{"@type":"Question","name":"هل تُرسل بياناتي إلى أي مكان؟","acceptedAnswer":{"@type":"Answer","text":"لا. الحساب كله يتم داخل متصفحك، وما تكتبه يُحفظ على جهازك فقط لتجده عند عودتك."}},{"@type":"Question","name":"هل تعمل على الهاتف؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الأزرار كبيرة والصفحة مصممة للهاتف أولا، ويمكنك الطباعة أو المشاركة عبر واتساب بضغطة."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"أدوات اليقين المجانية","item":"https://math.getyaquen.com/tools2/"},{"@type":"ListItem","position":2,"name":"كل الأدوات","item":"https://math.getyaquen.com/tools2/tools/ar/"},{"@type":"ListItem","position":3,"name":"حساب معدل الانتقال إلى الثانوي","item":"https://math.getyaquen.com/tools2/tools/ar/muaddal-intiqal-thanawi/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="../../../">أدوات اليقين المجانية</a><a href="../">كل الأدوات</a></div></header>
+<main class="wrap">
+<nav class="crumbs" aria-label="breadcrumb"><a href="../../../">أدوات اليقين المجانية</a> › <a href="../">كل الأدوات</a> › <span>حساب معدل الانتقال إلى الثانوي</span></nav>
+<h1>حساب معدل الانتقال إلى السنة الأولى ثانوي</h1>
+<p class="lead">اعرف هل تنتقل إلى الثانوي بمعدل BEM أو بمعدل الانتقال (معدل الشهادة مع المعدل السنوي).</p>
+<section id="tool" class="card tool" aria-label="حساب معدل الانتقال إلى الثانوي"><noscript>JavaScript</noscript></section>
+<section class="card how"><h2>كيف تعمل الأداة؟</h2><p>إذا كان معدل BEM 10 أو أكثر فالنجاح مضمون. وإلا: معدل الانتقال = (معدل BEM + المعدل السنوي) ÷ 2، والنجاح إذا بلغ 10.</p></section>
+<aside id="promo" class="card promo noprint" aria-live="off"></aside>
+<section class="faq"><h2>أسئلة شائعة</h2><details><summary>كيف تحسب الأداة حساب معدل الانتقال إلى الثانوي؟</summary><p>إذا كان معدل BEM 10 أو أكثر فالنجاح مضمون. وإلا: معدل الانتقال = (معدل BEM + المعدل السنوي) ÷ 2، والنجاح إذا بلغ 10.</p></details><details><summary>ما هو معدل الانتقال؟</summary><p>هو متوسط معدل شهادة التعليم المتوسط والمعدل السنوي للسنة الرابعة متوسط، ويُعتمد إذا كان معدل الشهادة أقل من 10.</p></details><details><summary>هل الأداة مجانية؟</summary><p>نعم، مجانية تماما ودون تسجيل أو إعلانات مزعجة.</p></details><details><summary>هل تُرسل بياناتي إلى أي مكان؟</summary><p>لا. الحساب كله يتم داخل متصفحك، وما تكتبه يُحفظ على جهازك فقط لتجده عند عودتك.</p></details><details><summary>هل تعمل على الهاتف؟</summary><p>نعم، الأزرار كبيرة والصفحة مصممة للهاتف أولا، ويمكنك الطباعة أو المشاركة عبر واتساب بضغطة.</p></details></section>
+<nav class="related noprint" aria-label="أدوات مشابهة"><h2>أدوات مشابهة</h2><ul><li><a href="../idraj-mulahazat-raqmana/">أداة إدراج ملاحظات الرقمنة (التقديرات)</a></li><li><a href="../hisab-muaddal-bem/">حاسبة معدل BEM</a></li><li><a href="../hisab-muaddal-al-madda/">حاسبة معدل المادة</a></li><li><a href="../hisab-muaddal-fasli/">حاسبة المعدل الفصلي</a></li><li><a href="../hisab-al-muaddal-al-sanawi/">حاسبة المعدل السنوي</a></li><li><a href="../hisab-muaddal-bac/">حاسبة معدل البكالوريا</a></li><li><a href="../bank-mulahazat-ustadh/">بنك الملاحظات</a></li><li><a href="../alamat-taqwim-mustamir/">حاسبة التقويم المستمر</a></li></ul></nav>
+</main>
+<footer class="wrap"><p>كل الحسابات تتم على جهازك. لا تُرسل أي بيانات إلى أي خادم.</p><p><a href="../">كل الأدوات</a></p></footer>
+<script src="../../../assets/config.js"></script>
+<script>window.__DEF={"slug":"muaddal-intiqal-thanawi","title":"حساب معدل الانتقال إلى السنة الأولى ثانوي","id":"intiqal-calc","kind":"calc","inputs":[{"id":"b","t":"num","l":"معدل شهادة التعليم المتوسط","ex":9.4},{"id":"a","t":"num","l":"المعدل السنوي للسنة الرابعة متوسط","ex":11.2}],"compute":(v, h) => { h.need(v, 'b', 'a'); if (v.b < 0 || v.b > 20 || v.a < 0 || v.a > 20) h.bad(h.L('المعدلات بين 0 و20')); const t = (v.b + v.a) / 2; return [[h.L('معدل الانتقال'), t, 2], [h.L('النتيجة'), v.b >= 10 ? h.L('ناجح بمعدل الشهادة') : t >= 10 ? h.L('ناجح بمعدل الانتقال') : h.L('غير ناجح')], [h.L('ما ينقص لبلوغ 10'), Math.max(0, 10 - t), 2]]; }};window.__PAGE={"lang":"ar","dir":"rtl","market":"dz","promo":{"dz":{"dir":"rtl","lang":"ar","h":"من أستاذ الرياضيات صاحب سلسلة اليقين","items":[{"t":"سلسلة اليقين في الرياضيات","d":"تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن","b":"احجز نسختك الآن","k":"SITE_DZ"},{"t":"تطبيق التلميذ","d":"دروس وتمارين وتصحيح على هاتفك","b":"حمّل التطبيق","k":"APP_STUDENT","soon":"قريبا"},{"t":"تطبيق الأستاذ مجاني","d":"كشوف النقاط والتقويم والرقمنة في جيبك","b":"حمّل التطبيق مجانا","k":"APP_TEACHER","soon":"قريبا"}]},"ar":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات بالعربية","d":"دروس واضحة وتمارين محلولة لكل مستوى","b":"تصفّح الكتب","k":"BOOKS_AR","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"gulf":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات لطلاب الخليج","d":"شرح مبسط وتمارين محلولة","b":"تصفّح الكتب","k":"BOOKS_GULF","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"fr":{"dir":"ltr","lang":"fr","h":"Les livres de mathématiques de l’auteur de ces outils","items":[{"t":"Livres de mathématiques en français","d":"Cours clairs et exercices corrigés","b":"Voir les livres","k":"BOOKS_FR","soon":"Bientôt"},{"t":"Page mathématiques","d":"Tous les livres et outils au même endroit","b":"Visiter","k":"SITE_FR"}]},"en":{"dir":"ltr","lang":"en","h":"Math books by the author of these tools","items":[{"t":"Math books in English","d":"Clear lessons and worked exercises","b":"See the books","k":"BOOKS_EN","soon":"Coming soon"},{"t":"Math page","d":"All books and tools in one place","b":"Visit","k":"SITE_EN"}]},"es":{"dir":"ltr","lang":"es","h":"Libros de matemáticas del autor de estas herramientas","items":[{"t":"Libros de matemáticas en español","d":"Lecciones claras y ejercicios resueltos","b":"Ver los libros","k":"BOOKS_ES","soon":"Próximamente"},{"t":"Página de matemáticas","d":"Todos los libros y herramientas en un solo lugar","b":"Visitar","k":"SITE_ES"}]}}};</script>
+
+<script>/* Yaquen free tools engine. Runs fully in the browser. No data leaves the device. */
+(function () {
+  'use strict';
+  var D = window.__DEF, P = window.__PAGE, LANG = P.lang;
+  var U = {
+    ar: { ex: 'مثال جاهز', clr: 'مسح', copy: 'نسخ النتيجة', print: 'طباعة', wa: 'مشاركة واتساب', copied: 'تم النسخ', saved: 'حُفظ تلقائيا على جهازك', imp: 'استيراد ملف (Excel أو CSV أو TXT)', paste: 'الصق هنا من Excel أو اكتب', add: 'إضافة سطر', del: 'حذف', csv: 'تنزيل CSV', xlsx: 'تنزيل Excel', res: 'النتيجة', regen: 'توليد جديد', ans: 'إظهار الحلول', hideans: 'إخفاء الحلول', bad: 'قيمة غير صالحة', need: 'أدخل القيم لتظهر النتيجة فورا', rows: 'سطر', impok: 'تم استيراد', imperr: 'تعذر قراءة الملف', preset: 'نموذج جاهز', pasteBtn: 'إدراج ما لصقته في الجدول', rank: 'الرتبة', start: 'ابدأ', pause: 'إيقاف مؤقت', reset: 'إعادة', pick: 'اختر الآن', noRepeat: 'بدون تكرار', groupsN: 'الفوج', left: 'المتبقي' },
+    fr: { ex: 'Exemple', clr: 'Effacer', copy: 'Copier le résultat', print: 'Imprimer', wa: 'Partager sur WhatsApp', copied: 'Copié', saved: 'Enregistré automatiquement sur votre appareil', imp: 'Importer un fichier (Excel, CSV ou TXT)', paste: 'Collez ici depuis Excel ou tapez', add: 'Ajouter une ligne', del: 'Suppr.', csv: 'Télécharger CSV', xlsx: 'Télécharger Excel', res: 'Résultat', regen: 'Nouvelle fiche', ans: 'Afficher les corrigés', hideans: 'Masquer les corrigés', bad: 'Valeur invalide', need: 'Saisissez les valeurs : le résultat s’affiche aussitôt', rows: 'lignes', impok: 'Importé', imperr: 'Impossible de lire le fichier', preset: 'Modèle prêt', pasteBtn: 'Insérer le collage dans le tableau', rank: 'Rang', start: 'Démarrer', pause: 'Pause', reset: 'Réinitialiser', pick: 'Tirer au sort', noRepeat: 'Sans répétition', groupsN: 'Groupe', left: 'Restants' },
+    en: { ex: 'Example', clr: 'Clear', copy: 'Copy result', print: 'Print', wa: 'Share on WhatsApp', copied: 'Copied', saved: 'Saved automatically on your device', imp: 'Import a file (Excel, CSV or TXT)', paste: 'Paste here from Excel or type', add: 'Add row', del: 'Delete', csv: 'Download CSV', xlsx: 'Download Excel', res: 'Result', regen: 'New sheet', ans: 'Show answers', hideans: 'Hide answers', bad: 'Invalid value', need: 'Enter the values and the result appears instantly', rows: 'rows', impok: 'Imported', imperr: 'Could not read the file', preset: 'Ready template', pasteBtn: 'Insert pasted data into the table', rank: 'Rank', start: 'Start', pause: 'Pause', reset: 'Reset', pick: 'Pick now', noRepeat: 'No repeats', groupsN: 'Group', left: 'Remaining' },
+    es: { ex: 'Ejemplo', clr: 'Borrar', copy: 'Copiar resultado', print: 'Imprimir', wa: 'Compartir por WhatsApp', copied: 'Copiado', saved: 'Guardado automáticamente en tu dispositivo', imp: 'Importar archivo (Excel, CSV o TXT)', paste: 'Pega aquí desde Excel o escribe', add: 'Añadir fila', del: 'Borrar', csv: 'Descargar CSV', xlsx: 'Descargar Excel', res: 'Resultado', regen: 'Nueva ficha', ans: 'Mostrar soluciones', hideans: 'Ocultar soluciones', bad: 'Valor no válido', need: 'Introduce los valores y el resultado aparece al instante', rows: 'filas', impok: 'Importado', imperr: 'No se pudo leer el archivo', preset: 'Plantilla lista', pasteBtn: 'Insertar lo pegado en la tabla', rank: 'Puesto', start: 'Iniciar', pause: 'Pausa', reset: 'Reiniciar', pick: 'Elegir ahora', noRepeat: 'Sin repetir', groupsN: 'Grupo', left: 'Quedan' }
+  }[LANG];
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var el = function (tag, attrs, kids) {
+    var e = document.createElement(tag);
+    if (attrs) for (var k in attrs) { if (k === 'text') e.textContent = attrs[k]; else if (k === 'html') e.innerHTML = attrs[k]; else if (k.slice(0, 2) === 'on') e.addEventListener(k.slice(2), attrs[k]); else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return e;
+  };
+  function trl(x) { if (Array.isArray(x)) return x; if (x && typeof x === 'object') return trl(x[LANG] || x.en || []); return x ? String(x).split('\n') : []; }
+  function tr(x) { if (x == null) return ''; if (typeof x === 'object' && !Array.isArray(x)) return x[LANG] != null ? x[LANG] : (x.en || x.ar || ''); return String(x); }
+  var DEC = (LANG === 'fr' || LANG === 'es') ? ',' : '.';
+  function round(n, d) { if (!isFinite(n)) return n; var p = Math.pow(10, d); return Math.round((n + (n >= 0 ? 1 : -1) * 1e-12) * p) / p; }
+  function fmt(n, d) {
+    if (typeof n !== 'number') return String(n);
+    if (!isFinite(n)) return n > 0 ? '∞' : (n < 0 ? '-∞' : '—');
+    d = d == null ? 4 : d;
+    var r = round(n, d); if (Object.is(r, -0)) r = 0;
+    var s = Math.abs(r) >= 1e15 || (Math.abs(r) < 1e-6 && r !== 0) ? r.toExponential(6).replace(/\.?0+e/, 'e') : r.toFixed(d).replace(/\.?0+$/, '');
+    return DEC === ',' ? s.replace('.', ',') : s;
+  }
+  function num(s) {
+    if (typeof s === 'number') return s;
+    if (s == null) return NaN;
+    s = String(s).trim().replace(/[٠-٩]/g, function (c) { return c.charCodeAt(0) - 0x660; }).replace(/[۰-۹]/g, function (c) { return c.charCodeAt(0) - 0x6F0; }).replace(/٫/g, '.').replace(/\s+/g, '').replace(/^\+/, '');
+    if (s === '' || s === '-') return NaN;
+    if (/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(s) && LANG === 'en') s = s.replace(/,/g, '');
+    else if (/^-?\d+,\d+$/.test(s)) s = s.replace(',', '.');
+    if (!/^-?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+  function lcm(a, b) { return a && b ? Math.abs(a / gcd(a, b) * b) : 0; }
+  function isPrime(n) { if (n < 2 || n % 1) return false; if (n < 4) return true; if (n % 2 === 0) return false; for (var i = 3; i * i <= n; i += 2) if (n % i === 0) return false; return true; }
+  function factor(n) { var f = [], d = 2; while (d * d <= n) { while (n % d === 0) { f.push(d); n /= d; } d += d === 2 ? 1 : 2; } if (n > 1) f.push(n); return f; }
+  function NeedErr() { this.need = true; }
+  function BadErr(m) { this.msg = m; }
+  var H = {
+    lang: LANG, fmt: fmt, num: num, gcd: gcd, lcm: lcm, isPrime: isPrime, factor: factor, round: round, tr: tr,
+    need: function (v) { for (var i = 1; i < arguments.length; i++) if (typeof v[arguments[i]] !== 'number' || !isFinite(v[arguments[i]])) throw new NeedErr(); },
+    bad: function (m) { throw new BadErr(m); },
+    L: function (ar, fr, en, es) { return { ar: ar, fr: fr, en: en, es: es }; },
+    mean: function (a) { return a.reduce(function (s, x) { return s + x; }, 0) / a.length; },
+    sup: function (e) { return String(e).split('').map(function (c) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'['0123456789'.indexOf(c)] || (c === '-' ? '⁻' : c); }).join(''); }
+  };
+  var KEY = 'yq:' + D.id + ':' + LANG;
+  function save(o) { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { } }
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+  var toastEl;
+  function toast(m) { if (!toastEl) { toastEl = el('div', { 'class': 'toast', role: 'status' }); document.body.appendChild(toastEl); } toastEl.textContent = m; toastEl.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(function () { toastEl.classList.remove('on'); }, 1600); }
+  function copyText(t) {
+    function fb() { var a = el('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) { } a.remove(); }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).catch(fb); else fb();
+    window.YQ.lastCopy = t; toast(U.copied);
+  }
+  function share(t) { var u = 'https://wa.me/?text=' + encodeURIComponent(t + '\n' + location.href.split('#')[0]); window.YQ.lastShare = u; window.open(u, '_blank', 'noopener'); }
+  function download(name, data, mime) {
+    var b = new Blob([data], { type: mime }); var a = el('a', { href: URL.createObjectURL(b), download: name });
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+    window.YQ.lastDownload = { name: name, data: data };
+  }
+  /* ---------- delimited text and xlsx (mini, uses fflate when present) ---------- */
+  function splitLine(line, sep) {
+    var out = [], cur = '', q = false;
+    for (var i = 0; i < line.length; i++) { var c = line[i]; if (q) { if (c === '"') { if (line[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; } else if (c === '"' && cur === '') q = true; else if (c === sep) { out.push(cur); cur = ''; } else cur += c; }
+    out.push(cur); return out.map(function (s) { return s.trim(); });
+  }
+  function parseDelimited(text) {
+    text = text.replace(/^﻿/, '').replace(/\r\n?/g, '\n');
+    var lines = text.split('\n').filter(function (l) { return l.trim() !== ''; });
+    if (!lines.length) return [];
+    var first = lines.slice(0, 5).join('\n'), sep = '\t';
+    if (first.indexOf('\t') < 0) { var sc = (first.match(/;/g) || []).length, cc = (first.match(/,/g) || []).length; sep = sc >= 1 && sc >= cc / 2 ? ';' : (cc ? ',' : '\t'); if (!sc && !cc && /\S\s{2,}\S/.test(first)) sep = 'WS'; }
+    return lines.map(function (l) { return sep === 'WS' ? l.trim().split(/\s{2,}/) : splitLine(l, sep); });
+  }
+  function xmlDoc(s) { return new DOMParser().parseFromString(s, 'application/xml'); }
+  function colIdx(ref) { var m = /^([A-Z]+)(\d+)$/.exec(ref); var n = 0; for (var i = 0; i < m[1].length; i++) n = n * 26 + m[1].charCodeAt(i) - 64; return [n - 1, +m[2] - 1]; }
+  function colName(i) { var s = ''; i++; while (i > 0) { var m = (i - 1) % 26; s = String.fromCharCode(65 + m) + s; i = Math.floor((i - 1) / 26); } return s; }
+  function zipText(files, p) { var f = files[p]; return f ? fflate.strFromU8(f) : null; }
+  function readXlsx(u8) {
+    var files = fflate.unzipSync(u8);
+    var wb = xmlDoc(zipText(files, 'xl/workbook.xml'));
+    var rels = xmlDoc(zipText(files, 'xl/_rels/workbook.xml.rels') || '<r/>');
+    var relMap = {}; Array.prototype.forEach.call(rels.getElementsByTagName('Relationship'), function (r) { relMap[r.getAttribute('Id')] = r.getAttribute('Target'); });
+    var ss = []; var sst = zipText(files, 'xl/sharedStrings.xml');
+    if (sst) Array.prototype.forEach.call(xmlDoc(sst).getElementsByTagName('si'), function (si) { var t = ''; Array.prototype.forEach.call(si.getElementsByTagName('t'), function (x) { if (x.parentNode.localName !== 'rPh') t += x.textContent; }); ss.push(t); });
+    var sheets = [];
+    Array.prototype.forEach.call(wb.getElementsByTagName('sheet'), function (s) {
+      var rid = s.getAttribute('r:id') || s.getAttributeNS('http://schemas.openxmlformats.org/officeDocument/2006/relationships', 'id');
+      var tgt = relMap[rid] || ''; var path = tgt.charAt(0) === '/' ? tgt.slice(1) : 'xl/' + tgt.replace(/^\.\//, '');
+      var xml = zipText(files, path); if (!xml) return;
+      var doc = xmlDoc(xml), rows = [];
+      Array.prototype.forEach.call(doc.getElementsByTagName('c'), function (c) {
+        var ref = c.getAttribute('r'); if (!ref) return; var ij = colIdx(ref), t = c.getAttribute('t'), v = c.getElementsByTagName('v')[0], val = '';
+        if (t === 's') val = v ? ss[+v.textContent] : ''; else if (t === 'inlineStr') { var is = c.getElementsByTagName('is')[0]; val = is ? is.textContent : ''; } else if (t === 'b') val = v ? (v.textContent === '1') : ''; else if (t === 'str' || t === 'e') val = v ? v.textContent : ''; else val = v && v.textContent.trim() !== '' ? +v.textContent : '';
+        (rows[ij[1]] = rows[ij[1]] || [])[ij[0]] = val;
+      });
+      for (var i = 0; i < rows.length; i++) { rows[i] = rows[i] || []; for (var j = 0; j < rows[i].length; j++) if (rows[i][j] === undefined) rows[i][j] = ''; }
+      sheets.push({ name: s.getAttribute('name'), path: path, rows: rows, doc: doc });
+    });
+    return { files: files, sheets: sheets, ss: ss };
+  }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function writeXlsx(rows, sheetName, rtl) {
+    var sd = rows.map(function (r, i) { return '<row r="' + (i + 1) + '">' + r.map(function (v, j) { var ref = colName(j) + (i + 1); if (typeof v === 'number' && isFinite(v)) return '<c r="' + ref + '"><v>' + v + '</v></c>'; if (v === '' || v == null) return ''; return '<c r="' + ref + '" t="inlineStr"><is><t xml:space="preserve">' + esc(v) + '</t></is></c>'; }).join('') + '</row>'; }).join('');
+    var E = fflate.strToU8;
+    return fflate.zipSync({
+      '[Content_Types].xml': E('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>'),
+      '_rels/.rels': E('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>'),
+      'xl/workbook.xml': E('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="' + esc(sheetName || 'Sheet1') + '" sheetId="1" r:id="rId1"/></sheets></workbook>'),
+      'xl/_rels/workbook.xml.rels': E('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>'),
+      'xl/worksheets/sheet1.xml': E('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"' + (rtl ? ' rightToLeft="1"' : '') + '/></sheetViews><sheetData>' + sd + '</sheetData></worksheet>')
+    });
+  }
+  function readFile(file, cb) {
+    var r = new FileReader(), name = (file.name || '').toLowerCase();
+    if (/\.xlsx$|\.xlsm$/.test(name)) { r.onload = function () { try { var x = readXlsx(new Uint8Array(r.result)); cb(null, x.sheets[0] ? x.sheets[0].rows : [], x); } catch (e) { cb(e); } }; r.readAsArrayBuffer(file); }
+    else if (/\.xls$/.test(name)) { cb(new Error('xls')); }
+    else { r.onload = function () { cb(null, parseDelimited(String(r.result))); }; r.readAsText(file); }
+  }
+  function fileInput(onRows) {
+    var inp = el('input', { type: 'file', accept: '.xlsx,.csv,.txt,.tsv', 'class': 'noprint', id: 'file' });
+    inp.addEventListener('change', function () { if (!inp.files[0]) return; readFile(inp.files[0], function (e, rows) { if (e) { toast(U.imperr + (e.message === 'xls' ? ' (.xls → .xlsx)' : '')); return; } onRows(rows); toast(U.impok + ': ' + rows.length + ' ' + U.rows); inp.value = ''; }); });
+    return el('label', { 'class': 'f drop noprint' }, [U.imp, inp]);
+  }
+  /* ---------- generic inputs (calc params) ---------- */
+  function buildInputs(defs, box, onChange) {
+    var g = el('div', { 'class': 'grid' });
+    defs.forEach(function (d) {
+      var inp;
+      if (d.t === 'sel') { inp = el('select', { id: 'in-' + d.id }); d.opts.forEach(function (o) { inp.appendChild(el('option', { value: o[0], text: tr(o[1]) })); }); }
+      else inp = el('input', { id: 'in-' + d.id, type: 'text', inputmode: d.t === 'txt' ? 'text' : 'decimal', autocomplete: 'off', placeholder: d.ph != null ? tr(d.ph) : '' });
+      inp.addEventListener('input', onChange); inp.addEventListener('change', onChange);
+      g.appendChild(el('label', { 'class': 'f', 'for': 'in-' + d.id }, [tr(d.l), inp]));
+    });
+    box.appendChild(g);
+  }
+  function readInputs(defs) { var v = {}; defs.forEach(function (d) { var e = $('#in-' + d.id); v[d.id] = d.t === 'sel' || d.t === 'txt' ? e.value : num(e.value); }); return v; }
+  function setInputs(defs, vals) { defs.forEach(function (d) { var e = $('#in-' + d.id); if (vals && vals[d.id] != null) e.value = vals[d.id]; else if (d.t === 'sel') e.value = d.opts[0][0]; else e.value = ''; }); }
+  function rawInputs(defs) { var o = {}; defs.forEach(function (d) { o[d.id] = $('#in-' + d.id).value; }); return o; }
+  function exVals(defs) { var o = {}; defs.forEach(function (d) { if (d.ex != null) o[d.id] = typeof d.ex === 'object' ? tr(d.ex) : (typeof d.ex === 'number' ? fmt(d.ex, 8) : d.ex); }); return o; }
+  /* ---------- result rendering ---------- */
+  var resBox, resText = '';
+  function showRows(rows) {
+    resBox.innerHTML = ''; resText = '';
+    if (!rows) return;
+    var tb = el('table'); var lines = [];
+    rows.forEach(function (r, i) {
+      var raw = r[1], shown = typeof raw === 'number' ? fmt(raw, r[2] != null ? r[2] : 4) : tr(raw);
+      var td = el('td', { 'class': 'v', 'data-i': i }); td.textContent = shown; if (typeof raw === 'number') td.setAttribute('data-raw', String(raw));
+      tb.appendChild(el('tr', null, [el('th', { scope: 'row', text: tr(r[0]) }), td]));
+      lines.push(tr(r[0]) + ': ' + shown);
+    });
+    resBox.appendChild(tb); resText = lines.join('\n');
+  }
+  function showErr(e) {
+    resBox.innerHTML = ''; resText = '';
+    if (e instanceof NeedErr || (e && e.message === 'need')) { resBox.appendChild(el('p', { 'class': 'note', 'data-state': 'need', text: U.need })); return; }
+    if (e instanceof BadErr) { resBox.appendChild(el('p', { 'class': 'err', 'data-state': 'bad', text: tr(e.msg) || U.bad })); return; }
+    resBox.appendChild(el('p', { 'class': 'err', 'data-state': 'bad', text: U.bad })); if (window.console) console.error(e);
+  }
+  function actionBar(extra) {
+    var b = el('div', { 'class': 'btns noprint' });
+    (extra || []).forEach(function (x) { b.appendChild(x); });
+    b.appendChild(el('button', { type: 'button', id: 'b-copy', onclick: function () { copyText(D.title + '\n' + resText); } }, [U.copy]));
+    b.appendChild(el('button', { type: 'button', id: 'b-print', onclick: function () { window.print(); } }, [U.print]));
+    b.appendChild(el('button', { type: 'button', id: 'b-wa', 'class': 'wa', onclick: function () { share(D.title + '\n' + resText); } }, [U.wa]));
+    return b;
+  }
+  var root = $('#tool');
+  window.YQ = { fmt: fmt, num: num, H: H, readXlsx: readXlsx, writeXlsx: writeXlsx, parseDelimited: parseDelimited, colName: colName, colIdx: colIdx };
+  /* ---------- kinds ---------- */
+  var K = {};
+  K.calc = function () {
+    var box = el('div'); root.appendChild(box);
+    function run() { var v = readInputs(D.inputs); save(rawInputs(D.inputs)); try { showRows(D.compute(v, H)); } catch (e) { showErr(e); } }
+    buildInputs(D.inputs, box, run);
+    resBox = el('div', { 'class': 'res', id: 'res', 'aria-live': 'polite' });
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-ex', onclick: function () { setInputs(D.inputs, exVals(D.inputs)); run(); } }, [U.ex]), el('button', { type: 'button', id: 'b-clr', onclick: function () { setInputs(D.inputs, {}); run(); } }, [U.clr])]));
+    root.appendChild(resBox); root.appendChild(el('p', { 'class': 'note noprint', text: U.saved }));
+    var st = load(); setInputs(D.inputs, st || exVals(D.inputs)); run();
+    window.YQ.run = run;
+  };
+  function parseNums(text) {
+    var out = [], bad = [];
+    String(text).replace(/\r/g, '').split(/[\n\t; ]+/).forEach(function (tok) {
+      tok = tok.trim().replace(/,$/, ''); if (!tok) return;
+      var parts = /^-?\d+,\d+$/.test(tok) || (LANG === 'en' && /^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(tok)) ? [tok] : tok.split(',');
+      parts.forEach(function (p) { p = p.trim(); if (!p) return; var n = num(p); if (isFinite(n)) out.push(n); else bad.push(p); });
+    });
+    return { nums: out, bad: bad };
+  }
+  K.list = function () {
+    var box = el('div'); root.appendChild(box);
+    var ta = el('textarea', { id: 'in-list', placeholder: U.paste, rows: 8, 'aria-label': tr(D.listLabel) });
+    box.appendChild(el('label', { 'class': 'f', 'for': 'in-list' }, [tr(D.listLabel), ta]));
+    box.appendChild(fileInput(function (rows) { var vals = []; rows.forEach(function (r) { r.forEach(function (c) { var n = typeof c === 'number' ? c : num(c); if (isFinite(n) && c !== '' && c !== true && c !== false) vals.push(n); }); }); ta.value = vals.map(function (n) { return fmt(n, 6); }).join('\n'); run(); }));
+    if (D.inputs && D.inputs.length) buildInputs(D.inputs, box, run);
+    function run() {
+      var v = D.inputs ? readInputs(D.inputs) : {}; var p = parseNums(ta.value);
+      var st = D.inputs ? rawInputs(D.inputs) : {}; st.__list = ta.value; save(st);
+      try { if (!p.nums.length) throw new NeedErr(); var rows = D.compute(p.nums, v, H); if (p.bad.length) rows = rows.concat([[{ ar: 'قيم تم تجاهلها', fr: 'Valeurs ignorées', en: 'Ignored values', es: 'Valores ignorados' }, p.bad.join(' ')]]); showRows(rows); } catch (e) { showErr(e); }
+    }
+    ta.addEventListener('input', run);
+    resBox = el('div', { 'class': 'res', id: 'res', 'aria-live': 'polite' });
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-ex', onclick: function () { ta.value = D.example.join('\n'); if (D.inputs) setInputs(D.inputs, exVals(D.inputs)); run(); } }, [U.ex]), el('button', { type: 'button', id: 'b-clr', onclick: function () { ta.value = ''; if (D.inputs) setInputs(D.inputs, exVals(D.inputs)); run(); } }, [U.clr])]));
+    root.appendChild(resBox); root.appendChild(el('p', { 'class': 'note noprint', text: U.saved }));
+    var st = load(); if (st) { ta.value = st.__list || ''; if (D.inputs) setInputs(D.inputs, st); } else { ta.value = D.example.join('\n'); if (D.inputs) setInputs(D.inputs, exVals(D.inputs)); }
+    run(); window.YQ.run = run;
+  };
+  K.table = function () {
+    var cols = D.cols, ccols = D.ccols || [], data = [];
+    var top = el('div'); root.appendChild(top);
+    if (D.presets) {
+      var ps = el('select', { id: 'in-preset' }); ps.appendChild(el('option', { value: '', text: '— ' + U.preset + ' —' }));
+      Object.keys(D.presets).forEach(function (k) { ps.appendChild(el('option', { value: k, text: tr(D.presets[k].l) })); });
+      ps.addEventListener('change', function () { if (!ps.value) return; data = D.presets[ps.value].rows.map(function (r) { return r.slice(); }); render(); });
+      top.appendChild(el('label', { 'class': 'f noprint', 'for': 'in-preset' }, [U.preset, ps]));
+    }
+    if (D.inputs && D.inputs.length) buildInputs(D.inputs, top, function () { calc(); });
+    var pasteTa = el('textarea', { id: 'in-paste', placeholder: U.paste, rows: 3 });
+    var pasteWrap = el('details', { 'class': 'noprint' }, [el('summary', { text: U.paste + ' (Excel)' }), pasteTa, el('button', { type: 'button', id: 'b-paste', onclick: function () { fromMatrix(parseDelimited(pasteTa.value)); pasteTa.value = ''; } }, [U.pasteBtn])]);
+    top.appendChild(pasteWrap);
+    top.appendChild(fileInput(fromMatrix));
+    var tblWrap = el('div', { 'class': 'tbl' }); root.appendChild(tblWrap);
+    var sumBox = el('div', { 'class': 'res', id: 'res', 'aria-live': 'polite' });
+    resBox = sumBox;
+    function fromMatrix(m) {
+      m = m.filter(function (r) { return r.some(function (c) { return String(c).trim() !== ''; }); });
+      if (!m.length) return;
+      var numCols = cols.map(function (c, i) { return c.t === 'num' ? i : -1; }).filter(function (i) { return i >= 0; });
+      var head = m[0]; if (numCols.length && numCols.every(function (i) { return head[i] === undefined || head[i] === '' || !isFinite(num(head[i])); }) && head.some(function (c) { return String(c).trim() !== ''; })) m = m.slice(1);
+      data = m.map(function (r) { return cols.map(function (c, i) { var x = r[i] == null ? '' : r[i]; return c.t === 'num' ? (typeof x === 'number' ? fmt(x, 6) : String(x).trim()) : String(x).trim(); }); });
+      render();
+    }
+    function render() {
+      tblWrap.innerHTML = '';
+      var t = el('table', { id: 'grid' }), hr = el('tr');
+      hr.appendChild(el('th', { text: '#' }));
+      cols.forEach(function (c) { hr.appendChild(el('th', { text: tr(c.l) })); });
+      ccols.forEach(function (c) { hr.appendChild(el('th', { text: tr(c.l) })); });
+      hr.appendChild(el('th', { 'class': 'del noprint', text: '' }));
+      t.appendChild(el('thead', null, [hr]));
+      var tb = el('tbody');
+      data.forEach(function (row, ri) {
+        var trr = el('tr', { 'data-r': ri }); trr.appendChild(el('td', { text: String(ri + 1) }));
+        cols.forEach(function (c, ci) {
+          var inp;
+          if (c.t === 'sel') { inp = el('select', { 'aria-label': tr(c.l) }); c.opts.forEach(function (o) { inp.appendChild(el('option', { value: o[0], text: tr(o[1]) })); }); inp.value = row[ci] !== '' && row[ci] != null ? row[ci] : c.opts[0][0]; row[ci] = inp.value; }
+          else { inp = el('input', { type: 'text', inputmode: c.t === 'num' ? 'decimal' : 'text', 'aria-label': tr(c.l), value: row[ci] == null ? '' : row[ci] }); if (c.w) inp.style.minWidth = c.w; }
+          inp.setAttribute('data-c', c.id);
+          inp.addEventListener('input', function () { row[ci] = inp.value; calc(); }); inp.addEventListener('change', function () { row[ci] = inp.value; calc(); });
+          trr.appendChild(el('td', null, [inp]));
+        });
+        ccols.forEach(function (c) { trr.appendChild(el('td', { 'class': 'c', 'data-cc': c.id })); });
+        trr.appendChild(el('td', { 'class': 'del noprint' }, [el('button', { type: 'button', onclick: function () { data.splice(ri, 1); render(); } }, [U.del])]));
+        tb.appendChild(trr);
+      });
+      t.appendChild(tb); tblWrap.appendChild(t);
+      calc();
+    }
+    var lastOut = null;
+    function calc() {
+      var p = D.inputs ? readInputs(D.inputs) : {};
+      var st = D.inputs ? rawInputs(D.inputs) : {}; st.__rows = data; save(st);
+      var recs = data.map(function (row) { var o = {}; cols.forEach(function (c, i) { o[c.id] = c.t === 'num' ? num(row[i]) : row[i]; o['_' + c.id] = row[i]; }); return o; });
+      var outs = recs.map(function (r) { try { return D.row ? D.row(r, p, H) : {}; } catch (e) { return { __err: true }; } });
+      if (D.rankBy) {
+        var vals = outs.map(function (o) { return typeof o[D.rankBy] === 'number' && isFinite(o[D.rankBy]) ? o[D.rankBy] : null; });
+        outs.forEach(function (o, i) { if (vals[i] == null) { o.rank = ''; return; } var r = 1; vals.forEach(function (x) { if (x != null && round(x, 6) > round(vals[i], 6)) r++; }); o.rank = r; });
+      }
+      lastOut = { recs: recs, outs: outs };
+      var trs = tblWrap.querySelectorAll('tbody tr');
+      outs.forEach(function (o, i) { ccols.forEach(function (c) { var cell = trs[i] && trs[i].querySelector('[data-cc="' + c.id + '"]'); if (!cell) return; var v = o[c.id]; cell.textContent = v == null || v === '' || (typeof v === 'number' && !isFinite(v)) ? '' : (typeof v === 'number' ? fmt(v, c.d != null ? c.d : 2) : tr(v)); if (typeof v === 'number' && isFinite(v)) cell.setAttribute('data-raw', String(v)); else cell.removeAttribute('data-raw'); }); });
+      try { var rows = D.summary ? D.summary(recs, outs, p, H) : null; if (rows) showRows(rows); else { resBox.innerHTML = ''; resText = ''; } }
+      catch (e) { showErr(e); }
+      resText = (resText ? resText + '\n' : '') + exportRows().slice(1).map(function (r) { return r.join(' | '); }).join('\n');
+    }
+    function exportRows() {
+      var head = cols.map(function (c) { return tr(c.l); }).concat(ccols.map(function (c) { return tr(c.l); }));
+      var out = [head];
+      (lastOut ? lastOut.recs : []).forEach(function (r, i) { var o = lastOut.outs[i]; var line = cols.map(function (c) { if (c.t === 'num') { return isFinite(r[c.id]) ? r[c.id] : r['_' + c.id]; } if (c.t === 'sel') { var op = c.opts.filter(function (x) { return x[0] === r[c.id]; })[0]; return op ? tr(op[1]) : r[c.id]; } return r[c.id]; }); ccols.forEach(function (c) { var v = o[c.id]; line.push(typeof v === 'number' ? (isFinite(v) ? round(v, c.d != null ? c.d : 2) : '') : tr(v)); }); out.push(line); });
+      return out;
+    }
+    var dl = function (kind) { var rows = exportRows(); var name = (D.slug || D.id) + (kind === 'csv' ? '.csv' : '.xlsx'); if (kind === 'csv') download(name, '﻿' + rows.map(function (r) { return r.map(function (c) { c = String(c); return /[",;\n]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }).join(';'); }).join('\r\n'), 'text/csv;charset=utf-8'); else download(name, writeXlsx(rows, (D.title || 'Sheet').slice(0, 28).replace(/[\\\/\?\*\[\]:]/g, ' '), P.dir === 'rtl'), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'); };
+    root.appendChild(el('div', { 'class': 'btns noprint' }, [el('button', { type: 'button', id: 'b-add', onclick: function () { data.push(cols.map(function () { return ''; })); render(); var ins = tblWrap.querySelectorAll('tbody tr:last-child input'); if (ins[0]) ins[0].focus(); } }, ['+ ' + U.add]), el('button', { type: 'button', id: 'b-csv', onclick: function () { dl('csv'); } }, [U.csv]), el('button', { type: 'button', id: 'b-xlsx', onclick: function () { dl('xlsx'); } }, [U.xlsx])]));
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-ex', onclick: function () { data = D.example.map(function (r) { return r.slice(); }); if (D.inputs) setInputs(D.inputs, exVals(D.inputs)); render(); } }, [U.ex]), el('button', { type: 'button', id: 'b-clr', onclick: function () { data = []; for (var i = 0; i < (D.blank || 3); i++) data.push(cols.map(function () { return ''; })); render(); } }, [U.clr])]));
+    root.appendChild(sumBox); root.appendChild(el('p', { 'class': 'note noprint', text: U.saved }));
+    var st = load(); if (st && st.__rows) { data = st.__rows; if (D.inputs) setInputs(D.inputs, st); } else { data = D.example.map(function (r) { return r.slice(); }); if (D.inputs) setInputs(D.inputs, exVals(D.inputs)); }
+    render();
+    window.YQ.table = { set: function (rows) { data = rows.map(function (r) { return r.map(String); }); render(); }, fromMatrix: fromMatrix, out: function () { return lastOut; }, exportRows: exportRows, data: function () { return data; } };
+  };
+  function rng(seed) { var s = seed >>> 0 || 1; return function () { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+  K.gen = function () {
+    var box = el('div'); root.appendChild(box); var seed = Date.now() % 1e9, showA = false;
+    buildInputs(D.inputs, box, function () { run(); });
+    var sheet = el('div', { 'class': 'res', id: 'res' });
+    var ansBtn = el('button', { type: 'button', id: 'b-ans', onclick: function () { showA = !showA; ansBtn.textContent = showA ? U.hideans : U.ans; run(); } }, [U.ans]);
+    function run() {
+      var v = readInputs(D.inputs); var st = rawInputs(D.inputs); st.__seed = seed; save(st);
+      sheet.innerHTML = ''; resText = '';
+      try {
+        var items = D.gen(v, rng(seed), H); var g = el('div', { 'class': 'sheet' });
+        items.forEach(function (it, i) { var q = el('div', { 'class': 'q', 'data-a': it.a }, [el('i', { text: (i + 1) + ')' }), it.q + ' ', showA ? el('span', { 'class': 'ans', text: it.a }) : el('span', { text: '____' })]); g.appendChild(q); });
+        sheet.appendChild(g); resText = items.map(function (it, i) { return (i + 1) + ') ' + it.q + ' ' + (showA ? it.a : '____'); }).join('\n');
+        window.YQ.items = items;
+      } catch (e) { showErr(e); }
+    }
+    resBox = sheet;
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-regen', onclick: function () { seed = (seed * 7919 + 104729) % 1e9; run(); } }, [U.regen]), ansBtn, el('button', { type: 'button', id: 'b-ex', onclick: function () { setInputs(D.inputs, exVals(D.inputs)); run(); } }, [U.ex])]));
+    root.appendChild(sheet);
+    var st = load(); if (st) { setInputs(D.inputs, st); seed = st.__seed || seed; } else setInputs(D.inputs, exVals(D.inputs));
+    run(); window.YQ.run = run; window.YQ.setSeed = function (s) { seed = s; run(); };
+  };
+  function names(text) { return String(text).replace(/\r/g, '').split(/\n|\t|;/).map(function (s) { return s.trim(); }).filter(Boolean); }
+  K.picker = function () {
+    var ta = el('textarea', { id: 'in-list', 'class': 'names', rows: 8, placeholder: U.paste });
+    root.appendChild(el('label', { 'class': 'f', 'for': 'in-list' }, [tr(D.listLabel), ta]));
+    root.appendChild(fileInput(function (rows) { ta.value = rows.map(function (r) { return r.filter(function (c) { return String(c).trim() !== ''; }).join(' '); }).filter(Boolean).join('\n'); upd(); }));
+    var nr = el('input', { type: 'checkbox', id: 'in-norep' }); nr.style.width = 'auto'; nr.style.minHeight = '0'; nr.checked = true;
+    root.appendChild(el('label', { 'class': 'noprint' }, [nr, ' ' + U.noRepeat]));
+    var out = el('div', { 'class': 'picked', id: 'res', 'aria-live': 'assertive' }), info = el('p', { 'class': 'note', id: 'left' }), hist = el('ol', { id: 'hist' });
+    var used = [];
+    function pool() { var all = names(ta.value); return nr.checked ? all.filter(function (n, i) { return used.indexOf(i + '|' + n) < 0; }) : all; }
+    function upd() { save({ __list: ta.value, used: used }); info.textContent = U.left + ': ' + pool().length; }
+    function pick() {
+      var all = names(ta.value); if (!all.length) { out.textContent = U.need; return; }
+      var cand = all.map(function (n, i) { return [i, n]; }).filter(function (x) { return !nr.checked || used.indexOf(x[0] + '|' + x[1]) < 0; });
+      if (!cand.length) { used = []; cand = all.map(function (n, i) { return [i, n]; }); hist.innerHTML = ''; }
+      var a = new Uint32Array(1); (window.crypto || window.msCrypto).getRandomValues(a); var c = cand[a[0] % cand.length];
+      used.push(c[0] + '|' + c[1]); out.textContent = c[1]; resText = c[1]; hist.appendChild(el('li', { text: c[1] })); upd();
+      return c[1];
+    }
+    ta.addEventListener('input', function () { used = []; hist.innerHTML = ''; upd(); });
+    resBox = el('div');
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-pick', onclick: pick }, [U.pick]), el('button', { type: 'button', id: 'b-ex', onclick: function () { ta.value = trl(D.example).join('\n'); used = []; hist.innerHTML = ''; upd(); } }, [U.ex]), el('button', { type: 'button', id: 'b-clr', onclick: function () { used = []; hist.innerHTML = ''; out.textContent = ''; upd(); } }, [U.reset])]));
+    root.appendChild(out); root.appendChild(info); root.appendChild(hist);
+    var st = load(); ta.value = st ? st.__list : trl(D.example).join('\n'); used = st && st.used || []; upd();
+    window.YQ.pick = pick; window.YQ.names = names;
+  };
+  K.groups = function () {
+    var ta = el('textarea', { id: 'in-list', 'class': 'names', rows: 8, placeholder: U.paste });
+    root.appendChild(el('label', { 'class': 'f', 'for': 'in-list' }, [tr(D.listLabel), ta]));
+    root.appendChild(fileInput(function (rows) { ta.value = rows.map(function (r) { return r.filter(function (c) { return String(c).trim() !== ''; }).join(' '); }).filter(Boolean).join('\n'); run(); }));
+    var box = el('div'); root.appendChild(box); buildInputs(D.inputs, box, function () { run(); });
+    var out = el('div', { 'class': 'groups', id: 'res' }); var groups = [];
+    function make() {
+      var v = readInputs(D.inputs), all = names(ta.value); if (!all.length) { out.textContent = U.need; groups = []; return; }
+      var k = v.mode === 'size' ? Math.ceil(all.length / Math.max(1, Math.floor(v.n || 1))) : Math.max(1, Math.min(all.length, Math.floor(v.n || 1)));
+      var a = all.slice(), buf = new Uint32Array(a.length); (window.crypto || window.msCrypto).getRandomValues(buf);
+      for (var i = a.length - 1; i > 0; i--) { var j = buf[i] % (i + 1); var t = a[i]; a[i] = a[j]; a[j] = t; }
+      groups = []; for (i = 0; i < k; i++) groups.push([]); a.forEach(function (n, i) { groups[i % k].push(n); });
+      draw();
+    }
+    function draw() { out.innerHTML = ''; resText = ''; groups.forEach(function (g, i) { var ol = el('ol'); g.forEach(function (n) { ol.appendChild(el('li', { text: n })); }); out.appendChild(el('div', { 'class': 'card' }, [el('b', { text: U.groupsN + ' ' + (i + 1) + ' (' + g.length + ')' }), ol])); resText += U.groupsN + ' ' + (i + 1) + ': ' + g.join('، ') + '\n'; }); save({ __list: ta.value, groups: groups, inputs: rawInputs(D.inputs) }); }
+    function run() { save({ __list: ta.value, groups: groups, inputs: rawInputs(D.inputs) }); }
+    ta.addEventListener('input', run);
+    resBox = el('div');
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-make', onclick: make }, [tr(D.makeLabel)]), el('button', { type: 'button', id: 'b-ex', onclick: function () { ta.value = trl(D.example).join('\n'); setInputs(D.inputs, exVals(D.inputs)); make(); } }, [U.ex])]));
+    root.appendChild(out);
+    var st = load(); ta.value = st ? st.__list : trl(D.example).join('\n'); setInputs(D.inputs, st ? st.inputs : exVals(D.inputs)); if (st && st.groups) { groups = st.groups; draw(); }
+    window.YQ.make = function () { make(); return groups; };
+  };
+  K.timer = function () {
+    var box = el('div'); root.appendChild(box); buildInputs(D.inputs, box, function () { if (!running) { left = total(); draw(); } save(rawInputs(D.inputs)); });
+    var big = el('div', { 'class': 'big', id: 'res', 'aria-live': 'off' }); root.appendChild(big);
+    var running = false, left = 0, endAt = 0, iv = null;
+    function total() { var v = readInputs(D.inputs); return Math.max(0, Math.round(((v.m || 0) * 60 + (v.s || 0)) * 1000)); }
+    function draw() { var s = Math.ceil(left / 1000), m = Math.floor(s / 60); big.textContent = (m < 10 ? '0' : '') + m + ':' + (s % 60 < 10 ? '0' : '') + (s % 60); resText = big.textContent; }
+    function beep() { try { var C = new (window.AudioContext || window.webkitAudioContext)(); [0, .35, .7].forEach(function (t) { var o = C.createOscillator(), g = C.createGain(); o.frequency.value = 880; o.connect(g); g.connect(C.destination); g.gain.setValueAtTime(.25, C.currentTime + t); o.start(C.currentTime + t); o.stop(C.currentTime + t + .25); }); } catch (e) { } }
+    function tick() { left = Math.max(0, endAt - Date.now()); draw(); if (left <= 0) { stop(); beep(); window.YQ.done = true; } }
+    function start() { if (running) return; if (left <= 0) left = total(); if (left <= 0) return; running = true; window.YQ.done = false; endAt = Date.now() + left; iv = setInterval(tick, 200); tick(); }
+    function stop() { running = false; clearInterval(iv); }
+    resBox = el('div');
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-start', onclick: start }, [U.start]), el('button', { type: 'button', id: 'b-pause', onclick: stop }, [U.pause]), el('button', { type: 'button', id: 'b-reset', onclick: function () { stop(); left = total(); draw(); } }, [U.reset]), el('button', { type: 'button', id: 'b-ex', onclick: function () { stop(); setInputs(D.inputs, exVals(D.inputs)); left = total(); draw(); } }, [U.ex])]));
+    var st = load(); setInputs(D.inputs, st || exVals(D.inputs)); left = total(); draw();
+    window.YQ.timer = { start: start, stop: stop, left: function () { return left; } };
+  };
+  if (D.kind === 'digit') { window.YQ.ctx = { D: D, U: U, el: el, tr: tr, fmt: fmt, num: num, toast: toast, download: download, readXlsx: readXlsx, root: root, save: save, load: load, copyText: copyText }; }
+  else K[D.kind]();
+  /* ---------- marketing box: chosen by visitor location; Algerian links only for visitors in Algeria ---------- */
+  function inDZ() { try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone; if (tz === 'Africa/Algiers') return true; } catch (e) { } var ls = (navigator.languages || [navigator.language || '']).join(','); return /-DZ\b/i.test(ls); }
+  function promo() {
+    var box = $('#promo'); if (!box) return; var C = window.YQ_CONFIG || {}; var M = P.promo; var dz = (window.YQ_FORCE_DZ != null ? window.YQ_FORCE_DZ : inDZ());
+    var mk = P.market === 'dz' ? 'ar' : P.market; var spec = dz ? M.dz : M[mk] || M[LANG];
+    box.innerHTML = ''; box.setAttribute('dir', spec.dir); box.setAttribute('lang', spec.lang); box.setAttribute('data-market', dz ? 'dz' : (mk || LANG));
+    box.appendChild(el('h2', { text: spec.h }));
+    spec.items.forEach(function (it) {
+      var url = it.k ? C[it.k] : null; var kids = [el('div', null, [el('b', { text: it.t }), it.d ? el('div', { 'class': 'note', text: it.d }) : null])];
+      if (url) kids.push(el('a', { 'class': 'btn pri', href: url, rel: 'noopener', target: '_blank', text: it.b })); else if (it.soon) kids.push(el('span', { 'class': 'note', text: it.soon }));
+      box.appendChild(el('div', { 'class': 'item' }, kids));
+    });
+  }
+  window.YQ.promo = promo;
+  promo();
+})();
+</script>
+
+</body>
+</html>

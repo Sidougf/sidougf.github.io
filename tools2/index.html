@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أدوات مجانية للأساتذة والتلاميذ | Outils gratuits | Free teacher tools | Herramientas gratuitas</title>
+<meta name="description" content="Free calculators for teachers, students and parents in Arabic, French, English and Spanish. حاسبات مجانية للأساتذة والتلاميذ والأولياء.">
+<link rel="canonical" href="https://math.getyaquen.com/tools2/"><link rel="alternate" hreflang="ar" href="https://math.getyaquen.com/tools2/tools/ar/"><link rel="alternate" hreflang="fr" href="https://math.getyaquen.com/tools2/tools/fr/"><link rel="alternate" hreflang="en" href="https://math.getyaquen.com/tools2/tools/en/"><link rel="alternate" hreflang="es" href="https://math.getyaquen.com/tools2/tools/es/"><link rel="alternate" hreflang="x-default" href="https://math.getyaquen.com/tools2/">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml"><style>@font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(assets/amiri-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Amiri;font-weight:700;font-display:swap;src:url(assets/amiri-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(assets/amiri-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Amiri;font-weight:700;font-display:swap;src:url(assets/amiri-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#5b6475;--line:#dde2ec;--pri:#0b6e4f;--pri2:#e7f4ee;--acc:#c77d00;--bad:#b42318;--ok:#067647;--r:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Amiri,"Noto Naskh Arabic","Times New Roman",serif}
+[lang=fr] body,[lang=en] body,[lang=es] body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--pri)}
+.wrap{max-width:980px;margin:0 auto;padding:12px 14px 40px}
+header.top{background:var(--pri);color:#fff}
+header.top .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 14px}
+header.top a{color:#fff;text-decoration:none;font-weight:700}
+nav.crumbs{font-size:.85em;color:var(--muted);margin:8px 0}
+nav.crumbs a{color:var(--muted)}
+h1{font-size:1.55em;line-height:1.35;margin:.3em 0 .2em}
+h2{font-size:1.2em;margin:1.2em 0 .4em}
+.lead{color:var(--muted);margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+label.f{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.95em}
+input,select,textarea{font:inherit;font-size:18px;padding:10px 12px;border:1px solid #c9d1de;border-radius:10px;background:#fff;color:var(--ink);width:100%;min-height:48px}
+textarea{min-height:150px;direction:ltr;text-align:start;font-family:ui-monospace,Consolas,monospace;font-size:16px}
+[dir=rtl] textarea.names{direction:rtl}
+input:focus,select:focus,textarea:focus{outline:3px solid #9fd8c2;border-color:var(--pri)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button,.btn{font:inherit;font-size:17px;font-weight:700;min-height:48px;padding:8px 16px;border-radius:12px;border:1px solid var(--pri);background:#fff;color:var(--pri);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button.pri,.btn.pri{background:var(--pri);color:#fff}
+button.wa{border-color:#128c4b;color:#128c4b}
+button:active{transform:translateY(1px)}
+.res{margin-top:12px}
+.res table{width:100%;border-collapse:collapse}
+.res td,.res th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:start;vertical-align:top}
+.res td.v{font-weight:700;font-size:1.1em;color:var(--pri);direction:ltr;unicode-bidi:isolate;text-align:end}
+.err{color:var(--bad);font-weight:700}
+.warn{color:#8a4b00;background:#fff6e5;border:1px solid #f3d19c;border-radius:10px;padding:8px 10px;margin:8px 0}
+.ok{color:var(--ok);font-weight:700}
+.note{font-size:.9em;color:var(--muted)}
+.tbl{overflow:auto;max-width:100%}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:4px;text-align:center}
+.tbl th{background:var(--pri2);font-size:.9em}
+.tbl input,.tbl select{min-height:40px;padding:6px;font-size:16px;border-radius:8px}
+.tbl td.c{font-weight:700;color:var(--pri);white-space:nowrap}
+.tbl td.del button{min-height:44px;padding:2px 10px;border-color:var(--bad);color:var(--bad)}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:10px}
+.sum div{background:var(--pri2);border-radius:10px;padding:8px 10px}
+.sum b{display:block;font-size:1.25em;color:var(--pri);direction:ltr;unicode-bidi:isolate}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px;font-size:20px;direction:ltr}
+.sheet .q{padding:6px 4px;border-bottom:1px dashed var(--line);white-space:nowrap}
+.sheet .q i{color:var(--muted);font-style:normal;font-size:.75em;margin-inline-end:6px}
+.ans{color:var(--ok);font-weight:700}
+.big{font-size:clamp(48px,14vw,120px);text-align:center;font-weight:700;direction:ltr;color:var(--pri)}
+.picked{font-size:clamp(28px,8vw,56px);text-align:center;font-weight:700;color:var(--acc);min-height:1.5em}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.groups ol{margin:0;padding-inline-start:22px}
+.promo{border:2px solid var(--acc);background:#fffaf0}
+.promo h2{margin-top:0;color:#8a4b00}
+.promo .item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px dashed #f1d3a1;padding:8px 0}
+.promo .item:first-of-type{border-top:0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.related ul{columns:2;padding-inline-start:20px}
+footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid var(--line);padding-top:10px}
+.toast{position:fixed;inset-inline:0;bottom:16px;margin:auto;width:max-content;max-width:90%;background:#1d2433;color:#fff;padding:8px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.hide{display:none!important}
+.drop{border:2px dashed #b9c4d6;border-radius:12px;padding:10px;text-align:center;color:var(--muted)}
+@media print{header.top,nav.crumbs,.btns,.promo,.faq,.related,footer,.noprint,.drop,.toast{display:none!important}body{background:#fff;font-size:14px}.card{border:0;box-shadow:none;padding:0}.tbl input,.tbl select{border:0}.tbl td.del,.tbl th.del{display:none}}
+.tiles{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);height:100%}
+.tiles a b{display:block;color:var(--pri)}
+.tiles a span{display:block;font-size:.85em;color:var(--muted)}
+.langs a{font-size:1.1em}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Yaquen free tools","url":"https://math.getyaquen.com/tools2/","inLanguage":["ar","fr","en","es"]}</script></head>
+<body><main class="wrap"><h1>Yaquen</h1><ul class="tiles langs"><li><a href="tools/ar/" hreflang="ar" lang="ar" dir="rtl"><b>أدوات مجانية للأساتذة والتلاميذ والأولياء</b><span>66 · كل الأدوات</span></a></li><li><a href="tools/fr/" hreflang="fr" lang="fr" dir="ltr"><b>Outils gratuits pour enseignants, élèves et parents</b><span>55 · Tous les outils</span></a></li><li><a href="tools/en/" hreflang="en" lang="en" dir="ltr"><b>Free tools for teachers, students and parents</b><span>56 · All tools</span></a></li><li><a href="tools/es/" hreflang="es" lang="es" dir="ltr"><b>Herramientas gratuitas para docentes, alumnos y familias</b><span>55 · Todas las herramientas</span></a></li></ul></main></body></html>

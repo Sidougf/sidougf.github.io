@@ -1,0 +1,3457 @@
+[
+ {
+  "id": "pct-of",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "حساب النسبة المئوية من عدد",
+  "q": "حساب النسبة المئوية من عدد",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-nisba-mawiya/",
+  "file": "tools/ar/hisab-nisba-mawiya/index.html"
+ },
+ {
+  "id": "pct-of",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Calcul de pourcentage",
+  "q": "Calcul pourcentage d’un nombre",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-pourcentage/",
+  "file": "tools/fr/calcul-pourcentage/index.html"
+ },
+ {
+  "id": "pct-of",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Percentage calculator",
+  "q": "Percentage calculator: what is X% of Y",
+  "url": "https://math.getyaquen.com/tools2/tools/en/percentage-calculator/",
+  "file": "tools/en/percentage-calculator/index.html"
+ },
+ {
+  "id": "pct-of",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Calculadora de porcentajes",
+  "q": "Calculadora de porcentajes: cuánto es el X% de un número",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-porcentajes/",
+  "file": "tools/es/calculadora-porcentajes/index.html"
+ },
+ {
+  "id": "what-pct",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "كم نسبة عدد من عدد آخر",
+  "q": "كم يمثل عدد من عدد آخر بالنسبة المئوية",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/kam-nisba-adad-min-adad/",
+  "file": "tools/ar/kam-nisba-adad-min-adad/index.html"
+ },
+ {
+  "id": "what-pct",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Quel pourcentage représente un nombre",
+  "q": "Quel pourcentage représente un nombre par rapport à un autre",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/quel-pourcentage/",
+  "file": "tools/fr/quel-pourcentage/index.html"
+ },
+ {
+  "id": "what-pct",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "What percent is X of Y",
+  "q": "What percent is X of Y calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/what-percent-is-x-of-y/",
+  "file": "tools/en/what-percent-is-x-of-y/index.html"
+ },
+ {
+  "id": "what-pct",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Qué porcentaje es un número de otro",
+  "q": "Qué porcentaje es un número de otro",
+  "url": "https://math.getyaquen.com/tools2/tools/es/que-porcentaje-es/",
+  "file": "tools/es/que-porcentaje-es/index.html"
+ },
+ {
+  "id": "pct-change",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "حساب نسبة الزيادة والنقصان",
+  "q": "حساب نسبة الزيادة والنقصان بين عددين",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/nisbat-ziyada-wa-nuqsan/",
+  "file": "tools/ar/nisbat-ziyada-wa-nuqsan/index.html"
+ },
+ {
+  "id": "pct-change",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Taux d’évolution",
+  "q": "Calcul taux d’évolution en pourcentage (augmentation ou baisse)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/taux-evolution-pourcentage/",
+  "file": "tools/fr/taux-evolution-pourcentage/index.html"
+ },
+ {
+  "id": "pct-change",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Percentage change calculator",
+  "q": "Percentage increase and decrease calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/percentage-change-calculator/",
+  "file": "tools/en/percentage-change-calculator/index.html"
+ },
+ {
+  "id": "pct-change",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "pct",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Porcentaje de aumento o disminución",
+  "q": "Calcular porcentaje de aumento o disminución entre dos números",
+  "url": "https://math.getyaquen.com/tools2/tools/es/porcentaje-aumento-disminucion/",
+  "file": "tools/es/porcentaje-aumento-disminucion/index.html"
+ },
+ {
+  "id": "discount",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "pct",
+  "aud": [
+   "parent",
+   "student"
+  ],
+  "name": "حساب التخفيض والسعر بعد الخصم",
+  "q": "حساب التخفيض والسعر بعد الخصم",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-takhfid/",
+  "file": "tools/ar/hisab-takhfid/index.html"
+ },
+ {
+  "id": "discount",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "pct",
+  "aud": [
+   "parent",
+   "student"
+  ],
+  "name": "Calcul de remise",
+  "q": "Calcul de remise et prix après réduction",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-remise-prix/",
+  "file": "tools/fr/calcul-remise-prix/index.html"
+ },
+ {
+  "id": "discount",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "pct",
+  "aud": [
+   "parent",
+   "student"
+  ],
+  "name": "Discount calculator",
+  "q": "Discount calculator: price after percent off",
+  "url": "https://math.getyaquen.com/tools2/tools/en/discount-calculator/",
+  "file": "tools/en/discount-calculator/index.html"
+ },
+ {
+  "id": "discount",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "pct",
+  "aud": [
+   "parent",
+   "student"
+  ],
+  "name": "Calculadora de descuentos",
+  "q": "Calculadora de descuentos: precio final con porcentaje",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-descuentos/",
+  "file": "tools/es/calculadora-descuentos/index.html"
+ },
+ {
+  "id": "score-pct",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student",
+   "parent"
+  ],
+  "name": "تحويل العلامة إلى نسبة مئوية",
+  "q": "تحويل العلامة إلى نسبة مئوية وإلى 20",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-alama-ila-nisba/",
+  "file": "tools/ar/tahwil-alama-ila-nisba/index.html"
+ },
+ {
+  "id": "score-pct",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student",
+   "parent"
+  ],
+  "name": "Note en pourcentage",
+  "q": "Convertir une note en pourcentage et sur 20",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/note-en-pourcentage/",
+  "file": "tools/fr/note-en-pourcentage/index.html"
+ },
+ {
+  "id": "score-pct",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student",
+   "parent"
+  ],
+  "name": "Test score to percentage",
+  "q": "Convert test score to percentage",
+  "url": "https://math.getyaquen.com/tools2/tools/en/score-to-percentage/",
+  "file": "tools/en/score-to-percentage/index.html"
+ },
+ {
+  "id": "score-pct",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student",
+   "parent"
+  ],
+  "name": "Nota a porcentaje",
+  "q": "Convertir nota a porcentaje y sobre 10",
+  "url": "https://math.getyaquen.com/tools2/tools/es/nota-a-porcentaje/",
+  "file": "tools/es/nota-a-porcentaje/index.html"
+ },
+ {
+  "id": "scale-conv",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student"
+  ],
+  "name": "تحويل العلامة من سلم إلى سلم",
+  "q": "تحويل العلامة من 10 إلى 20 أو من أي سلم إلى آخر",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-alama-min-sullam/",
+  "file": "tools/ar/tahwil-alama-min-sullam/index.html"
+ },
+ {
+  "id": "scale-conv",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student"
+  ],
+  "name": "Convertir une note sur 20",
+  "q": "Convertir une note sur 20 (barème)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/convertir-note-sur-20/",
+  "file": "tools/fr/convertir-note-sur-20/index.html"
+ },
+ {
+  "id": "scale-conv",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student"
+  ],
+  "name": "Grade scale converter",
+  "q": "Convert a grade from one scale to another",
+  "url": "https://math.getyaquen.com/tools2/tools/en/grade-scale-converter/",
+  "file": "tools/en/grade-scale-converter/index.html"
+ },
+ {
+  "id": "scale-conv",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "grades",
+  "aud": [
+   "teacher",
+   "student"
+  ],
+  "name": "Convertir nota de escala",
+  "q": "Convertir nota de escala (sobre 10, sobre 20, sobre 100)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/convertir-nota-escala/",
+  "file": "tools/es/convertir-nota-escala/index.html"
+ },
+ {
+  "id": "test-score",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "grades",
+  "aud": [
+   "teacher"
+  ],
+  "name": "حساب العلامة من عدد الإجابات الصحيحة",
+  "q": "حساب العلامة من عدد الإجابات الصحيحة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/alama-min-ijabat-sahiha/",
+  "file": "tools/ar/alama-min-ijabat-sahiha/index.html"
+ },
+ {
+  "id": "test-score",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "grades",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Note d’un QCM",
+  "q": "Calcul note QCM avec points négatifs",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-note-qcm/",
+  "file": "tools/fr/calcul-note-qcm/index.html"
+ },
+ {
+  "id": "test-score",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "grades",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Test grade calculator",
+  "q": "Test grade calculator by number of correct answers",
+  "url": "https://math.getyaquen.com/tools2/tools/en/test-grade-calculator/",
+  "file": "tools/en/test-grade-calculator/index.html"
+ },
+ {
+  "id": "test-score",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "grades",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Calculadora de notas de examen",
+  "q": "Calculadora de notas por aciertos y errores (escala de notas)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-notas-aciertos/",
+  "file": "tools/es/calculadora-notas-aciertos/index.html"
+ },
+ {
+  "id": "final-needed",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "كم أحتاج في الامتحان النهائي",
+  "q": "كم أحتاج في الامتحان النهائي لأصل إلى المعدل",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/kam-ahtaj-fi-imtihan/",
+  "file": "tools/ar/kam-ahtaj-fi-imtihan/index.html"
+ },
+ {
+  "id": "final-needed",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Note nécessaire à l’examen",
+  "q": "Quelle note me faut-il à l’examen pour avoir la moyenne",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/note-necessaire-examen/",
+  "file": "tools/fr/note-necessaire-examen/index.html"
+ },
+ {
+  "id": "final-needed",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Final grade calculator",
+  "q": "Final grade calculator: what do I need on my final exam",
+  "url": "https://math.getyaquen.com/tools2/tools/en/final-grade-calculator/",
+  "file": "tools/en/final-grade-calculator/index.html"
+ },
+ {
+  "id": "final-needed",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Nota necesaria en el examen final",
+  "q": "Qué nota necesito en el examen final para aprobar",
+  "url": "https://math.getyaquen.com/tools2/tools/es/nota-necesaria-examen-final/",
+  "file": "tools/es/nota-necesaria-examen-final/index.html"
+ },
+ {
+  "id": "frac-simplify",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "تبسيط الكسور",
+  "q": "تبسيط الكسور إلى أبسط شكل",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tabsit-kusur/",
+  "file": "tools/ar/tabsit-kusur/index.html"
+ },
+ {
+  "id": "frac-simplify",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Simplifier une fraction",
+  "q": "Simplifier une fraction (fraction irréductible)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/simplifier-fraction/",
+  "file": "tools/fr/simplifier-fraction/index.html"
+ },
+ {
+  "id": "frac-simplify",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Simplify fractions",
+  "q": "Simplify fractions calculator (lowest terms)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/simplify-fractions/",
+  "file": "tools/en/simplify-fractions/index.html"
+ },
+ {
+  "id": "frac-simplify",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Simplificar fracciones",
+  "q": "Simplificar fracciones (fracción irreducible)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/simplificar-fracciones/",
+  "file": "tools/es/simplificar-fracciones/index.html"
+ },
+ {
+  "id": "frac-calc",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "حاسبة الكسور",
+  "q": "حاسبة الكسور جمع وطرح وضرب وقسمة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hasibat-kusur/",
+  "file": "tools/ar/hasibat-kusur/index.html"
+ },
+ {
+  "id": "frac-calc",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Calculatrice de fractions",
+  "q": "Calculatrice de fractions : addition, soustraction, multiplication, division",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calculatrice-fractions/",
+  "file": "tools/fr/calculatrice-fractions/index.html"
+ },
+ {
+  "id": "frac-calc",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Fraction calculator",
+  "q": "Fraction calculator: add, subtract, multiply, divide",
+  "url": "https://math.getyaquen.com/tools2/tools/en/fraction-calculator/",
+  "file": "tools/en/fraction-calculator/index.html"
+ },
+ {
+  "id": "frac-calc",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Calculadora de fracciones",
+  "q": "Calculadora de fracciones: sumar, restar, multiplicar y dividir",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-fracciones/",
+  "file": "tools/es/calculadora-fracciones/index.html"
+ },
+ {
+  "id": "gcd-lcm",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "القاسم المشترك الأكبر والمضاعف المشترك الأصغر",
+  "q": "حساب القاسم المشترك الأكبر والمضاعف المشترك الأصغر",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/pgcd-ppcm/",
+  "file": "tools/ar/pgcd-ppcm/index.html"
+ },
+ {
+  "id": "gcd-lcm",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "PGCD et PPCM",
+  "q": "Calcul PGCD et PPCM en ligne",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-pgcd-ppcm/",
+  "file": "tools/fr/calcul-pgcd-ppcm/index.html"
+ },
+ {
+  "id": "gcd-lcm",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "GCD and LCM calculator",
+  "q": "GCF and LCM calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/gcf-lcm-calculator/",
+  "file": "tools/en/gcf-lcm-calculator/index.html"
+ },
+ {
+  "id": "gcd-lcm",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "MCD y MCM",
+  "q": "Calculadora de MCD y MCM",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-mcd-mcm/",
+  "file": "tools/es/calculadora-mcd-mcm/index.html"
+ },
+ {
+  "id": "prime-factor",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "تحليل عدد إلى جداء عوامل أولية",
+  "q": "تحليل عدد إلى جداء عوامل أولية",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahlil-awamil-awwaliya/",
+  "file": "tools/ar/tahlil-awamil-awwaliya/index.html"
+ },
+ {
+  "id": "prime-factor",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Décomposition en facteurs premiers",
+  "q": "Décomposition en produit de facteurs premiers",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/decomposition-facteurs-premiers/",
+  "file": "tools/fr/decomposition-facteurs-premiers/index.html"
+ },
+ {
+  "id": "prime-factor",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Prime factorization",
+  "q": "Prime factorization calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/prime-factorization-calculator/",
+  "file": "tools/en/prime-factorization-calculator/index.html"
+ },
+ {
+  "id": "prime-factor",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Descomposición en factores primos",
+  "q": "Descomposición en factores primos calculadora",
+  "url": "https://math.getyaquen.com/tools2/tools/es/factores-primos/",
+  "file": "tools/es/factores-primos/index.html"
+ },
+ {
+  "id": "prime-check",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "هل العدد أولي",
+  "q": "هل العدد أولي؟ التحقق من الأعداد الأولية",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hal-adad-awwali/",
+  "file": "tools/ar/hal-adad-awwali/index.html"
+ },
+ {
+  "id": "prime-check",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Nombre premier ou non",
+  "q": "Savoir si un nombre est premier",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/nombre-premier/",
+  "file": "tools/fr/nombre-premier/index.html"
+ },
+ {
+  "id": "prime-check",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Prime number checker",
+  "q": "Is it a prime number? Prime number checker",
+  "url": "https://math.getyaquen.com/tools2/tools/en/prime-number-checker/",
+  "file": "tools/en/prime-number-checker/index.html"
+ },
+ {
+  "id": "prime-check",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Comprobar número primo",
+  "q": "Saber si un número es primo",
+  "url": "https://math.getyaquen.com/tools2/tools/es/numero-primo/",
+  "file": "tools/es/numero-primo/index.html"
+ },
+ {
+  "id": "euclid-div",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "القسمة الإقليدية",
+  "q": "القسمة الإقليدية حاصل القسمة والباقي",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/qisma-iqlidiya/",
+  "file": "tools/ar/qisma-iqlidiya/index.html"
+ },
+ {
+  "id": "euclid-div",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Division euclidienne",
+  "q": "Division euclidienne : quotient et reste",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/division-euclidienne/",
+  "file": "tools/fr/division-euclidienne/index.html"
+ },
+ {
+  "id": "euclid-div",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Long division with remainder",
+  "q": "Division with remainder calculator (quotient and remainder)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/division-with-remainder/",
+  "file": "tools/en/division-with-remainder/index.html"
+ },
+ {
+  "id": "euclid-div",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "División con resto",
+  "q": "División entera: cociente y resto",
+  "url": "https://math.getyaquen.com/tools2/tools/es/division-cociente-resto/",
+  "file": "tools/es/division-cociente-resto/index.html"
+ },
+ {
+  "id": "rounding",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "تدوير الأعداد",
+  "q": "تدوير عدد عشري إلى أقرب جزء",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tadwir-adad/",
+  "file": "tools/ar/tadwir-adad/index.html"
+ },
+ {
+  "id": "rounding",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Arrondir un nombre",
+  "q": "Arrondir un nombre au dixième, au centième",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/arrondir-nombre/",
+  "file": "tools/fr/arrondir-nombre/index.html"
+ },
+ {
+  "id": "rounding",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Rounding calculator",
+  "q": "Rounding calculator: round to decimal places or nearest ten",
+  "url": "https://math.getyaquen.com/tools2/tools/en/rounding-calculator/",
+  "file": "tools/en/rounding-calculator/index.html"
+ },
+ {
+  "id": "rounding",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Redondear números",
+  "q": "Redondear un número a décimas o centésimas",
+  "url": "https://math.getyaquen.com/tools2/tools/es/redondear-numeros/",
+  "file": "tools/es/redondear-numeros/index.html"
+ },
+ {
+  "id": "sci-notation",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "الكتابة العلمية",
+  "q": "تحويل عدد إلى الكتابة العلمية",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/kitaba-ilmiya/",
+  "file": "tools/ar/kitaba-ilmiya/index.html"
+ },
+ {
+  "id": "sci-notation",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "Écriture scientifique",
+  "q": "Convertir en écriture scientifique",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/ecriture-scientifique/",
+  "file": "tools/fr/ecriture-scientifique/index.html"
+ },
+ {
+  "id": "sci-notation",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "Scientific notation",
+  "q": "Scientific notation converter",
+  "url": "https://math.getyaquen.com/tools2/tools/en/scientific-notation-converter/",
+  "file": "tools/en/scientific-notation-converter/index.html"
+ },
+ {
+  "id": "sci-notation",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "Notación científica",
+  "q": "Convertir a notación científica",
+  "url": "https://math.getyaquen.com/tools2/tools/es/notacion-cientifica/",
+  "file": "tools/es/notacion-cientifica/index.html"
+ },
+ {
+  "id": "power-root",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "حساب القوى والجذور",
+  "q": "حساب القوة والجذر التربيعي والتكعيبي",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/quwa-wa-judhur/",
+  "file": "tools/ar/quwa-wa-judhur/index.html"
+ },
+ {
+  "id": "power-root",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "Puissances et racines",
+  "q": "Calcul puissance et racine carrée en ligne",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/puissance-racine-carree/",
+  "file": "tools/fr/puissance-racine-carree/index.html"
+ },
+ {
+  "id": "power-root",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "Exponent and root calculator",
+  "q": "Exponent calculator and square root calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/exponent-root-calculator/",
+  "file": "tools/en/exponent-root-calculator/index.html"
+ },
+ {
+  "id": "power-root",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student"
+  ],
+  "name": "Potencias y raíces",
+  "q": "Calculadora de potencias y raíz cuadrada",
+  "url": "https://math.getyaquen.com/tools2/tools/es/potencias-raices/",
+  "file": "tools/es/potencias-raices/index.html"
+ },
+ {
+  "id": "ratio",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "تبسيط النسبة",
+  "q": "تبسيط النسبة بين عددين وتقسيم كمية حسب نسبة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tabsit-nisba/",
+  "file": "tools/ar/tabsit-nisba/index.html"
+ },
+ {
+  "id": "ratio",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Simplifier un ratio",
+  "q": "Simplifier un ratio et partager selon un ratio",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/simplifier-ratio/",
+  "file": "tools/fr/simplifier-ratio/index.html"
+ },
+ {
+  "id": "ratio",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Ratio calculator",
+  "q": "Ratio calculator: simplify a ratio and share an amount",
+  "url": "https://math.getyaquen.com/tools2/tools/en/ratio-calculator/",
+  "file": "tools/en/ratio-calculator/index.html"
+ },
+ {
+  "id": "ratio",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Simplificar razones",
+  "q": "Simplificar una razón y repartir proporcionalmente",
+  "url": "https://math.getyaquen.com/tools2/tools/es/simplificar-razon/",
+  "file": "tools/es/simplificar-razon/index.html"
+ },
+ {
+  "id": "rule-three",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "القاعدة الثلاثية",
+  "q": "القاعدة الثلاثية حساب الرابع المتناسب",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/qaida-thulathiya/",
+  "file": "tools/ar/qaida-thulathiya/index.html"
+ },
+ {
+  "id": "rule-three",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Règle de trois",
+  "q": "Règle de trois : calcul de la quatrième proportionnelle",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/regle-de-trois/",
+  "file": "tools/fr/regle-de-trois/index.html"
+ },
+ {
+  "id": "rule-three",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Rule of three",
+  "q": "Rule of three calculator (direct proportion)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/rule-of-three-calculator/",
+  "file": "tools/en/rule-of-three-calculator/index.html"
+ },
+ {
+  "id": "rule-three",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "Regla de tres",
+  "q": "Calculadora de regla de tres simple directa",
+  "url": "https://math.getyaquen.com/tools2/tools/es/regla-de-tres/",
+  "file": "tools/es/regla-de-tres/index.html"
+ },
+ {
+  "id": "mult-table",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "جدول الضرب",
+  "q": "جدول الضرب لأي عدد",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/jadwal-darb/",
+  "file": "tools/ar/jadwal-darb/index.html"
+ },
+ {
+  "id": "mult-table",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Table de multiplication",
+  "q": "Table de multiplication à imprimer",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/table-de-multiplication/",
+  "file": "tools/fr/table-de-multiplication/index.html"
+ },
+ {
+  "id": "mult-table",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Multiplication table",
+  "q": "Printable multiplication table for any number",
+  "url": "https://math.getyaquen.com/tools2/tools/en/multiplication-table/",
+  "file": "tools/en/multiplication-table/index.html"
+ },
+ {
+  "id": "mult-table",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "arith",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Tabla de multiplicar",
+  "q": "Tablas de multiplicar para imprimir",
+  "url": "https://math.getyaquen.com/tools2/tools/es/tabla-de-multiplicar/",
+  "file": "tools/es/tabla-de-multiplicar/index.html"
+ },
+ {
+  "id": "linear-eq",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "حل معادلة من الدرجة الأولى",
+  "q": "حل معادلة من الدرجة الأولى بمجهول واحد",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hal-muadala-daraja-ula/",
+  "file": "tools/ar/hal-muadala-daraja-ula/index.html"
+ },
+ {
+  "id": "linear-eq",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Équation du premier degré",
+  "q": "Résoudre une équation du premier degré",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/equation-premier-degre/",
+  "file": "tools/fr/equation-premier-degre/index.html"
+ },
+ {
+  "id": "linear-eq",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Linear equation solver",
+  "q": "Solve linear equations ax + b = cx + d",
+  "url": "https://math.getyaquen.com/tools2/tools/en/linear-equation-solver/",
+  "file": "tools/en/linear-equation-solver/index.html"
+ },
+ {
+  "id": "linear-eq",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Ecuaciones de primer grado",
+  "q": "Resolver ecuaciones de primer grado",
+  "url": "https://math.getyaquen.com/tools2/tools/es/ecuaciones-primer-grado/",
+  "file": "tools/es/ecuaciones-primer-grado/index.html"
+ },
+ {
+  "id": "quadratic",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "حل معادلة من الدرجة الثانية",
+  "q": "حل معادلة من الدرجة الثانية بالمميز دلتا",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hal-muadala-daraja-thaniya/",
+  "file": "tools/ar/hal-muadala-daraja-thaniya/index.html"
+ },
+ {
+  "id": "quadratic",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Équation du second degré",
+  "q": "Résoudre une équation du second degré avec delta",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/equation-second-degre/",
+  "file": "tools/fr/equation-second-degre/index.html"
+ },
+ {
+  "id": "quadratic",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Quadratic equation solver",
+  "q": "Quadratic equation solver with discriminant",
+  "url": "https://math.getyaquen.com/tools2/tools/en/quadratic-equation-solver/",
+  "file": "tools/en/quadratic-equation-solver/index.html"
+ },
+ {
+  "id": "quadratic",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Ecuación de segundo grado",
+  "q": "Resolver ecuación de segundo grado con discriminante",
+  "url": "https://math.getyaquen.com/tools2/tools/es/ecuacion-segundo-grado/",
+  "file": "tools/es/ecuacion-segundo-grado/index.html"
+ },
+ {
+  "id": "system2",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "حل جملة معادلتين بمجهولين",
+  "q": "حل جملة معادلتين من الدرجة الأولى بمجهولين",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/jumlat-muadalatayn/",
+  "file": "tools/ar/jumlat-muadalatayn/index.html"
+ },
+ {
+  "id": "system2",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Système de deux équations",
+  "q": "Résoudre un système de deux équations à deux inconnues",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/systeme-deux-equations/",
+  "file": "tools/fr/systeme-deux-equations/index.html"
+ },
+ {
+  "id": "system2",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "System of equations solver",
+  "q": "Solve a system of two linear equations in two variables",
+  "url": "https://math.getyaquen.com/tools2/tools/en/system-of-equations-solver/",
+  "file": "tools/en/system-of-equations-solver/index.html"
+ },
+ {
+  "id": "system2",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Sistema de dos ecuaciones",
+  "q": "Resolver sistema de dos ecuaciones con dos incógnitas",
+  "url": "https://math.getyaquen.com/tools2/tools/es/sistema-dos-ecuaciones/",
+  "file": "tools/es/sistema-dos-ecuaciones/index.html"
+ },
+ {
+  "id": "arith-seq",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "المتتالية الحسابية",
+  "q": "حساب الحد العام ومجموع متتالية حسابية",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/mutataliya-hisabiya/",
+  "file": "tools/ar/mutataliya-hisabiya/index.html"
+ },
+ {
+  "id": "arith-seq",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "Suite arithmétique",
+  "q": "Suite arithmétique : terme général et somme",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/suite-arithmetique/",
+  "file": "tools/fr/suite-arithmetique/index.html"
+ },
+ {
+  "id": "arith-seq",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "Arithmetic sequence",
+  "q": "Arithmetic sequence calculator: nth term and sum",
+  "url": "https://math.getyaquen.com/tools2/tools/en/arithmetic-sequence-calculator/",
+  "file": "tools/en/arithmetic-sequence-calculator/index.html"
+ },
+ {
+  "id": "arith-seq",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "Progresión aritmética",
+  "q": "Progresión aritmética: término general y suma",
+  "url": "https://math.getyaquen.com/tools2/tools/es/progresion-aritmetica/",
+  "file": "tools/es/progresion-aritmetica/index.html"
+ },
+ {
+  "id": "geo-seq",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "المتتالية الهندسية",
+  "q": "حساب الحد العام ومجموع متتالية هندسية",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/mutataliya-handasiya/",
+  "file": "tools/ar/mutataliya-handasiya/index.html"
+ },
+ {
+  "id": "geo-seq",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "Suite géométrique",
+  "q": "Suite géométrique : terme général et somme",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/suite-geometrique/",
+  "file": "tools/fr/suite-geometrique/index.html"
+ },
+ {
+  "id": "geo-seq",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "Geometric sequence",
+  "q": "Geometric sequence calculator: nth term and sum",
+  "url": "https://math.getyaquen.com/tools2/tools/en/geometric-sequence-calculator/",
+  "file": "tools/en/geometric-sequence-calculator/index.html"
+ },
+ {
+  "id": "geo-seq",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "algebra",
+  "aud": [
+   "student"
+  ],
+  "name": "Progresión geométrica",
+  "q": "Progresión geométrica: término general y suma",
+  "url": "https://math.getyaquen.com/tools2/tools/es/progresion-geometrica/",
+  "file": "tools/es/progresion-geometrica/index.html"
+ },
+ {
+  "id": "interest",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "حساب الفائدة البسيطة والمركبة",
+  "q": "حساب الفائدة البسيطة والمركبة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/faida-basita-murakkaba/",
+  "file": "tools/ar/faida-basita-murakkaba/index.html"
+ },
+ {
+  "id": "interest",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Intérêts simples et composés",
+  "q": "Calcul intérêts simples et intérêts composés",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/interets-simples-composes/",
+  "file": "tools/fr/interets-simples-composes/index.html"
+ },
+ {
+  "id": "interest",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Simple and compound interest",
+  "q": "Simple and compound interest calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/simple-compound-interest/",
+  "file": "tools/en/simple-compound-interest/index.html"
+ },
+ {
+  "id": "interest",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Interés simple y compuesto",
+  "q": "Calculadora de interés simple y compuesto",
+  "url": "https://math.getyaquen.com/tools2/tools/es/interes-simple-compuesto/",
+  "file": "tools/es/interes-simple-compuesto/index.html"
+ },
+ {
+  "id": "speed",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "حساب السرعة والمسافة والزمن",
+  "q": "حساب السرعة المتوسطة والمسافة والزمن",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/sura-masafa-zaman/",
+  "file": "tools/ar/sura-masafa-zaman/index.html"
+ },
+ {
+  "id": "speed",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Vitesse, distance, temps",
+  "q": "Calcul vitesse moyenne, distance et temps",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/vitesse-distance-temps/",
+  "file": "tools/fr/vitesse-distance-temps/index.html"
+ },
+ {
+  "id": "speed",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Speed, distance, time",
+  "q": "Speed distance time calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/speed-distance-time-calculator/",
+  "file": "tools/en/speed-distance-time-calculator/index.html"
+ },
+ {
+  "id": "speed",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "algebra",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Velocidad, distancia y tiempo",
+  "q": "Calculadora de velocidad, distancia y tiempo",
+  "url": "https://math.getyaquen.com/tools2/tools/es/velocidad-distancia-tiempo/",
+  "file": "tools/es/velocidad-distancia-tiempo/index.html"
+ },
+ {
+  "id": "pythagoras",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "خاصية فيثاغورس",
+  "q": "حساب الوتر أو ضلع بخاصية فيثاغورس",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/khassiyat-fithaghors/",
+  "file": "tools/ar/khassiyat-fithaghors/index.html"
+ },
+ {
+  "id": "pythagoras",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Théorème de Pythagore",
+  "q": "Calculer l’hypoténuse ou un côté avec le théorème de Pythagore",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/theoreme-de-pythagore/",
+  "file": "tools/fr/theoreme-de-pythagore/index.html"
+ },
+ {
+  "id": "pythagoras",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Pythagorean theorem",
+  "q": "Pythagorean theorem calculator: find the hypotenuse or a leg",
+  "url": "https://math.getyaquen.com/tools2/tools/en/pythagorean-theorem-calculator/",
+  "file": "tools/en/pythagorean-theorem-calculator/index.html"
+ },
+ {
+  "id": "pythagoras",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Teorema de Pitágoras",
+  "q": "Calculadora del teorema de Pitágoras: hipotenusa o cateto",
+  "url": "https://math.getyaquen.com/tools2/tools/es/teorema-pitagoras/",
+  "file": "tools/es/teorema-pitagoras/index.html"
+ },
+ {
+  "id": "circle",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "محيط ومساحة الدائرة",
+  "q": "حساب محيط ومساحة الدائرة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muhit-misahat-daira/",
+  "file": "tools/ar/muhit-misahat-daira/index.html"
+ },
+ {
+  "id": "circle",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Périmètre et aire du cercle",
+  "q": "Calcul périmètre et aire d’un cercle",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/perimetre-aire-cercle/",
+  "file": "tools/fr/perimetre-aire-cercle/index.html"
+ },
+ {
+  "id": "circle",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Circle calculator",
+  "q": "Circle area and circumference calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/circle-area-circumference/",
+  "file": "tools/en/circle-area-circumference/index.html"
+ },
+ {
+  "id": "circle",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Área y perímetro del círculo",
+  "q": "Calcular área y perímetro de un círculo",
+  "url": "https://math.getyaquen.com/tools2/tools/es/area-perimetro-circulo/",
+  "file": "tools/es/area-perimetro-circulo/index.html"
+ },
+ {
+  "id": "rectangle",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "محيط ومساحة المستطيل والمربع",
+  "q": "حساب محيط ومساحة المستطيل والمربع",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muhit-misahat-mustatil/",
+  "file": "tools/ar/muhit-misahat-mustatil/index.html"
+ },
+ {
+  "id": "rectangle",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Rectangle et carré",
+  "q": "Calcul périmètre et aire d’un rectangle",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/perimetre-aire-rectangle/",
+  "file": "tools/fr/perimetre-aire-rectangle/index.html"
+ },
+ {
+  "id": "rectangle",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Rectangle calculator",
+  "q": "Area and perimeter of a rectangle calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/rectangle-area-perimeter/",
+  "file": "tools/en/rectangle-area-perimeter/index.html"
+ },
+ {
+  "id": "rectangle",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Rectángulo y cuadrado",
+  "q": "Calcular área y perímetro de un rectángulo",
+  "url": "https://math.getyaquen.com/tools2/tools/es/area-perimetro-rectangulo/",
+  "file": "tools/es/area-perimetro-rectangulo/index.html"
+ },
+ {
+  "id": "triangle",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "مساحة ومحيط المثلث",
+  "q": "حساب مساحة المثلث بأطوال أضلاعه الثلاثة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/misahat-muthallath/",
+  "file": "tools/ar/misahat-muthallath/index.html"
+ },
+ {
+  "id": "triangle",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Aire d’un triangle",
+  "q": "Calculer l’aire d’un triangle avec ses trois côtés",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/aire-triangle-trois-cotes/",
+  "file": "tools/fr/aire-triangle-trois-cotes/index.html"
+ },
+ {
+  "id": "triangle",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Triangle area from 3 sides",
+  "q": "Triangle area calculator with three sides (Heron’s formula)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/triangle-area-three-sides/",
+  "file": "tools/en/triangle-area-three-sides/index.html"
+ },
+ {
+  "id": "triangle",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Área de un triángulo",
+  "q": "Área de un triángulo con sus tres lados (fórmula de Herón)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/area-triangulo-tres-lados/",
+  "file": "tools/es/area-triangulo-tres-lados/index.html"
+ },
+ {
+  "id": "trapezoid",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "مساحة شبه المنحرف",
+  "q": "حساب مساحة شبه المنحرف",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/misahat-shibh-munharif/",
+  "file": "tools/ar/misahat-shibh-munharif/index.html"
+ },
+ {
+  "id": "trapezoid",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Aire d’un trapèze",
+  "q": "Calcul de l’aire d’un trapèze",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/aire-trapeze/",
+  "file": "tools/fr/aire-trapeze/index.html"
+ },
+ {
+  "id": "trapezoid",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Trapezoid area",
+  "q": "Area of a trapezoid calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/trapezoid-area-calculator/",
+  "file": "tools/en/trapezoid-area-calculator/index.html"
+ },
+ {
+  "id": "trapezoid",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Área del trapecio",
+  "q": "Calcular el área de un trapecio",
+  "url": "https://math.getyaquen.com/tools2/tools/es/area-trapecio/",
+  "file": "tools/es/area-trapecio/index.html"
+ },
+ {
+  "id": "volume",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "حساب الحجوم",
+  "q": "حساب حجم المكعب والأسطوانة والمخروط والكرة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-al-hujum/",
+  "file": "tools/ar/hisab-al-hujum/index.html"
+ },
+ {
+  "id": "volume",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Calcul de volumes",
+  "q": "Calcul du volume d’un cube, cylindre, cône, sphère",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-volume/",
+  "file": "tools/fr/calcul-volume/index.html"
+ },
+ {
+  "id": "volume",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Volume calculator",
+  "q": "Volume calculator for cube, cylinder, cone and sphere",
+  "url": "https://math.getyaquen.com/tools2/tools/en/volume-calculator/",
+  "file": "tools/en/volume-calculator/index.html"
+ },
+ {
+  "id": "volume",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Calculadora de volúmenes",
+  "q": "Calcular volumen de cubo, cilindro, cono y esfera",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-volumenes/",
+  "file": "tools/es/calculadora-volumenes/index.html"
+ },
+ {
+  "id": "distance-mid",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "المسافة بين نقطتين ومنتصف قطعة",
+  "q": "حساب المسافة بين نقطتين وإحداثيات منتصف قطعة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/masafa-bayna-nuqtatayn/",
+  "file": "tools/ar/masafa-bayna-nuqtatayn/index.html"
+ },
+ {
+  "id": "distance-mid",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Distance et milieu",
+  "q": "Calcul de la distance entre deux points et du milieu d’un segment",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/distance-milieu-segment/",
+  "file": "tools/fr/distance-milieu-segment/index.html"
+ },
+ {
+  "id": "distance-mid",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Distance and midpoint",
+  "q": "Distance and midpoint calculator between two points",
+  "url": "https://math.getyaquen.com/tools2/tools/en/distance-midpoint-calculator/",
+  "file": "tools/en/distance-midpoint-calculator/index.html"
+ },
+ {
+  "id": "distance-mid",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Distancia y punto medio",
+  "q": "Distancia entre dos puntos y punto medio",
+  "url": "https://math.getyaquen.com/tools2/tools/es/distancia-punto-medio/",
+  "file": "tools/es/distancia-punto-medio/index.html"
+ },
+ {
+  "id": "line-2pts",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "معادلة مستقيم يشمل نقطتين",
+  "q": "إيجاد معادلة مستقيم يشمل نقطتين ومعامل توجيهه",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muadalat-mustaqim/",
+  "file": "tools/ar/muadalat-mustaqim/index.html"
+ },
+ {
+  "id": "line-2pts",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Équation de droite",
+  "q": "Équation d’une droite passant par deux points",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/equation-droite-deux-points/",
+  "file": "tools/fr/equation-droite-deux-points/index.html"
+ },
+ {
+  "id": "line-2pts",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Line through two points",
+  "q": "Equation of a line through two points (slope-intercept form)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/line-equation-two-points/",
+  "file": "tools/en/line-equation-two-points/index.html"
+ },
+ {
+  "id": "line-2pts",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Ecuación de la recta",
+  "q": "Ecuación de la recta que pasa por dos puntos",
+  "url": "https://math.getyaquen.com/tools2/tools/es/ecuacion-recta-dos-puntos/",
+  "file": "tools/es/ecuacion-recta-dos-puntos/index.html"
+ },
+ {
+  "id": "angle",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "تحويل الزوايا والنسب المثلثية",
+  "q": "تحويل الدرجات إلى راديان وحساب sin و cos و tan",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-zawaya/",
+  "file": "tools/ar/tahwil-zawaya/index.html"
+ },
+ {
+  "id": "angle",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Angles et trigonométrie",
+  "q": "Convertir degrés en radians et calculer sin, cos, tan",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/degres-radians-trigonometrie/",
+  "file": "tools/fr/degres-radians-trigonometrie/index.html"
+ },
+ {
+  "id": "angle",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Degrees to radians and trig",
+  "q": "Degrees to radians converter with sin, cos and tan",
+  "url": "https://math.getyaquen.com/tools2/tools/en/degrees-radians-trig/",
+  "file": "tools/en/degrees-radians-trig/index.html"
+ },
+ {
+  "id": "angle",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "geometry",
+  "aud": [
+   "student"
+  ],
+  "name": "Grados a radianes y trigonometría",
+  "q": "Convertir grados a radianes y calcular seno, coseno y tangente",
+  "url": "https://math.getyaquen.com/tools2/tools/es/grados-radianes-trigonometria/",
+  "file": "tools/es/grados-radianes-trigonometria/index.html"
+ },
+ {
+  "id": "conv-length",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "تحويل وحدات الطول",
+  "q": "تحويل وحدات الطول من متر إلى سنتيمتر وكيلومتر",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-wahadat-tul/",
+  "file": "tools/ar/tahwil-wahadat-tul/index.html"
+ },
+ {
+  "id": "conv-length",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversion de longueurs",
+  "q": "Convertisseur d’unités de longueur (m, cm, km)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/conversion-longueurs/",
+  "file": "tools/fr/conversion-longueurs/index.html"
+ },
+ {
+  "id": "conv-length",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Length converter",
+  "q": "Length converter: cm, m, km, inches, feet, miles",
+  "url": "https://math.getyaquen.com/tools2/tools/en/length-converter/",
+  "file": "tools/en/length-converter/index.html"
+ },
+ {
+  "id": "conv-length",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversor de longitud",
+  "q": "Conversor de unidades de longitud (m, cm, km)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/conversor-longitud/",
+  "file": "tools/es/conversor-longitud/index.html"
+ },
+ {
+  "id": "conv-mass",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "تحويل وحدات الكتلة",
+  "q": "تحويل وحدات الكتلة من كيلوغرام إلى غرام وطن",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-wahadat-kutla/",
+  "file": "tools/ar/tahwil-wahadat-kutla/index.html"
+ },
+ {
+  "id": "conv-mass",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversion de masses",
+  "q": "Convertisseur de masses (kg, g, tonne)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/conversion-masses/",
+  "file": "tools/fr/conversion-masses/index.html"
+ },
+ {
+  "id": "conv-mass",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Weight converter",
+  "q": "Weight and mass converter: kg, g, lb, oz",
+  "url": "https://math.getyaquen.com/tools2/tools/en/weight-converter/",
+  "file": "tools/en/weight-converter/index.html"
+ },
+ {
+  "id": "conv-mass",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversor de masa",
+  "q": "Conversor de unidades de masa (kg, g, toneladas)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/conversor-masa/",
+  "file": "tools/es/conversor-masa/index.html"
+ },
+ {
+  "id": "conv-area",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "تحويل وحدات المساحة",
+  "q": "تحويل وحدات المساحة من متر مربع إلى هكتار",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-wahadat-misaha/",
+  "file": "tools/ar/tahwil-wahadat-misaha/index.html"
+ },
+ {
+  "id": "conv-area",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversion d’aires",
+  "q": "Convertisseur d’unités d’aire (m², ha, km²)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/conversion-aires/",
+  "file": "tools/fr/conversion-aires/index.html"
+ },
+ {
+  "id": "conv-area",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Area converter",
+  "q": "Area converter: square meters, hectares, acres",
+  "url": "https://math.getyaquen.com/tools2/tools/en/area-converter/",
+  "file": "tools/en/area-converter/index.html"
+ },
+ {
+  "id": "conv-area",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversor de superficie",
+  "q": "Conversor de unidades de superficie (m², hectáreas)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/conversor-superficie/",
+  "file": "tools/es/conversor-superficie/index.html"
+ },
+ {
+  "id": "conv-volume",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "تحويل وحدات الحجم والسعة",
+  "q": "تحويل وحدات السعة والحجم من لتر إلى ملل ومتر مكعب",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-wahadat-saa/",
+  "file": "tools/ar/tahwil-wahadat-saa/index.html"
+ },
+ {
+  "id": "conv-volume",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversion de volumes",
+  "q": "Convertisseur de volumes et contenances (L, mL, m³)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/conversion-volumes/",
+  "file": "tools/fr/conversion-volumes/index.html"
+ },
+ {
+  "id": "conv-volume",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Volume converter",
+  "q": "Volume converter: liters, mL, cubic meters, gallons",
+  "url": "https://math.getyaquen.com/tools2/tools/en/volume-converter/",
+  "file": "tools/en/volume-converter/index.html"
+ },
+ {
+  "id": "conv-volume",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversor de volumen",
+  "q": "Conversor de volumen y capacidad (L, mL, m³)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/conversor-volumen/",
+  "file": "tools/es/conversor-volumen/index.html"
+ },
+ {
+  "id": "conv-time",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "تحويل وحدات الزمن",
+  "q": "تحويل الدقائق إلى ساعات والساعات إلى دقائق",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-wahadat-zaman/",
+  "file": "tools/ar/tahwil-wahadat-zaman/index.html"
+ },
+ {
+  "id": "conv-time",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversion de durées",
+  "q": "Convertir des minutes en heures (et inversement)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/convertir-minutes-heures/",
+  "file": "tools/fr/convertir-minutes-heures/index.html"
+ },
+ {
+  "id": "conv-time",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Time converter",
+  "q": "Convert minutes to hours and hours to minutes",
+  "url": "https://math.getyaquen.com/tools2/tools/en/minutes-to-hours-converter/",
+  "file": "tools/en/minutes-to-hours-converter/index.html"
+ },
+ {
+  "id": "conv-time",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Conversor de tiempo",
+  "q": "Convertir minutos a horas y horas a minutos",
+  "url": "https://math.getyaquen.com/tools2/tools/es/convertir-minutos-horas/",
+  "file": "tools/es/convertir-minutos-horas/index.html"
+ },
+ {
+  "id": "base-conv",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "التحويل بين أنظمة العد",
+  "q": "التحويل من النظام العشري إلى الثنائي والست عشري",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahwil-anzimat-add/",
+  "file": "tools/ar/tahwil-anzimat-add/index.html"
+ },
+ {
+  "id": "base-conv",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Conversion de bases",
+  "q": "Convertir un nombre en binaire, décimal et hexadécimal",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/conversion-binaire-decimal/",
+  "file": "tools/fr/conversion-binaire-decimal/index.html"
+ },
+ {
+  "id": "base-conv",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Number base converter",
+  "q": "Binary, decimal and hexadecimal converter",
+  "url": "https://math.getyaquen.com/tools2/tools/en/binary-decimal-hex-converter/",
+  "file": "tools/en/binary-decimal-hex-converter/index.html"
+ },
+ {
+  "id": "base-conv",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Conversor de bases numéricas",
+  "q": "Convertir de decimal a binario y hexadecimal",
+  "url": "https://math.getyaquen.com/tools2/tools/es/conversor-binario-decimal/",
+  "file": "tools/es/conversor-binario-decimal/index.html"
+ },
+ {
+  "id": "roman",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "الأرقام الرومانية",
+  "q": "تحويل الأرقام إلى أرقام رومانية والعكس",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/arqam-rumaniya/",
+  "file": "tools/ar/arqam-rumaniya/index.html"
+ },
+ {
+  "id": "roman",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Chiffres romains",
+  "q": "Convertir en chiffres romains (et inversement)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/chiffres-romains/",
+  "file": "tools/fr/chiffres-romains/index.html"
+ },
+ {
+  "id": "roman",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Roman numerals converter",
+  "q": "Roman numerals converter (numbers to Roman and back)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/roman-numerals-converter/",
+  "file": "tools/en/roman-numerals-converter/index.html"
+ },
+ {
+  "id": "roman",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "convert",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Números romanos",
+  "q": "Convertir números a números romanos y viceversa",
+  "url": "https://math.getyaquen.com/tools2/tools/es/numeros-romanos/",
+  "file": "tools/es/numeros-romanos/index.html"
+ },
+ {
+  "id": "mean",
+  "kind": "list",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "حساب المعدل الحسابي",
+  "q": "حساب المعدل الحسابي لمجموعة أعداد",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-al-muaddal/",
+  "file": "tools/ar/hisab-al-muaddal/index.html"
+ },
+ {
+  "id": "mean",
+  "kind": "list",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Calcul de moyenne",
+  "q": "Calculer une moyenne simple en ligne",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-moyenne/",
+  "file": "tools/fr/calcul-moyenne/index.html"
+ },
+ {
+  "id": "mean",
+  "kind": "list",
+  "lang": "en",
+  "market": "en",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Average calculator",
+  "q": "Average calculator (mean of a list of numbers)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/average-calculator/",
+  "file": "tools/en/average-calculator/index.html"
+ },
+ {
+  "id": "mean",
+  "kind": "list",
+  "lang": "es",
+  "market": "es",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Calculadora de media",
+  "q": "Calcular la media de una lista de números",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-media/",
+  "file": "tools/es/calculadora-media/index.html"
+ },
+ {
+  "id": "stats",
+  "kind": "list",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "حاسبة الإحصاء",
+  "q": "حساب الوسيط والمنوال والمدى والانحراف المعياري",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hasibat-ihsa/",
+  "file": "tools/ar/hasibat-ihsa/index.html"
+ },
+ {
+  "id": "stats",
+  "kind": "list",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Statistiques en ligne",
+  "q": "Calcul médiane, mode, étendue, quartiles et écart type",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-mediane-ecart-type/",
+  "file": "tools/fr/calcul-mediane-ecart-type/index.html"
+ },
+ {
+  "id": "stats",
+  "kind": "list",
+  "lang": "en",
+  "market": "en",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Statistics calculator",
+  "q": "Mean, median, mode, range and standard deviation calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/statistics-calculator/",
+  "file": "tools/en/statistics-calculator/index.html"
+ },
+ {
+  "id": "stats",
+  "kind": "list",
+  "lang": "es",
+  "market": "es",
+  "cat": "stats",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Calculadora estadística",
+  "q": "Calcular media, mediana, moda, rango y desviación típica",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calculadora-estadistica/",
+  "file": "tools/es/calculadora-estadistica/index.html"
+ },
+ {
+  "id": "class-results",
+  "kind": "list",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "تحليل نتائج القسم",
+  "q": "حساب نسبة النجاح ومعدل القسم وتحليل النتائج",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tahlil-nataij-qism/",
+  "file": "tools/ar/tahlil-nataij-qism/index.html"
+ },
+ {
+  "id": "class-results",
+  "kind": "list",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Analyse des résultats de la classe",
+  "q": "Calcul du taux de réussite et de la moyenne de classe",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/taux-reussite-classe/",
+  "file": "tools/fr/taux-reussite-classe/index.html"
+ },
+ {
+  "id": "class-results",
+  "kind": "list",
+  "lang": "en",
+  "market": "en",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Class results analysis",
+  "q": "Class pass rate and class average calculator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/class-pass-rate-calculator/",
+  "file": "tools/en/class-pass-rate-calculator/index.html"
+ },
+ {
+  "id": "class-results",
+  "kind": "list",
+  "lang": "es",
+  "market": "es",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Análisis de resultados de clase",
+  "q": "Calcular porcentaje de aprobados y media de la clase",
+  "url": "https://math.getyaquen.com/tools2/tools/es/porcentaje-aprobados-clase/",
+  "file": "tools/es/porcentaje-aprobados-clase/index.html"
+ },
+ {
+  "id": "weighted-avg",
+  "kind": "table",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "حساب المعدل بالمعاملات",
+  "q": "حساب المعدل بالمعاملات (المعدل الموزون)",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-muaddal-bil-maamilat/",
+  "file": "tools/ar/hisab-muaddal-bil-maamilat/index.html"
+ },
+ {
+  "id": "weighted-avg",
+  "kind": "table",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Moyenne pondérée",
+  "q": "Calcul de moyenne avec coefficients (moyenne pondérée)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/moyenne-ponderee-coefficients/",
+  "file": "tools/fr/moyenne-ponderee-coefficients/index.html"
+ },
+ {
+  "id": "weighted-avg",
+  "kind": "table",
+  "lang": "en",
+  "market": "en",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Weighted average calculator",
+  "q": "Weighted average calculator (grades and weights)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/weighted-average-calculator/",
+  "file": "tools/en/weighted-average-calculator/index.html"
+ },
+ {
+  "id": "weighted-avg",
+  "kind": "table",
+  "lang": "es",
+  "market": "es",
+  "cat": "grades",
+  "aud": [
+   "student",
+   "teacher",
+   "parent"
+  ],
+  "name": "Media ponderada",
+  "q": "Calculadora de media ponderada de notas",
+  "url": "https://math.getyaquen.com/tools2/tools/es/media-ponderada/",
+  "file": "tools/es/media-ponderada/index.html"
+ },
+ {
+  "id": "gradebook",
+  "kind": "table",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "كشف نقاط القسم",
+  "q": "برنامج حساب معدلات التلاميذ وترتيبهم",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/kashf-nuqat-qism/",
+  "file": "tools/ar/kashf-nuqat-qism/index.html"
+ },
+ {
+  "id": "gradebook",
+  "kind": "table",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Carnet de notes de la classe",
+  "q": "Calcul des moyennes et du classement des élèves",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/carnet-de-notes-classe/",
+  "file": "tools/fr/carnet-de-notes-classe/index.html"
+ },
+ {
+  "id": "gradebook",
+  "kind": "table",
+  "lang": "en",
+  "market": "en",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Class gradebook",
+  "q": "Free online gradebook: student averages and class ranking",
+  "url": "https://math.getyaquen.com/tools2/tools/en/online-gradebook/",
+  "file": "tools/en/online-gradebook/index.html"
+ },
+ {
+  "id": "gradebook",
+  "kind": "table",
+  "lang": "es",
+  "market": "es",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Cuaderno de notas de clase",
+  "q": "Calcular medias y ranking de alumnos en línea",
+  "url": "https://math.getyaquen.com/tools2/tools/es/cuaderno-notas-clase/",
+  "file": "tools/es/cuaderno-notas-clase/index.html"
+ },
+ {
+  "id": "ranking",
+  "kind": "table",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "ترتيب التلاميذ حسب المعدل",
+  "q": "ترتيب التلاميذ حسب المعدل تلقائيا",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tartib-talamidh/",
+  "file": "tools/ar/tartib-talamidh/index.html"
+ },
+ {
+  "id": "ranking",
+  "kind": "table",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Classement des élèves",
+  "q": "Classer des élèves par moyenne automatiquement",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/classement-eleves/",
+  "file": "tools/fr/classement-eleves/index.html"
+ },
+ {
+  "id": "ranking",
+  "kind": "table",
+  "lang": "en",
+  "market": "en",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Student ranking",
+  "q": "Rank students by score automatically",
+  "url": "https://math.getyaquen.com/tools2/tools/en/rank-students-by-score/",
+  "file": "tools/en/rank-students-by-score/index.html"
+ },
+ {
+  "id": "ranking",
+  "kind": "table",
+  "lang": "es",
+  "market": "es",
+  "cat": "class",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Ranking de alumnos",
+  "q": "Ordenar alumnos por nota automáticamente",
+  "url": "https://math.getyaquen.com/tools2/tools/es/ranking-alumnos/",
+  "file": "tools/es/ranking-alumnos/index.html"
+ },
+ {
+  "id": "arith-sheet",
+  "kind": "gen",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "مولد تمارين الحساب",
+  "q": "مولد تمارين جمع وطرح وضرب وقسمة للطباعة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muwallid-tamarin-hisab/",
+  "file": "tools/ar/muwallid-tamarin-hisab/index.html"
+ },
+ {
+  "id": "arith-sheet",
+  "kind": "gen",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "Générateur d’opérations",
+  "q": "Fiches de calcul à imprimer : additions, soustractions, multiplications, divisions",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/fiches-calcul-imprimer/",
+  "file": "tools/fr/fiches-calcul-imprimer/index.html"
+ },
+ {
+  "id": "arith-sheet",
+  "kind": "gen",
+  "lang": "en",
+  "market": "en",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "Math worksheet generator",
+  "q": "Printable math worksheet generator: addition, subtraction, multiplication, division",
+  "url": "https://math.getyaquen.com/tools2/tools/en/math-worksheet-generator/",
+  "file": "tools/en/math-worksheet-generator/index.html"
+ },
+ {
+  "id": "arith-sheet",
+  "kind": "gen",
+  "lang": "es",
+  "market": "es",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "Generador de fichas de cálculo",
+  "q": "Fichas de sumas, restas, multiplicaciones y divisiones para imprimir",
+  "url": "https://math.getyaquen.com/tools2/tools/es/fichas-calculo-imprimir/",
+  "file": "tools/es/fichas-calculo-imprimir/index.html"
+ },
+ {
+  "id": "frac-sheet",
+  "kind": "gen",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "مولد تمارين الكسور",
+  "q": "تمارين الكسور للطباعة مع الحلول",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tamarin-kusur-tibaa/",
+  "file": "tools/ar/tamarin-kusur-tibaa/index.html"
+ },
+ {
+  "id": "frac-sheet",
+  "kind": "gen",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "Exercices de fractions",
+  "q": "Exercices sur les fractions à imprimer avec corrigé",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/exercices-fractions-imprimer/",
+  "file": "tools/fr/exercices-fractions-imprimer/index.html"
+ },
+ {
+  "id": "frac-sheet",
+  "kind": "gen",
+  "lang": "en",
+  "market": "en",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "Fraction worksheets",
+  "q": "Printable fraction worksheets with answers",
+  "url": "https://math.getyaquen.com/tools2/tools/en/fraction-worksheets/",
+  "file": "tools/en/fraction-worksheets/index.html"
+ },
+ {
+  "id": "frac-sheet",
+  "kind": "gen",
+  "lang": "es",
+  "market": "es",
+  "cat": "worksheet",
+  "aud": [
+   "teacher",
+   "parent"
+  ],
+  "name": "Fichas de fracciones",
+  "q": "Ejercicios de fracciones para imprimir con soluciones",
+  "url": "https://math.getyaquen.com/tools2/tools/es/ejercicios-fracciones-imprimir/",
+  "file": "tools/es/ejercicios-fracciones-imprimir/index.html"
+ },
+ {
+  "id": "picker",
+  "kind": "picker",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "اختيار تلميذ عشوائيا",
+  "q": "اختيار اسم تلميذ عشوائيا في القسم",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/ikhtiyar-tilmidh-ashwaiyan/",
+  "file": "tools/ar/ikhtiyar-tilmidh-ashwaiyan/index.html"
+ },
+ {
+  "id": "picker",
+  "kind": "picker",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Tirage au sort d’un élève",
+  "q": "Tirer au sort un élève au hasard",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/tirage-au-sort-eleve/",
+  "file": "tools/fr/tirage-au-sort-eleve/index.html"
+ },
+ {
+  "id": "picker",
+  "kind": "picker",
+  "lang": "en",
+  "market": "en",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Random name picker",
+  "q": "Random student name picker for the classroom",
+  "url": "https://math.getyaquen.com/tools2/tools/en/random-name-picker/",
+  "file": "tools/en/random-name-picker/index.html"
+ },
+ {
+  "id": "picker",
+  "kind": "picker",
+  "lang": "es",
+  "market": "es",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Elegir alumno al azar",
+  "q": "Elegir un alumno al azar en clase",
+  "url": "https://math.getyaquen.com/tools2/tools/es/elegir-alumno-al-azar/",
+  "file": "tools/es/elegir-alumno-al-azar/index.html"
+ },
+ {
+  "id": "groups",
+  "kind": "groups",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "تقسيم التلاميذ إلى أفواج",
+  "q": "تقسيم التلاميذ إلى أفواج عشوائيا",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/taqsim-talamidh-afwaj/",
+  "file": "tools/ar/taqsim-talamidh-afwaj/index.html"
+ },
+ {
+  "id": "groups",
+  "kind": "groups",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Faire des groupes",
+  "q": "Créer des groupes d’élèves aléatoires",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/groupes-eleves-aleatoires/",
+  "file": "tools/fr/groupes-eleves-aleatoires/index.html"
+ },
+ {
+  "id": "groups",
+  "kind": "groups",
+  "lang": "en",
+  "market": "en",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Random group generator",
+  "q": "Random group generator for students",
+  "url": "https://math.getyaquen.com/tools2/tools/en/random-group-generator/",
+  "file": "tools/en/random-group-generator/index.html"
+ },
+ {
+  "id": "groups",
+  "kind": "groups",
+  "lang": "es",
+  "market": "es",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Hacer grupos al azar",
+  "q": "Generador de grupos aleatorios para alumnos",
+  "url": "https://math.getyaquen.com/tools2/tools/es/generador-grupos-aleatorios/",
+  "file": "tools/es/generador-grupos-aleatorios/index.html"
+ },
+ {
+  "id": "timer",
+  "kind": "timer",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "مؤقت القسم",
+  "q": "مؤقت تنازلي للقسم والامتحانات بشاشة كبيرة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muaqqit-qism/",
+  "file": "tools/ar/muaqqit-qism/index.html"
+ },
+ {
+  "id": "timer",
+  "kind": "timer",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Minuteur de classe",
+  "q": "Minuteur en ligne pour la classe (compte à rebours)",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/minuteur-classe/",
+  "file": "tools/fr/minuteur-classe/index.html"
+ },
+ {
+  "id": "timer",
+  "kind": "timer",
+  "lang": "en",
+  "market": "en",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Classroom timer",
+  "q": "Online classroom countdown timer (big screen)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/classroom-timer/",
+  "file": "tools/en/classroom-timer/index.html"
+ },
+ {
+  "id": "timer",
+  "kind": "timer",
+  "lang": "es",
+  "market": "es",
+  "cat": "classroom",
+  "aud": [
+   "teacher"
+  ],
+  "name": "Temporizador de clase",
+  "q": "Temporizador en línea para clase (cuenta atrás)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/temporizador-clase/",
+  "file": "tools/es/temporizador-clase/index.html"
+ },
+ {
+  "id": "raqmana",
+  "kind": "digit",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "teacher"
+  ],
+  "name": "أداة إدراج ملاحظات الرقمنة (التقديرات)",
+  "q": "إدراج ملاحظات الرقمنة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/idraj-mulahazat-raqmana/",
+  "file": "tools/ar/idraj-mulahazat-raqmana/index.html"
+ },
+ {
+  "id": "bem-calc",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "حاسبة معدل BEM",
+  "q": "حساب معدل شهادة التعليم المتوسط BEM",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-muaddal-bem/",
+  "file": "tools/ar/hisab-muaddal-bem/index.html"
+ },
+ {
+  "id": "intiqal-calc",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "حساب معدل الانتقال إلى الثانوي",
+  "q": "حساب معدل الانتقال إلى السنة الأولى ثانوي",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muaddal-intiqal-thanawi/",
+  "file": "tools/ar/muaddal-intiqal-thanawi/index.html"
+ },
+ {
+  "id": "subject-avg-dz",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "teacher",
+   "student",
+   "parent"
+  ],
+  "name": "حاسبة معدل المادة",
+  "q": "حساب معدل المادة في المتوسط والثانوي",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-muaddal-al-madda/",
+  "file": "tools/ar/hisab-muaddal-al-madda/index.html"
+ },
+ {
+  "id": "term-avg-dz",
+  "kind": "table",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "student",
+   "parent",
+   "teacher"
+  ],
+  "name": "حاسبة المعدل الفصلي",
+  "q": "حساب المعدل الفصلي بالمعاملات",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-muaddal-fasli/",
+  "file": "tools/ar/hisab-muaddal-fasli/index.html"
+ },
+ {
+  "id": "annual-avg-dz",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "حاسبة المعدل السنوي",
+  "q": "حساب المعدل السنوي من معدلات الفصول الثلاثة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-al-muaddal-al-sanawi/",
+  "file": "tools/ar/hisab-al-muaddal-al-sanawi/index.html"
+ },
+ {
+  "id": "bac-calc",
+  "kind": "table",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "حاسبة معدل البكالوريا",
+  "q": "حساب معدل البكالوريا حسب الشعبة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-muaddal-bac/",
+  "file": "tools/ar/hisab-muaddal-bac/index.html"
+ },
+ {
+  "id": "appr-bank",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "teacher"
+  ],
+  "name": "بنك الملاحظات",
+  "q": "بنك ملاحظات الأستاذ في كشف النقاط",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/bank-mulahazat-ustadh/",
+  "file": "tools/ar/bank-mulahazat-ustadh/index.html"
+ },
+ {
+  "id": "cont-assess",
+  "kind": "table",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "teacher"
+  ],
+  "name": "حاسبة التقويم المستمر",
+  "q": "حساب علامة التقويم المستمر",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/alamat-taqwim-mustamir/",
+  "file": "tools/ar/alamat-taqwim-mustamir/index.html"
+ },
+ {
+  "id": "primary-avg",
+  "kind": "table",
+  "lang": "ar",
+  "market": "dz",
+  "cat": "dz",
+  "aud": [
+   "parent",
+   "teacher"
+  ],
+  "name": "حاسبة معدل الابتدائي",
+  "q": "حساب معدل التلميذ في الابتدائي على 10",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muaddal-ibtidai-ala-10/",
+  "file": "tools/ar/muaddal-ibtidai-ala-10/index.html"
+ },
+ {
+  "id": "weighted-pct-gulf",
+  "kind": "calc",
+  "lang": "ar",
+  "market": "gulf",
+  "cat": "gulf",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "حاسبة النسبة الموزونة",
+  "q": "حساب النسبة الموزونة للجامعات",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-al-nisba-al-mawzuna/",
+  "file": "tools/ar/hisab-al-nisba-al-mawzuna/index.html"
+ },
+ {
+  "id": "gpa5-gulf",
+  "kind": "table",
+  "lang": "ar",
+  "market": "gulf",
+  "cat": "gulf",
+  "aud": [
+   "student"
+  ],
+  "name": "حاسبة المعدل الجامعي",
+  "q": "حساب المعدل الجامعي من 5 ومن 4",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/hisab-al-muaddal-al-jamii/",
+  "file": "tools/ar/hisab-al-muaddal-al-jamii/index.html"
+ },
+ {
+  "id": "dnb-fr",
+  "kind": "calc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "fr",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Simulateur de note du brevet",
+  "q": "Calcul de la note du brevet (DNB) 2026",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/calcul-note-brevet/",
+  "file": "tools/fr/calcul-note-brevet/index.html"
+ },
+ {
+  "id": "gpa-us",
+  "kind": "table",
+  "lang": "en",
+  "market": "en",
+  "cat": "en",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "GPA calculator",
+  "q": "High school GPA calculator (weighted and unweighted)",
+  "url": "https://math.getyaquen.com/tools2/tools/en/gpa-calculator/",
+  "file": "tools/en/gpa-calculator/index.html"
+ },
+ {
+  "id": "letter-grade-us",
+  "kind": "calc",
+  "lang": "en",
+  "market": "en",
+  "cat": "en",
+  "aud": [
+   "student",
+   "teacher"
+  ],
+  "name": "Letter grade calculator",
+  "q": "Percentage to letter grade converter",
+  "url": "https://math.getyaquen.com/tools2/tools/en/letter-grade-calculator/",
+  "file": "tools/en/letter-grade-calculator/index.html"
+ },
+ {
+  "id": "nota-pau-es",
+  "kind": "calc",
+  "lang": "es",
+  "market": "es",
+  "cat": "es",
+  "aud": [
+   "student",
+   "parent"
+  ],
+  "name": "Calculadora nota PAU",
+  "q": "Calcular nota de acceso y admisión a la universidad (PAU / EBAU)",
+  "url": "https://math.getyaquen.com/tools2/tools/es/calcular-nota-pau/",
+  "file": "tools/es/calcular-nota-pau/index.html"
+ }
+]
