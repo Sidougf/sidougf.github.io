@@ -3216,6 +3216,178 @@
   "file": "tools/es/temporizador-clase/index.html"
  },
  {
+  "id": "timetable",
+  "kind": "doc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "مولد جدول التوقيت",
+  "q": "مولد جدول التوقيت للمدرسة وتوزيع ساعات الأساتذة",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/muwallid-jadwal-tawqit/",
+  "file": "tools/ar/muwallid-jadwal-tawqit/index.html"
+ },
+ {
+  "id": "timetable",
+  "kind": "doc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "Générateur d’emploi du temps",
+  "q": "Générateur d’emploi du temps scolaire et répartition des heures",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/generateur-emploi-du-temps/",
+  "file": "tools/fr/generateur-emploi-du-temps/index.html"
+ },
+ {
+  "id": "timetable",
+  "kind": "doc",
+  "lang": "en",
+  "market": "en",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "Timetable generator",
+  "q": "School timetable generator with teacher hours",
+  "url": "https://math.getyaquen.com/tools2/tools/en/school-timetable-generator/",
+  "file": "tools/en/school-timetable-generator/index.html"
+ },
+ {
+  "id": "timetable",
+  "kind": "doc",
+  "lang": "es",
+  "market": "es",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "Generador de horarios",
+  "q": "Generador de horarios escolares y reparto de horas",
+  "url": "https://math.getyaquen.com/tools2/tools/es/generador-horarios-escolares/",
+  "file": "tools/es/generador-horarios-escolares/index.html"
+ },
+ {
+  "id": "exam-seating",
+  "kind": "doc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "admin",
+  "aud": [
+   "admin",
+   "teacher"
+  ],
+  "name": "توزيع القاعات",
+  "q": "توزيع التلاميذ على قاعات الامتحان",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/tawzi-talamidh-qaat-imtihan/",
+  "file": "tools/ar/tawzi-talamidh-qaat-imtihan/index.html"
+ },
+ {
+  "id": "exam-seating",
+  "kind": "doc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "admin",
+  "aud": [
+   "admin",
+   "teacher"
+  ],
+  "name": "Répartition des salles d’examen",
+  "q": "Répartition des élèves dans les salles d’examen",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/repartition-salles-examen/",
+  "file": "tools/fr/repartition-salles-examen/index.html"
+ },
+ {
+  "id": "exam-seating",
+  "kind": "doc",
+  "lang": "en",
+  "market": "en",
+  "cat": "admin",
+  "aud": [
+   "admin",
+   "teacher"
+  ],
+  "name": "Exam seating plan",
+  "q": "Exam seating plan generator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/exam-seating-plan/",
+  "file": "tools/en/exam-seating-plan/index.html"
+ },
+ {
+  "id": "exam-seating",
+  "kind": "doc",
+  "lang": "es",
+  "market": "es",
+  "cat": "admin",
+  "aud": [
+   "admin",
+   "teacher"
+  ],
+  "name": "Distribución por aulas",
+  "q": "Generador de distribución de alumnos por aula de examen",
+  "url": "https://math.getyaquen.com/tools2/tools/es/distribucion-aulas-examen/",
+  "file": "tools/es/distribucion-aulas-examen/index.html"
+ },
+ {
+  "id": "supervision-rota",
+  "kind": "doc",
+  "lang": "ar",
+  "market": "ar",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "جدول الحراسة",
+  "q": "جدول الحراسة في الامتحانات",
+  "url": "https://math.getyaquen.com/tools2/tools/ar/jadwal-hirasa-imtihanat/",
+  "file": "tools/ar/jadwal-hirasa-imtihanat/index.html"
+ },
+ {
+  "id": "supervision-rota",
+  "kind": "doc",
+  "lang": "fr",
+  "market": "fr",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "Planning de surveillance",
+  "q": "Planning de surveillance des examens",
+  "url": "https://math.getyaquen.com/tools2/tools/fr/planning-surveillance-examens/",
+  "file": "tools/fr/planning-surveillance-examens/index.html"
+ },
+ {
+  "id": "supervision-rota",
+  "kind": "doc",
+  "lang": "en",
+  "market": "en",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "Supervision rota",
+  "q": "Exam supervision rota generator",
+  "url": "https://math.getyaquen.com/tools2/tools/en/exam-supervision-rota/",
+  "file": "tools/en/exam-supervision-rota/index.html"
+ },
+ {
+  "id": "supervision-rota",
+  "kind": "doc",
+  "lang": "es",
+  "market": "es",
+  "cat": "admin",
+  "aud": [
+   "admin"
+  ],
+  "name": "Turnos de vigilancia",
+  "q": "Generador de turnos de vigilancia de exámenes",
+  "url": "https://math.getyaquen.com/tools2/tools/es/turnos-vigilancia-examenes/",
+  "file": "tools/es/turnos-vigilancia-examenes/index.html"
+ },
+ {
   "id": "raqmana",
   "kind": "digit",
   "lang": "ar",

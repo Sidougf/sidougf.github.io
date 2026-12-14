@@ -79,10 +79,10 @@ button:active{transform:translateY(1px)}
 .picked{font-size:clamp(28px,8vw,56px);text-align:center;font-weight:700;color:var(--acc);min-height:1.5em}
 .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
 .groups ol{margin:0;padding-inline-start:22px}
-.promo{border:2px solid var(--acc);background:#fffaf0}
+.promo{border:2px solid var(--acc);background:#fffaf0;padding:10px 12px;margin:10px 0}.promo .ph{margin:0 0 4px;font-weight:700;color:#8a4b00}.promo .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 12px}
 .promo h2{margin-top:0;color:#8a4b00}
 .promo .item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px dashed #f1d3a1;padding:8px 0}
-.promo .item:first-of-type{border-top:0}
+.promo .item:first-of-type{border-top:0}.promo .items .item{border-top:0;padding:4px 0}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0}
 .faq summary{font-weight:700;cursor:pointer}
 .related ul{columns:2;padding-inline-start:20px}
@@ -90,13 +90,23 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
 .toast{position:fixed;inset-inline:0;bottom:16px;margin:auto;width:max-content;max-width:90%;background:#1d2433;color:#fff;padding:8px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}
 .hide{display:none!important}
-.drop{border:2px dashed #b9c4d6;border-radius:12px;padding:10px;text-align:center;color:var(--muted)}
+.drop{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;min-height:150px;border:3px dashed var(--acc);border-radius:16px;padding:18px;text-align:center;background:#fffdf7;cursor:pointer;font-size:1.15em}.drop.over{background:#fff3d6}.drop input{max-width:100%}
 @media print{header.top,nav.crumbs,.btns,.promo,.faq,.related,footer,.noprint,.drop,.toast{display:none!important}body{background:#fff;font-size:14px}.card{border:0;box-shadow:none;padding:0}.tbl input,.tbl select{border:0}.tbl td.del,.tbl th.del{display:none}}
 .tiles{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
 .tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);height:100%}
 .tiles a b{display:block;color:var(--pri)}
 .tiles a span{display:block;font-size:.85em;color:var(--muted)}
 .langs a{font-size:1.1em}
+
+.docs .doc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:12px 0;line-height:1.9;color:#111}
+.doc .hd{text-align:center;font-weight:700;line-height:1.6}.doc .hd2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700;margin-top:6px}
+.doc h2{text-align:center;margin:14px 0 10px;font-size:1.45em;text-decoration:underline}
+.doc h3{margin:12px 0 4px;font-size:1.08em}
+.doc table{border-collapse:collapse;width:100%;margin:6px 0}.doc th,.doc td{border:1px solid #444;padding:3px 6px;text-align:center}
+.doc .sig{display:flex;justify-content:space-between;gap:16px;margin-top:22px}.doc .sig div{min-width:42%;text-align:center}.doc .sig .box{height:80px;border:1px dashed #999;border-radius:6px;margin-top:6px;color:#999;font-size:.8em;display:flex;align-items:center;justify-content:center}
+.doc .dots{letter-spacing:2px;color:#666}.doc .lines div{border-bottom:1px dotted #888;height:30px}
+.doc.half{padding:12px 16px}
+@media print{.kdoc main>*:not(#tool),.kdoc #tool>*:not(#res),.kdoc #res>.note{display:none!important}.kdoc #tool{border:0;padding:0}.docs .doc{border:0;border-radius:0;margin:0;padding:0 0 10px;page-break-after:always;break-after:page}.docs .doc.half{page-break-after:auto;break-after:auto;page-break-inside:avoid;break-inside:avoid;border-bottom:1px dashed #999;padding:8px 0 14px;margin-bottom:14px}.docs .doc:last-child{page-break-after:auto;break-after:auto}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Conversor de bases numéricas","alternateName":"Convertir de decimal a binario y hexadecimal","url":"https://math.getyaquen.com/tools2/tools/es/conversor-binario-decimal/","description":"Convierte un número entre binario, octal, decimal y hexadecimal.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"student, teacher"},"dateModified":"2026-12-13"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo se hace el cálculo?","acceptedAnswer":{"@type":"Answer","text":"Se pasa por decimal (cifras × potencias de la base) y se divide sucesivamente por la nueva base."}},{"@type":"Question","name":"¿La herramienta es gratuita?","acceptedAnswer":{"@type":"Answer","text":"Sí, totalmente gratuita y sin registro."}},{"@type":"Question","name":"¿Se envían mis datos a algún sitio?","acceptedAnswer":{"@type":"Answer","text":"No. Todo se calcula en tu navegador y lo que escribes se queda en tu dispositivo."}},{"@type":"Question","name":"¿Funciona en el móvil?","acceptedAnswer":{"@type":"Answer","text":"Sí, la página está pensada primero para el móvil, con impresión y envío por WhatsApp en un toque."}}]}</script>
@@ -108,7 +118,7 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
 <nav class="crumbs" aria-label="breadcrumb"><a href="../../../">Herramientas gratuitas Yaquen</a> › <a href="../">Todas las herramientas</a> › <span>Conversor de bases numéricas</span></nav>
 <h1>Convertir de decimal a binario y hexadecimal</h1>
 <p class="lead">Convierte un número entre binario, octal, decimal y hexadecimal.</p>
-<aside id="promo" class="card promo noprint" aria-live="off"><h2>Libros de matemáticas del autor de estas herramientas</h2><div class="item"><div><b>Libros de matemáticas en español</b><div class="note">Lecciones claras y ejercicios resueltos</div></div><a class="btn pri" href="https://math.getyaquen.com/es.html" rel="noopener" target="_blank">Ver los libros</a></div><div class="item"><div><b>Página de matemáticas</b><div class="note">Todos los libros y herramientas en un solo lugar</div></div><a class="btn pri" href="https://math.getyaquen.com/es.html" rel="noopener" target="_blank">Visitar</a></div></aside>
+<aside id="promo" class="card promo noprint"><h2>Libros de matemáticas del autor de estas herramientas</h2><div class="item"><div><b>Libros de matemáticas en español</b><div class="note">Lecciones claras y ejercicios resueltos</div></div><a class="btn pri" href="https://math.getyaquen.com/es.html" rel="noopener" target="_blank">Ver los libros</a></div><div class="item"><div><b>Página de matemáticas</b><div class="note">Todos los libros y herramientas en un solo lugar</div></div></div></aside>
 <section id="tool" class="card tool" aria-label="Conversor de bases numéricas"><noscript>JavaScript</noscript></section>
 <section class="card how"><h2>¿Cómo funciona?</h2><p>Se pasa por decimal (cifras × potencias de la base) y se divide sucesivamente por la nueva base.</p></section>
 <section class="faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo se hace el cálculo?</summary><p>Se pasa por decimal (cifras × potencias de la base) y se divide sucesivamente por la nueva base.</p></details><details><summary>¿La herramienta es gratuita?</summary><p>Sí, totalmente gratuita y sin registro.</p></details><details><summary>¿Se envían mis datos a algún sitio?</summary><p>No. Todo se calcula en tu navegador y lo que escribes se queda en tu dispositivo.</p></details><details><summary>¿Funciona en el móvil?</summary><p>Sí, la página está pensada primero para el móvil, con impresión y envío por WhatsApp en un toque.</p></details></section>
@@ -116,7 +126,7 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
 </main>
 <footer class="wrap"><p>Todo se calcula en tu dispositivo. No se envía ningún dato a ningún servidor.</p><p><a href="../">Todas las herramientas</a></p></footer>
 <script src="../../../assets/config.js"></script>
-<script>window.__DEF={"slug":"conversor-binario-decimal","title":"Convertir de decimal a binario y hexadecimal","id":"base-conv","kind":"calc","inputs":[{"id":"x","t":"txt","l":"Número","ex":"2026"},{"id":"b","t":"sel","l":"Base de origen","opts":[["10","decimal (10)"],["2","binario (2)"],["8","octal (8)"],["16","hexadecimal (16)"]]}],"compute":(v, h) => { const s = String(v.x || '').trim().toLowerCase().replace(/\s+/g, ''); if (!s) h.need({}, 'x'); const b = +v.b, digs = '0123456789abcdef'.slice(0, b); if (!new RegExp('^-?[' + digs + ']+$').test(s)) h.bad(h.L('أرقام غير مقبولة في هذا الأساس', 'Chiffres invalides pour cette base', 'Invalid digits for this base', 'Cifras no válidas para esta base')); const neg = s[0] === '-'; let n = 0n; for (const ch of s.replace('-', '')) n = n * BigInt(b) + BigInt(digs.indexOf(ch)); if (neg) n = -n; const f = (k) => n.toString(k).toUpperCase(); return [[h.L('عشري', 'Décimal', 'Decimal', 'Decimal'), f(10)], [h.L('ثنائي', 'Binaire', 'Binary', 'Binario'), f(2)], [h.L('ثماني', 'Octal', 'Octal', 'Octal'), f(8)], [h.L('ست عشري', 'Hexadécimal', 'Hexadecimal', 'Hexadecimal'), f(16)]]; }};window.__PAGE={"lang":"es","dir":"ltr","market":"es","promo":{"dz":{"dir":"rtl","lang":"ar","h":"من أستاذ الرياضيات صاحب سلسلة اليقين","items":[{"t":"سلسلة اليقين في الرياضيات","d":"تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن","b":"احجز نسختك الآن","k":"SITE_DZ"},{"t":"تطبيق التلميذ مجاني","d":"دروس وتمارين وتصحيح على هاتفك مجانا","b":"حمّل التطبيق مجانا","k":"APP_STUDENT","soon":"قريبا"},{"t":"تطبيق الأستاذ مجاني","d":"كشوف النقاط والتقويم والرقمنة في جيبك","b":"حمّل التطبيق مجانا","k":"APP_TEACHER","soon":"قريبا"}]},"ar":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات بالعربية","d":"دروس واضحة وتمارين محلولة لكل مستوى","b":"تصفّح الكتب","k":"BOOKS_AR","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"gulf":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات لطلاب الخليج","d":"شرح مبسط وتمارين محلولة","b":"تصفّح الكتب","k":"BOOKS_GULF","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"fr":{"dir":"ltr","lang":"fr","h":"Les livres de mathématiques de l’auteur de ces outils","items":[{"t":"Livres de mathématiques en français","d":"Cours clairs et exercices corrigés","b":"Voir les livres","k":"BOOKS_FR","soon":"Bientôt"},{"t":"Page mathématiques","d":"Tous les livres et outils au même endroit","b":"Visiter","k":"SITE_FR"}]},"en":{"dir":"ltr","lang":"en","h":"Math books by the author of these tools","items":[{"t":"Math books in English","d":"Clear lessons and worked exercises","b":"See the books","k":"BOOKS_EN","soon":"Coming soon"},{"t":"Math page","d":"All books and tools in one place","b":"Visit","k":"SITE_EN"}]},"es":{"dir":"ltr","lang":"es","h":"Libros de matemáticas del autor de estas herramientas","items":[{"t":"Libros de matemáticas en español","d":"Lecciones claras y ejercicios resueltos","b":"Ver los libros","k":"BOOKS_ES","soon":"Próximamente"},{"t":"Página de matemáticas","d":"Todos los libros y herramientas en un solo lugar","b":"Visitar","k":"SITE_ES"}]}}};</script>
+<script>window.__DEF={"slug":"conversor-binario-decimal","title":"Convertir de decimal a binario y hexadecimal","id":"base-conv","kind":"calc","inputs":[{"id":"x","t":"txt","l":"Número","ex":"2026"},{"id":"b","t":"sel","l":"Base de origen","opts":[["10","decimal (10)"],["2","binario (2)"],["8","octal (8)"],["16","hexadecimal (16)"]]}],"compute":(v, h) => { const s = String(v.x || '').trim().toLowerCase().replace(/\s+/g, ''); if (!s) h.need({}, 'x'); const b = +v.b, digs = '0123456789abcdef'.slice(0, b); if (!new RegExp('^-?[' + digs + ']+$').test(s)) h.bad(h.L('أرقام غير مقبولة في هذا الأساس', 'Chiffres invalides pour cette base', 'Invalid digits for this base', 'Cifras no válidas para esta base')); const neg = s[0] === '-'; let n = 0n; for (const ch of s.replace('-', '')) n = n * BigInt(b) + BigInt(digs.indexOf(ch)); if (neg) n = -n; const f = (k) => n.toString(k).toUpperCase(); return [[h.L('عشري', 'Décimal', 'Decimal', 'Decimal'), f(10)], [h.L('ثنائي', 'Binaire', 'Binary', 'Binario'), f(2)], [h.L('ثماني', 'Octal', 'Octal', 'Octal'), f(8)], [h.L('ست عشري', 'Hexadécimal', 'Hexadecimal', 'Hexadecimal'), f(16)]]; }};window.__PAGE={"lang":"es","dir":"ltr","market":"es","promo":{"dz":{"dir":"rtl","lang":"ar","h":"من أستاذ الرياضيات صاحب سلسلة اليقين","items":[{"t":"سلسلة اليقين في الرياضيات","d":"تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن","b":"احجز نسختك الآن","k":"SITE_DZ"},{"t":"تطبيق التلميذ مجاني","d":"دروس وتمارين وتصحيح على هاتفك مجانا","b":"حمّل التطبيق مجانا","k":"APP_STUDENT","soon":"قريبا"},{"t":"تطبيق الأستاذ مجاني","d":"كشوف النقاط والتقويم والرقمنة في جيبك","b":"حمّل التطبيق مجانا","k":"APP_TEACHER","soon":"قريبا"}]},"ar":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات بالعربية","d":"دروس واضحة وتمارين محلولة لكل مستوى","b":"تصفّح الكتب","k":"BOOKS_AR","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"gulf":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات لطلاب الخليج","d":"شرح مبسط وتمارين محلولة","b":"تصفّح الكتب","k":"BOOKS_GULF","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"fr":{"dir":"ltr","lang":"fr","h":"Les livres de mathématiques de l’auteur de ces outils","items":[{"t":"Livres de mathématiques en français","d":"Cours clairs et exercices corrigés","b":"Voir les livres","k":"BOOKS_FR","soon":"Bientôt"},{"t":"Page mathématiques","d":"Tous les livres et outils au même endroit","b":"Visiter","k":"SITE_INTL"}]},"en":{"dir":"ltr","lang":"en","h":"Math books by the author of these tools","items":[{"t":"Math books in English","d":"Clear lessons and worked exercises","b":"See the books","k":"BOOKS_EN","soon":"Coming soon"},{"t":"Math page","d":"All books and tools in one place","b":"Visit","k":"SITE_INTL"}]},"es":{"dir":"ltr","lang":"es","h":"Libros de matemáticas del autor de estas herramientas","items":[{"t":"Libros de matemáticas en español","d":"Lecciones claras y ejercicios resueltos","b":"Ver los libros","k":"BOOKS_ES","soon":"Próximamente"},{"t":"Página de matemáticas","d":"Todos los libros y herramientas en un solo lugar","b":"Visitar","k":"SITE_INTL"}]}}};</script>
 
 <script>/* Yaquen free tools engine. Runs fully in the browser. No data leaves the device. */
 (function () {
@@ -167,6 +177,10 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
     lang: LANG, fmt: fmt, num: num, gcd: gcd, lcm: lcm, isPrime: isPrime, factor: factor, round: round, tr: tr,
     need: function (v) { for (var i = 1; i < arguments.length; i++) if (typeof v[arguments[i]] !== 'number' || !isFinite(v[arguments[i]])) throw new NeedErr(); },
     bad: function (m) { throw new BadErr(m); },
+    esc: esc,
+    cells: function (line, raw) { var c = String(line).split(/\t|;/).map(function (x) { return x.trim(); }); if (c.length === 1 && !raw) { var m = c[0].match(/^(.*?\S)\s+(-?\d+(?:[.,]\d+)?)$/); if (m) c = [m[1], m[2]]; } while (c.length > 1 && c[c.length - 1] === '') c.pop(); return c; },
+    isHead: function (c) { return /^(?:الاسم|اللقب|الرقم|رقم|ر\.?ت|nom|prénom|name|nombre|apellido|n°|no\.?|#)/i.test(String(c[0] || '').trim()) || /^(?:الاسم|اللقب|nom|name|nombre)/i.test(String(c[1] || '').trim()); },
+    blank: function (s, n) { s = String(s == null ? '' : s).trim(); return s ? esc(s) : '<span class="dots">' + new Array((n || 20) + 1).join('.') + '</span>'; },
     L: function (ar, fr, en, es) { return { ar: ar, fr: fr, en: en, es: es }; },
     mean: function (a) { return a.reduce(function (s, x) { return s + x; }, 0) / a.length; },
     sup: function (e) { return String(e).split('').map(function (c) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'['0123456789'.indexOf(c)] || (c === '-' ? '⁻' : c); }).join(''); }
@@ -253,18 +267,19 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
   }
   /* ---------- generic inputs (calc params) ---------- */
   function buildInputs(defs, box, onChange) {
-    var g = el('div', { 'class': 'grid' });
+    var g = el('div', { 'class': 'grid' }), ga = el('div', { 'class': 'grid' });
     defs.forEach(function (d) {
       var inp;
       if (d.t === 'sel') { inp = el('select', { id: 'in-' + d.id }); d.opts.forEach(function (o) { inp.appendChild(el('option', { value: o[0], text: tr(o[1]) })); }); }
       else inp = el('input', { id: 'in-' + d.id, type: 'text', inputmode: d.t === 'txt' ? 'text' : 'decimal', autocomplete: 'off', placeholder: d.ph != null ? tr(d.ph) : '' });
       inp.addEventListener('input', onChange); inp.addEventListener('change', onChange);
-      g.appendChild(el('label', { 'class': 'f', 'for': 'in-' + d.id }, [tr(d.l), inp]));
+      (d.adv ? ga : g).appendChild(el('label', { 'class': 'f', 'for': 'in-' + d.id }, [tr(d.l), inp]));
     });
     box.appendChild(g);
+    if (ga.childNodes.length) box.appendChild(el('details', { 'class': 'adv noprint' }, [el('summary', { text: ({ ar: 'إعدادات اختيارية', fr: 'Réglages facultatifs', en: 'Optional settings', es: 'Ajustes opcionales' })[LANG] || 'Optional settings' }), ga]));
   }
-  function readInputs(defs) { var v = {}; defs.forEach(function (d) { var e = $('#in-' + d.id); v[d.id] = d.t === 'sel' || d.t === 'txt' ? e.value : num(e.value); }); return v; }
-  function setInputs(defs, vals) { defs.forEach(function (d) { var e = $('#in-' + d.id); if (vals && vals[d.id] != null) e.value = vals[d.id]; else if (d.t === 'sel') e.value = d.opts[0][0]; else e.value = ''; }); }
+  function readInputs(defs) { var v = {}; defs.forEach(function (d) { var e = $('#in-' + d.id); var raw = e.value; if (d.adv && String(raw).trim() === '' && d.def != null) raw = String(d.def); v[d.id] = d.t === 'sel' || d.t === 'txt' ? raw : num(raw); }); return v; }
+  function setInputs(defs, vals) { defs.forEach(function (d) { var e = $('#in-' + d.id); if (vals && vals[d.id] != null) e.value = vals[d.id]; else if (d.t === 'sel') e.value = d.def != null ? String(d.def) : d.opts[0][0]; else e.value = d.adv && d.def != null ? String(d.def) : ''; }); }
   function rawInputs(defs) { var o = {}; defs.forEach(function (d) { o[d.id] = $('#in-' + d.id).value; }); return o; }
   function exVals(defs) { var o = {}; defs.forEach(function (d) { if (d.ex != null) o[d.id] = typeof d.ex === 'object' ? tr(d.ex) : (typeof d.ex === 'number' ? fmt(d.ex, 8) : d.ex); }); return o; }
   /* ---------- result rendering ---------- */
@@ -441,6 +456,34 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
     run(); window.YQ.run = run; window.YQ.setSeed = function (s) { seed = s; run(); };
   };
   function names(text) { return String(text).replace(/\r/g, '').split(/\n|\t|;/).map(function (s) { return s.trim(); }).filter(Boolean); }
+  K.doc = function () {
+    document.body.classList.add('kdoc');
+    var ta = null;
+    if (D.listLabel) {
+      ta = el('textarea', { id: 'in-list', 'class': 'names', rows: 8, placeholder: U.paste });
+      root.appendChild(el('label', { 'class': 'f', 'for': 'in-list' }, [tr(D.listLabel), ta]));
+      root.appendChild(fileInput(function (rows) { ta.value = rows.map(function (r) { var c = r.map(function (x) { return String(x == null ? '' : x).replace(/\s+/g, ' ').trim(); }); while (c.length && c[c.length - 1] === '') c.pop(); while (c.length && c[0] === '') c.shift(); return c.join('\t'); }).filter(Boolean).join('\n'); run(); }));
+    }
+    var box = el('div'); root.appendChild(box); if (D.inputs && D.inputs.length) buildInputs(D.inputs, box, function () { run(); });
+    resBox = el('div', { 'class': 'res docs', id: 'res', 'aria-live': 'polite' });
+    function run() {
+      var v = D.inputs ? readInputs(D.inputs) : {}; var st = D.inputs ? rawInputs(D.inputs) : {}; if (ta) st.__list = ta.value; save(st);
+      resBox.innerHTML = ''; resText = ''; window.YQ.docOut = null;
+      try {
+        var lines = ta ? String(ta.value).replace(/\r/g, '').split('\n').map(function (x) { return x.trim(); }).filter(Boolean) : [];
+        var out = D.doc(v, lines, H);
+        if (out.note) resBox.appendChild(el('p', { 'class': 'note noprint', 'data-note': '1', text: out.note }));
+        out.docs.forEach(function (h) { var s = el('section', { 'class': 'doc' + (out.half ? ' half' : '') }); s.innerHTML = h; resBox.appendChild(s); });
+        resText = [].map.call(resBox.querySelectorAll('.doc'), function (s) { return s.innerText.replace(/\n{3,}/g, '\n\n').trim(); }).join('\n\n');
+        window.YQ.docOut = out.data;
+      } catch (e) { showErr(e); }
+    }
+    if (ta) ta.addEventListener('input', run);
+    root.appendChild(actionBar([el('button', { type: 'button', 'class': 'pri', id: 'b-ex', onclick: function () { if (ta) ta.value = trl(D.example).join('\n'); if (D.inputs) setInputs(D.inputs, exVals(D.inputs)); run(); } }, [U.ex]), el('button', { type: 'button', id: 'b-clr', onclick: function () { if (ta) ta.value = ''; run(); } }, [U.clr])]));
+    root.appendChild(resBox);
+    var st = load(); if (st) { if (ta) ta.value = st.__list || ''; if (D.inputs) setInputs(D.inputs, st); } else { if (ta) ta.value = trl(D.example).join('\n'); if (D.inputs) setInputs(D.inputs, exVals(D.inputs)); }
+    run(); window.YQ.run = run;
+  };
   K.picker = function () {
     var ta = el('textarea', { id: 'in-list', 'class': 'names', rows: 8, placeholder: U.paste });
     root.appendChild(el('label', { 'class': 'f', 'for': 'in-list' }, [tr(D.listLabel), ta]));
@@ -512,11 +555,11 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
     var box = $('#promo'); if (!box) return; var C = window.YQ_CONFIG || {}; var M = P.promo; var dz = (window.YQ_FORCE_DZ != null ? window.YQ_FORCE_DZ : inDZ());
     var mk = P.market === 'dz' ? 'ar' : P.market; var spec = dz ? M.dz : M[mk] || M[LANG];
     box.innerHTML = ''; box.setAttribute('dir', spec.dir); box.setAttribute('lang', spec.lang); box.setAttribute('data-market', dz ? 'dz' : (mk || LANG));
-    box.appendChild(el('h2', { text: spec.h }));
+    box.appendChild(el('p', { 'class': 'ph', text: spec.h })); var wrapI = el('div', { 'class': 'items' }); box.appendChild(wrapI);
     spec.items.forEach(function (it) {
       var url = it.k ? C[it.k] : null; var kids = [el('div', null, [el('b', { text: it.t }), it.d ? el('div', { 'class': 'note', text: it.d }) : null])];
       if (url) kids.push(el('a', { 'class': 'btn pri', href: url, rel: 'noopener', target: '_blank', text: it.b })); else if (it.soon) kids.push(el('span', { 'class': 'note', text: it.soon }));
-      box.appendChild(el('div', { 'class': 'item' }, kids));
+      wrapI.appendChild(el('div', { 'class': 'item' }, kids));
     });
   }
   window.YQ.promo = promo;

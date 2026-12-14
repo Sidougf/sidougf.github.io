@@ -60,10 +60,10 @@ button:active{transform:translateY(1px)}
 .picked{font-size:clamp(28px,8vw,56px);text-align:center;font-weight:700;color:var(--acc);min-height:1.5em}
 .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
 .groups ol{margin:0;padding-inline-start:22px}
-.promo{border:2px solid var(--acc);background:#fffaf0}
+.promo{border:2px solid var(--acc);background:#fffaf0;padding:10px 12px;margin:10px 0}.promo .ph{margin:0 0 4px;font-weight:700;color:#8a4b00}.promo .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 12px}
 .promo h2{margin-top:0;color:#8a4b00}
 .promo .item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px dashed #f1d3a1;padding:8px 0}
-.promo .item:first-of-type{border-top:0}
+.promo .item:first-of-type{border-top:0}.promo .items .item{border-top:0;padding:4px 0}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0}
 .faq summary{font-weight:700;cursor:pointer}
 .related ul{columns:2;padding-inline-start:20px}
@@ -71,15 +71,24 @@ footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid v
 .toast{position:fixed;inset-inline:0;bottom:16px;margin:auto;width:max-content;max-width:90%;background:#1d2433;color:#fff;padding:8px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}
 .hide{display:none!important}
-.drop{border:2px dashed #b9c4d6;border-radius:12px;padding:10px;text-align:center;color:var(--muted)}
+.drop{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;min-height:150px;border:3px dashed var(--acc);border-radius:16px;padding:18px;text-align:center;background:#fffdf7;cursor:pointer;font-size:1.15em}.drop.over{background:#fff3d6}.drop input{max-width:100%}
 @media print{header.top,nav.crumbs,.btns,.promo,.faq,.related,footer,.noprint,.drop,.toast{display:none!important}body{background:#fff;font-size:14px}.card{border:0;box-shadow:none;padding:0}.tbl input,.tbl select{border:0}.tbl td.del,.tbl th.del{display:none}}
 .tiles{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
 .tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);height:100%}
 .tiles a b{display:block;color:var(--pri)}
 .tiles a span{display:block;font-size:.85em;color:var(--muted)}
 .langs a{font-size:1.1em}
+
+.docs .doc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:12px 0;line-height:1.9;color:#111}
+.doc .hd{text-align:center;font-weight:700;line-height:1.6}.doc .hd2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700;margin-top:6px}
+.doc h2{text-align:center;margin:14px 0 10px;font-size:1.45em;text-decoration:underline}
+.doc h3{margin:12px 0 4px;font-size:1.08em}
+.doc table{border-collapse:collapse;width:100%;margin:6px 0}.doc th,.doc td{border:1px solid #444;padding:3px 6px;text-align:center}
+.doc .sig{display:flex;justify-content:space-between;gap:16px;margin-top:22px}.doc .sig div{min-width:42%;text-align:center}.doc .sig .box{height:80px;border:1px dashed #999;border-radius:6px;margin-top:6px;color:#999;font-size:.8em;display:flex;align-items:center;justify-content:center}
+.doc .dots{letter-spacing:2px;color:#666}.doc .lines div{border-bottom:1px dotted #888;height:30px}
+.doc.half{padding:12px 16px}
+@media print{.kdoc main>*:not(#tool),.kdoc #tool>*:not(#res),.kdoc #res>.note{display:none!important}.kdoc #tool{border:0;padding:0}.docs .doc{border:0;border-radius:0;margin:0;padding:0 0 10px;page-break-after:always;break-after:page}.docs .doc.half{page-break-after:auto;break-after:auto;page-break-inside:avoid;break-inside:avoid;border-bottom:1px dashed #999;padding:8px 0 14px;margin-bottom:14px}.docs .doc:last-child{page-break-after:auto;break-after:auto}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Yaquen free tools","url":"https://math.getyaquen.com/tools2/","inLanguage":["ar","fr","en","es"]}</script></head>
 <body><main class="wrap"><h1>أدوات اليقين المجانية</h1><p class="lead">حاسبات ومولدات مجانية تعمل في المتصفح دون تسجيل: المعدلات، الرقمنة، النسب، الكسور، المعادلات، الهندسة والتحويلات.</p>
-<aside class="card promo noprint"><h2>من أستاذ الرياضيات صاحب سلسلة اليقين</h2><div class="item"><div><b>سلسلة اليقين في الرياضيات</b><div class="note">تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</div></div><a class="btn pri" href="https://math.getyaquen.com/" rel="noopener" target="_blank">احجز نسختك الآن</a></div><div class="item"><div><b>تطبيق التلميذ مجاني</b><div class="note">دروس وتمارين وتصحيح على هاتفك مجانا</div></div><a class="btn pri" href="https://math.getyaquen.com/app.html" rel="noopener" target="_blank">حمّل التطبيق مجانا</a></div><div class="item"><div><b>تطبيق الأستاذ مجاني</b><div class="note">كشوف النقاط والتقويم والرقمنة في جيبك</div></div><a class="btn pri" href="https://math.getyaquen.com/app.html" rel="noopener" target="_blank">حمّل التطبيق مجانا</a></div></aside>
-<ul class="tiles langs"><li><a href="tools/ar/" hreflang="ar" lang="ar" dir="rtl"><b>أدوات مجانية للأساتذة والتلاميذ والأولياء</b><span>66 · كل الأدوات</span></a></li><li><a href="tools/fr/" hreflang="fr" lang="fr" dir="ltr"><b>Outils gratuits pour enseignants, élèves et parents</b><span>55 · Tous les outils</span></a></li><li><a href="tools/en/" hreflang="en" lang="en" dir="ltr"><b>Free tools for teachers, students and parents</b><span>56 · All tools</span></a></li><li><a href="tools/es/" hreflang="es" lang="es" dir="ltr"><b>Herramientas gratuitas para docentes, alumnos y familias</b><span>55 · Todas las herramientas</span></a></li></ul></main></body></html>
+<aside class="card promo noprint"><h2>من أستاذ الرياضيات صاحب سلسلة اليقين</h2><div class="item"><div><b>سلسلة اليقين في الرياضيات</b><div class="note">تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</div></div><a class="btn pri" href="https://math.getyaquen.com/" rel="noopener" target="_blank">احجز نسختك الآن</a></div><div class="item"><div><b>تطبيق التلميذ مجاني</b><div class="note">دروس وتمارين وتصحيح على هاتفك مجانا</div></div><a class="btn pri" href="https://math.getyaquen.com/app.html" rel="noopener" target="_blank">حمّل التطبيق مجانا</a></div><div class="item"><div><b>تطبيق الأستاذ مجاني</b><div class="note">كشوف النقاط والتقويم والرقمنة في جيبك</div></div><a class="btn pri" href="https://math.getyaquen.com/app.html" rel="noopener" target="_blank">حمّل التطبيق مجانا</a></div></aside><ul class="tiles langs"><li><a href="tools/ar/" hreflang="ar" lang="ar" dir="rtl"><b>أدوات مجانية للأساتذة والتلاميذ والأولياء</b><span>69 · كل الأدوات</span></a></li><li><a href="tools/fr/" hreflang="fr" lang="fr" dir="ltr"><b>Outils gratuits pour enseignants, élèves et parents</b><span>58 · Tous les outils</span></a></li><li><a href="tools/en/" hreflang="en" lang="en" dir="ltr"><b>Free tools for teachers, students and parents</b><span>59 · All tools</span></a></li><li><a href="tools/es/" hreflang="es" lang="es" dir="ltr"><b>Herramientas gratuitas para docentes, alumnos y familias</b><span>58 · Todas las herramientas</span></a></li></ul></main></body></html>
