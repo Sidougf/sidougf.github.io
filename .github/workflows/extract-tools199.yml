@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'tools-199-reviewed.zip'
+      - '.github/workflows/extract-tools199.yml'
 permissions:
   contents: write
 jobs:
@@ -47,21 +48,41 @@ jobs:
               if os.path.exists(p):
                   t=Path(p).read_text(encoding='utf-8',errors='ignore')
                   orig=t
-                  t=re.sub(r'<url>.*?(?:07-timetable).*?</url>','',t,flags=re.S)
+                  print('REFS_BEFORE',p,t.count('07-timetable'))
+                  t=re.sub(r'<url>.*?07-timetable.*?</url>','',t,flags=re.S)
+                  t=re.sub(r'<a\b[^>]*07-timetable[^>]*>.*?</a>','',t,flags=re.S)
+                  t=re.sub(r'\{[^{}]*07-timetable[^{}]*\},?','',t)
+                  t='\n'.join(l for l in t.splitlines() if not ('07-timetable' in l and len(l)<2000))
                   t=t.replace('200 \u0623\u062f\u0627\u0629','199 \u0623\u062f\u0627\u0629').replace('200 tools','199 tools')
                   t=re.sub(r'("numberOfItems"\s*:\s*)200\b',r'\g<1>199',t)
+                  print('REFS_AFTER',p,t.count('07-timetable'))
                   if t!=orig:
                       Path(p).write_text(t,encoding='utf-8')
                       print('CLEANED',p)
           final=sorted(f for f in os.listdir('tools') if re.match(r'\d{2,3}-.*\.html$',f))
           print('FINAL_COUNT',len(final))
-          print('FINAL_FIRST_LAST',final[:3],final[-3:])
           print('TOOLS_TOTAL_FILES',len(os.listdir('tools')))
           assert len(final)==199
           assert not any('07-timetable' in f.lower() or f.startswith('07-') for f in final)
           idx=Path('tools/index.html').read_text(encoding='utf-8',errors='ignore')
           assert '07-timetable' not in idx
+          cnt=[0]
+          def renum(m):
+              cnt[0]+=1
+              return m.group(1)+str(cnt[0])
+          idx2=re.sub(r'("position":)\d+',renum,idx)
+          print('JSONLD_POSITIONS',cnt[0])
+          if cnt[0]:
+              idx2=re.sub(r'("numberOfItems":)\d+',r'\g<1>'+str(cnt[0]),idx2)
+          if idx2!=idx:
+              Path('tools/index.html').write_text(idx2,encoding='utf-8')
+              idx=idx2
+          links=sorted(set(re.findall(r'href="(\d{2,3}-[^"]+\.html)"',idx)))
+          print('INDEX_TOOL_LINKS',len(links),links[:3],links[-3:])
           print('INDEX_HAS_199','199' in idx)
+          print('INDEX_200_CONTEXTS',re.findall(r'.{0,25}\b200\b.{0,25}',idx)[:10])
+          assert len(links)==199, 'index must link 199 tools'
+          assert set(links)==set(final), 'index links must match tool files'
           shutil.rmtree('_extract')
           os.remove(zpath)
           os.remove('.github/workflows/extract-tools199.yml')
