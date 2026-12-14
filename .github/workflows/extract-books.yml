@@ -1,0 +1,40 @@
+name: Extract books
+on:
+  push:
+    paths: ["books-deploy-2026-12-14.zip"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract ZIP into books/
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/books_extract books
+          mkdir -p /tmp/books_extract books
+          unzip -o books-deploy-2026-12-14.zip -d /tmp/books_extract
+          src=/tmp/books_extract
+          count=$(find "$src" -mindepth 1 -maxdepth 1 | wc -l)
+          if [ "$count" -eq 1 ]; then
+            only=$(find "$src" -mindepth 1 -maxdepth 1)
+            if [ -d "$only" ]; then
+              if [ "$(basename "$only")" = "books" ] || [ -f "$only/index.html" ]; then
+                src="$only"
+              fi
+            fi
+          fi
+          cp -a "$src"/. books/
+          rm -rf books/__MACOSX
+          find books -name .DS_Store -delete
+          rm -f books-deploy-2026-12-14.zip .github/workflows/extract-books.yml
+          find books -type f | sort
+      - name: Commit books/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A books books-deploy-2026-12-14.zip .github/workflows/extract-books.yml
+          git commit -m "Add books landing pages"
+          git push
