@@ -96,6 +96,11 @@ footer{text-align:center;padding:24px;color:#5a6b7d}
 <div class="badges"><span>⚡ معالجة في ثوانٍ</span><span>🔒 الخصوصية أولاً: بياناتك في جهازك</span><span>🌐 الملاحظات بثلاث لغات</span><span>🆓 مجانًا دون تسجيل</span></div>
 </section>
 
+<section class="card noprint"><h2>تطبيقا اليقين — مجاني</h2><div class="apps">
+<a href="../app.html"><b>تطبيق التلميذ</b>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
+<a href="../app.html"><b>تطبيق الأستاذ</b>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
+<a href="https://math.getyaquen.com/"><b>سلسلة اليقين في الرياضيات</b>كتب 1م–4م ودروس وتمارين بالحل — احجز نسختك الآن</a>
+</div></section>
 <div class="tabs noprint">
 <button id="tabX" class="on" onclick="showTab('x')">📗 ملف Excel للرقمنة</button>
 <button id="tabP" onclick="showTab('p')">✍️ إدخال يدوي / لصق</button>
@@ -176,11 +181,7 @@ footer{text-align:center;padding:24px;color:#5a6b7d}
 <p>الأداة مساعدة للأستاذ وليست بديلاً عن المنصة الوزارية، والمرجع دائماً فضاء الرقمنة الرسمي.</p>
 </section>
 
-<section class="card noprint"><h2>تطبيقا اليقين — مجاني</h2><div class="apps">
-<a href="../app.html"><b>تطبيق التلميذ</b>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
-<a href="../app.html"><b>تطبيق الأستاذ</b>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
-<a href="https://math.getyaquen.com/"><b>سلسلة اليقين في الرياضيات</b>كتب 1م–4م ودروس وتمارين بالحل — احجز نسختك الآن</a>
-</div></section>
+
 
 <section class="card faq"><h2>أسئلة شائعة</h2>
 <details><summary>كيف أحجز ملاحظات الرقمنة في ملف Excel؟</summary><p>اختر ملف الرقمنة بصيغة xlsx، ثم اختر الطور (ابتدائي أو متوسط أو ثانوي) ولغة الملاحظات، راجع المعاينة وعدّل عبارات التقديرات إن شئت، ثم نزّل الملف المعدّل وأدرجه في فضاء الرقمنة بالطريقة المعتادة في مؤسستك.</p></details>
@@ -201,8 +202,8 @@ footer{text-align:center;padding:24px;color:#5a6b7d}
 <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 <script>
 function el(id){return document.getElementById(id)}
-function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-function fmt(x){return (Math.round(x*100)/100).toString()}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+function fmt(x){return isFinite(x)?(Math.round(x*100)/100).toString():'0'}
 function showTab(t){
   el('paneX').style.display=t==='x'?'':'none';
   el('paneP').style.display=t==='p'?'':'none';
@@ -213,21 +214,21 @@ function showTab(t){
 /* ---- عبارات المجالات بثلاث لغات (نصوص أصلية) ---- */
 var BAND_EDGES=[0,7,10,12,14,16,18,20];
 var PHRASES={
-ar:[["نتائج ضعيفة، يحتاج إلى متابعة ودعم مكثف","ضعيف"],
-["دون المتوسط، مزيد من الجهد والمراجعة المنتظمة","دون المتوسط"],
+ar:[["يحتاج إلى متابعة ودعم مكثف وبناء الأساسيات خطوة خطوة","يحتاج إلى دعم"],
+["يحتاج إلى دعم ومراجعة منتظمة ليتقدّم","يحتاج إلى دعم"],
 ["نتائج متوسطة، يمكن تحسينها بالمثابرة","متوسط"],
 ["عمل حسن، واصل على هذا المنوال","حسن"],
 ["عمل جيد، أحسنت وواصل التقدم","جيد"],
 ["عمل جيد جداً، تميز يستحق التشجيع","جيد جداً"],
 ["عمل ممتاز، بارك الله فيك","ممتاز"]],
-fr:[["Résultats faibles, suivi et soutien renforcés nécessaires","Faible"],
+fr:[["Bases à consolider, suivi et soutien renforcés nécessaires","À soutenir"],
 ["En dessous de la moyenne, plus d'efforts et de révision régulière","Insuffisant"],
 ["Résultats moyens, à améliorer avec persévérance","Moyen"],
 ["Bon travail, continue ainsi","Assez bien"],
 ["Très bon travail, félicitations et bonne continuation","Bien"],
 ["Excellent travail, une réussite à encourager","Très bien"],
 ["Travail exceptionnel, bravo","Excellent"]],
-en:[["Weak results, close follow-up and extra support needed","Weak"],
+en:[["Needs close follow-up, extra support and step-by-step basics","Needs support"],
 ["Below average, more effort and regular revision needed","Below average"],
 ["Average results, can improve with perseverance","Average"],
 ["Good work, keep it up","Fairly good"],
@@ -367,6 +368,8 @@ function processWb(){
       }else if(avgCol>=0){
         avg=parseMark(row[avgCol],max,res.errs,ctx);
         if(avg!==null)marks=[avg];
+      }else if(marks.length){
+        avg=marks.reduce(function(a,b){return a+b},0)/marks.length;
       }
       if(avg===null&&marks.length<3){
         var extra=[];
@@ -377,6 +380,21 @@ function processWb(){
         if(avg===null&&extra.length&&!marks.length){marks=extra;avg=extra.reduce(function(a,b){return a+b},0)/extra.length}
         else if(avg===null&&marks.length)avg=marks.reduce(function(a,b){return a+b},0)/marks.length;
       }
+      var present=[taq,fard,exam].filter(function(x){return x!==null}).length;
+      var cols=[taqCol,fardCol,examCol].filter(function(c){return c>=0}).length;
+      if(avg!==null&&cols===3&&present>0&&present<3&&avgCol<0){
+        res.errs.push(ctx+': علامات غير مكتملة، ينقص '+(exam===null?'الاختبار':(fard===null?'الفرض':'التقويم'))
+          +'، لم تُملأ التقديرات حتى تكتمل العلامات');continue}
+      var present=[taq,fard,exam].filter(function(x){return x!==null}).length;
+      var cols=[taqCol,fardCol,examCol].filter(function(c){return c>=0}).length;
+      if(avg!==null&&cols===3&&present>0&&present<3&&avgCol<0){
+        res.errs.push(ctx+': علامات غير مكتملة، ينقص '+(exam===null?'الاختبار':(fard===null?'الفرض':'التقويم'))
+          +'، لم تُملأ التقديرات حتى تكتمل العلامات');continue}
+      var present=[taq,fard,exam].filter(function(x){return x!==null}).length;
+      var cols=[taqCol,fardCol,examCol].filter(function(c){return c>=0}).length;
+      if(avg!==null&&cols===3&&present>0&&present<3&&avgCol<0){
+        res.errs.push(ctx+': علامات غير مكتملة، ينقص '+(exam===null?'الاختبار':(fard===null?'الفرض':'التقويم'))
+          +'، لم تُملأ التقديرات حتى تكتمل العلامات');continue}
       if(avg===null){res.errs.push(ctx+': لا علامات، الخانات فارغة');continue}
       var bi=6;
       for(var i=0;i<7;i++){if(avg>=BAND_EDGES[i]*scale&&avg<BAND_EDGES[i+1]*scale+(i===6?0.01:0)){bi=i;break}}
@@ -414,7 +432,7 @@ function renderSheet(){
   el('sheetstats').innerHTML=statCards(res.pupils,max);
   el('xpreview').innerHTML='<tr><th>التلميذ</th><th>تقويم / فرض / اختبار</th><th>معدل المادة</th><th>التقديرات</th></tr>'
     +res.pupils.map(function(p){
-      return '<tr><td>'+esc(p.name)+'</td><td dir="ltr">'+p.marks.map(fmt).join(' ; ')+'</td><td><b>'+fmt(p.avg)+'</b></td><td>'+esc(p.ap)+'</td><td style="text-align:right">'+esc(p.ph)+'</td></tr>';
+      return '<tr><td>'+esc(p.name)+'</td><td dir="ltr">'+p.marks.map(fmt).join(' ; ')+'</td><td><b>'+fmt(p.avg)+'</b></td><td>'+esc(p.ap)+'</td></tr>';
     }).join('');
 }
 function renderResult(pupils,dist,errs,max){
@@ -475,17 +493,24 @@ function buildSample(){
 }
 /* ---- الوضع اليدوي ---- */
 var SAMPLE_PASTE='أمين بن عمر؛12؛14؛13\nسارة حمدي؛16؛15؛17\nيوسف قادري؛8؛9؛7';
-function num(v){var x=parseFloat(String(v).replace(',','.'));return isNaN(x)?null:x}
+function num(v){if(v===null||v===undefined)return null;var s=String(v).trim().replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)}).replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)}).replace(/٫/g,'.').replace(/\s+/g,'');if(!/^-?\d+([.,]\d+)?$/.test(s))return null;var x=parseFloat(s.replace(',','.'));return isFinite(x)?x:null}
 function go(){
   var rows=[],errs=[];
-  el('d').value.split('\n').map(function(s){return s.trim()}).filter(Boolean).forEach(function(l,i){
+  var lines0=el('d').value.split('\n').map(function(s){return s.trim()}).filter(Boolean);
+  if(!lines0.length){el('o').innerHTML='<p class="err">⚠️ أدخل سطراً لكل تلميذ: الاسم؛ نقطة1؛ نقطة2؛ نقطة3</p>';return}
+  lines0.forEach(function(l,i){
     var p=l.split(/[;؛\t]/).map(function(s){return s.trim()});
+    if(p.length<2){errs.push('السطر '+(i+1)+' غير صالح: الاسم ثم النقاط مفصولة بـ ؛');return}
     var marks=p.slice(1).map(num);
-    marks.forEach(function(m,j){if(m===null||m<0||m>20)errs.push('السطر '+(i+1)+' نقطة غير صالحة: '+p[j+1])});
-    var ok=marks.filter(function(x){return x!==null});
-    rows.push({n:p[0],a:ok.length?ok.reduce(function(x,y){return x+y},0)/ok.length:0});
+    var bad=false;
+    marks.forEach(function(m,j){if(m===null||m<0||m>20){bad=true;
+      errs.push('السطر '+(i+1)+' نقطة غير صالحة بين 0 و20: '+p[j+1])}});
+    if(bad)return;
+    rows.push({n:p[0],a:marks.reduce(function(x,y){return x+y},0)/marks.length});
   });
-  rows.slice().sort(function(x,y){return y.a-x.a}).forEach(function(r,i){r.rank=i+1});
+  if(!rows.length){el('o').innerHTML='<p class="err">⚠️ '+errs.map(esc).join('<br>')+'</p>';return}
+  rows.slice().sort(function(x,y){return y.a-x.a}).forEach(function(r,i,arr){
+    r.rank=(i>0&&arr[i-1].a===r.a)?arr[i-1].rank:i+1});
   el('o').innerHTML=(errs.length?'<p class="err">'+errs.map(esc).join('<br>')+'</p>':'<p class="ok">✅ لا أخطاء، جاهز للرقمنة</p>')
     +'<div class="scroll"><table><tr><th>التلميذ</th><th>المعدل</th><th>الرتبة</th></tr>'
     +rows.map(function(r){return '<tr><td>'+esc(r.n)+'</td><td>'+fmt(r.a)+'</td><td>'+r.rank+'</td></tr>'}).join('')
