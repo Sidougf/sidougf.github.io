@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://math.getyaquen.com/sitemap.xml
+Sitemap: https://math.getyaquen.com/tools/sitemap.xml
+Sitemap: https://math.getyaquen.com/tools2/sitemap.xml

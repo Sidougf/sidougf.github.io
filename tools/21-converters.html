@@ -50,10 +50,10 @@ input,textarea,select{font-size:19px;padding:12px;min-height:52px}
 <a href="../app.html"><b>تطبيق التلميذ</b><br>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
 <a href="../app.html"><b>تطبيق الأستاذ</b><br>مجاني — تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن</a>
 <a href="https://math.getyaquen.com/"><b>سلسلة اليقين في الرياضيات</b><br>كتب 1م–4م ودروس وتمارين بالحل — احجز نسختك الآن</a>
-</div><p><a href="index.html" style="color:#d4af37">كل الأدوات المجانية</a></p></section><section class="card"><div class="row"><input id="v" type="number" value="250"><select id="from"><option value="0.001">مم</option><option value="0.01">سم</option><option value="1" selected>م</option><option value="1000">كم</option></select>
+</div><p><a href="index.html" style="color:#d4af37">كل الأدوات المجانية</a></p></section><section class="card"><div class="row"><input id="v" type="text" inputmode="decimal" value="250"><select id="from"><option value="0.001">مم</option><option value="0.01">سم</option><option value="1" selected>م</option><option value="1000">كم</option></select>
 <select id="to"><option value="0.001">مم</option><option value="0.01" selected>سم</option><option value="1">م</option><option value="1000">كم</option></select></div>
 <button onclick="conv()">حوّل الطول</button>
-<div class="row"><input id="a" type="number" value="6" placeholder="البسط"><input id="b" type="number" value="8" placeholder="المقام"></div>
+<div class="row"><input id="a" type="text" inputmode="decimal" value="6" placeholder="البسط"><input id="b" type="text" inputmode="decimal" value="8" placeholder="المقام"></div>
 <button onclick="frac()">اختزل واحسب النسبة</button><div id="o"></div></section><section class="card faq"><h2>أسئلة شائعة عن محوّل الوحدات والكسور والنسب</h2><details><summary>كيف أستعمل أداة محوّل الوحدات والكسور والنسب؟</summary><p>الصق بياناتك من Excel أو استورد ملف CSV أو Excel، أو اضغط «مثال جاهز» للتجربة. الحساب تلقائي دون كتابة كثيرة، ثم اطبع أو شارك النتيجة.</p></details><details><summary>هل الأداة مجانية؟</summary><p>نعم، مجانية بالكامل من سلسلة اليقين، دون تسجيل ودون إعلانات مزعجة.</p></details><details><summary>هل تُرسل بياناتي إلى خادم؟</summary><p>لا. كل المعالجة تتم داخل متصفحك على جهازك، ولا تُرسل أسماء التلاميذ أو نقاطهم إلى أي خادم.</p></details><details><summary>لمن تنفع تحويل الوحدات والكسور؟</summary><p>للأساتذة والإدارة والأولياء والتلاميذ في الجزائر، خاصة في التعليم المتوسط، وتعمل على الهاتف والحاسوب.</p></details></section><section class="card relwrap"><h2>أدوات قريبة تنفعك</h2><div class="rel"><a href="23-pgcd.html"><b>حاسبة PGCD بخطوات الحل</b></a><a href="19-rule-cards.html"><b>بطاقات قواعد الرياضيات 1م–4م</b></a><a href="20-mental-maths.html"><b>تمارين حساب ذهني يومي</b></a><a href="index.html"><b>كل الأدوات المجانية الثلاثين</b></a></div></section></div>
 <footer>الأستاذ قفاف سيد أحمد — سلسلة اليقين في الرياضيات · أداة مجانية تعمل في متصفحك، لا تُرسل بياناتك إلى أي خادم</footer>
 <script>
@@ -103,7 +103,7 @@ function firstText(){return document.querySelector('textarea')}
 function putText(t){var ta=firstText();if(!ta)return;
  t=t.replace(/\t/g,'؛').replace(/,/g,function(m,off,s){return /\d,\d/.test(s.substr(off-1,3))?'.':'؛'});
  ta.value=t.trim();save();run();ta.scrollIntoView({behavior:'smooth',block:'center'})}
-var card=document.querySelector('.card');if(!card)return;
+var card=[].slice.call(document.querySelectorAll('.card')).filter(function(c){return c.querySelector('input,textarea,select,button')})[0]||document.querySelector('.card');if(!card)return;
 var bar=document.createElement('div');bar.className='toolbar noprint';
 bar.innerHTML='<button type="button" id="uxPaste">📋 لصق من Excel</button>'
 +'<label style="flex:1;min-width:140px"><button type="button" id="uxFileB" style="width:100%">📂 استيراد ملف</button>'
@@ -135,4 +135,6 @@ document.getElementById('uxShare').onclick=function(){
  window.open(u,'_blank')};
 run();
 })();
-</script></body></html>
+</script><script id="digitfix">(function(){var A='٠١٢٣٤٥٦٧٨٩',P='۰۱۲۳۴۵۶۷۸۹';function n(s){return String(s).replace(/[٠-٩]/g,function(d){return A.indexOf(d)}).replace(/[۰-۹]/g,function(d){return P.indexOf(d)}).replace(/٫/g,'.')}
+function fix(){[].forEach.call(document.querySelectorAll('input:not([type=file]):not([type=checkbox]),textarea'),function(f){var v=n(f.value);if(f.tagName==='INPUT'&&/^\s*-?\d+,\d+\s*$/.test(v))v=v.replace(',','.');if(v!==f.value)f.value=v})}
+['click','input','change','keydown'].forEach(function(e){document.addEventListener(e,fix,true)})})();</script></body></html>

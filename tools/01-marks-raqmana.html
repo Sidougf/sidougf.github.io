@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>حجز وإدراج ملاحظات الرقمنة Excel — تقديرات الأساتذة مجانًا</title>
-<meta name="description" content="حجز وإدراج ملاحظات الرقمنة والتقديرات تلقائياً في ملف Excel للابتدائي والمتوسط والثانوي: اختر الملف، اختر المستوى واللغة، راجع المعاينة والأخطاء وإحصائيات القسم، ثم نزّل الملف المعدّل. مجانًا، والمعالجة داخل متصفحك دون رفع نقاط التلاميذ إلى أي خادم.">
+<meta name="description" content="حجز وإدراج ملاحظات الرقمنة تلقائياً في ملف Excel للابتدائي والمتوسط والثانوي، مع كشف الأخطاء قبل الإدراج. مجاناً، ونقاط التلاميذ لا تغادر جهازك.">
 <meta name="keywords" content="إدراج ملاحظات الرقمنة,حجز ملاحظات الرقمنة,تقديرات الأساتذة,الرقمنة Excel,فضاء الرقمنة,ملاحظات كشف النقاط,التقديرات,حجز النقاط,أدوات مجانية,الجزائر">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://math.getyaquen.com/tools/01-marks-raqmana.html">
@@ -222,7 +222,7 @@ ar:[["يحتاج إلى متابعة ودعم مكثف وبناء الأساسي
 ["عمل جيد جداً، تميز يستحق التشجيع","جيد جداً"],
 ["عمل ممتاز، بارك الله فيك","ممتاز"]],
 fr:[["Bases à consolider, suivi et soutien renforcés nécessaires","À soutenir"],
-["En dessous de la moyenne, plus d'efforts et de révision régulière","Insuffisant"],
+["En dessous de la moyenne, plus d'efforts et de révision régulière","À renforcer"],
 ["Résultats moyens, à améliorer avec persévérance","Moyen"],
 ["Bon travail, continue ainsi","Assez bien"],
 ["Très bon travail, félicitations et bonne continuation","Bien"],
@@ -528,4 +528,6 @@ function shareWA(){window.open('https://wa.me/?text='+encodeURIComponent(documen
 renderPhrases();
 if(location.hash==='#demo')loadSample();
 </script>
-</body></html>
+<script id="digitfix">(function(){var A='٠١٢٣٤٥٦٧٨٩',P='۰۱۲۳۴۵۶۷۸۹';function n(s){return String(s).replace(/[٠-٩]/g,function(d){return A.indexOf(d)}).replace(/[۰-۹]/g,function(d){return P.indexOf(d)}).replace(/٫/g,'.')}
+function fix(){[].forEach.call(document.querySelectorAll('input:not([type=file]):not([type=checkbox]),textarea'),function(f){var v=n(f.value);if(f.tagName==='INPUT'&&/^\s*-?\d+,\d+\s*$/.test(v))v=v.replace(',','.');if(v!==f.value)f.value=v})}
+['click','input','change','keydown'].forEach(function(e){document.addEventListener(e,fix,true)})})();</script></body></html>
