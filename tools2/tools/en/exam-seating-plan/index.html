@@ -3,9 +3,126 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exam seating plan generator | Yaquen free tools</title>
+<title>Exam seating plan generator | Yaquen</title>
 <meta name="description" content="Paste the candidate list and the seats per room to get a numbered list for every room plus a summary to post on the doors.">
-<li><a href="../exam-supervision-rota/">Supervision rota</a></li><li><a href="../percentage-calculator/">Percentage calculator</a></li><li><a href="../what-percent-is-x-of-y/">What percent is X of Y</a></li><li><a href="../percentage-change-calculator/">Percentage change calculator</a></li><li><a href="../score-to-percentage/">Test score to percentage</a></li><li><a href="../grade-scale-converter/">Grade scale converter</a></li><li><a href="../test-grade-calculator/">Test grade calculator</a></li></ul><p class="note">Other languages: <a href="../../ar/tawzi-talamidh-qaat-imtihan/" hreflang="ar" lang="ar">توزيع القاعات</a> · <a href="../../fr/repartition-salles-examen/" hreflang="fr" lang="fr">Répartition des salles d’examen</a> · <a href="../../es/distribucion-aulas-examen/" hreflang="es" lang="es">Distribución por aulas</a></p></nav>
+<link rel="canonical" href="https://math.getyaquen.com/tools2/tools/en/exam-seating-plan/">
+<link rel="alternate" hreflang="ar" href="https://math.getyaquen.com/tools2/tools/ar/tawzi-talamidh-qaat-imtihan/">
+<link rel="alternate" hreflang="fr" href="https://math.getyaquen.com/tools2/tools/fr/repartition-salles-examen/">
+<link rel="alternate" hreflang="en" href="https://math.getyaquen.com/tools2/tools/en/exam-seating-plan/">
+<link rel="alternate" hreflang="es" href="https://math.getyaquen.com/tools2/tools/es/distribucion-aulas-examen/">
+<link rel="alternate" hreflang="x-default" href="https://math.getyaquen.com/tools2/tools/ar/tawzi-talamidh-qaat-imtihan/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta name="theme-color" content="#0f5d4a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yaquen free tools">
+<meta property="og:title" content="Exam seating plan generator">
+<meta property="og:description" content="Paste the candidate list and the seats per room to get a numbered list for every room plus a summary to post on the doors.">
+<meta property="og:url" content="https://math.getyaquen.com/tools2/tools/en/exam-seating-plan/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://math.getyaquen.com/tools2/assets/og.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<style>@font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(../../../assets/amiri-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Amiri;font-weight:700;font-display:swap;src:url(../../../assets/amiri-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Amiri;font-weight:400;font-display:swap;src:url(../../../assets/amiri-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Amiri;font-weight:700;font-display:swap;src:url(../../../assets/amiri-latin-700-normal.woff2) format("woff2")}
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#5b6475;--line:#dde2ec;--pri:#0b6e4f;--pri2:#e7f4ee;--acc:#c77d00;--bad:#b42318;--ok:#067647;--r:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Amiri,"Noto Naskh Arabic","Times New Roman",serif}
+[lang=fr] body,[lang=en] body,[lang=es] body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--pri)}
+.wrap{max-width:980px;margin:0 auto;padding:12px 14px 40px}
+header.top{background:var(--pri);color:#fff}
+header.top .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 14px}
+header.top a{color:#fff;text-decoration:none;font-weight:700}
+nav.crumbs{font-size:.85em;color:var(--muted);margin:8px 0}
+nav.crumbs a{color:var(--muted)}
+h1{font-size:1.55em;line-height:1.35;margin:.3em 0 .2em}
+h2{font-size:1.2em;margin:1.2em 0 .4em}
+.lead{color:var(--muted);margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+label.f{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:.95em}
+input,select,textarea{font:inherit;font-size:18px;padding:10px 12px;border:1px solid #c9d1de;border-radius:10px;background:#fff;color:var(--ink);width:100%;min-height:48px}
+textarea{min-height:150px;direction:ltr;text-align:start;font-family:ui-monospace,Consolas,monospace;font-size:16px}
+[dir=rtl] textarea.names{direction:rtl}
+input:focus,select:focus,textarea:focus{outline:3px solid #9fd8c2;border-color:var(--pri)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button,.btn{font:inherit;font-size:17px;font-weight:700;min-height:48px;padding:8px 16px;border-radius:12px;border:1px solid var(--pri);background:#fff;color:var(--pri);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button.pri,.btn.pri{background:var(--pri);color:#fff}
+button.wa{border-color:#128c4b;color:#128c4b}
+button:active{transform:translateY(1px)}
+.res{margin-top:12px}
+.res table{width:100%;border-collapse:collapse}
+.res td,.res th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:start;vertical-align:top}
+.res td.v{font-weight:700;font-size:1.1em;color:var(--pri);direction:ltr;unicode-bidi:isolate;text-align:end}
+.err{color:var(--bad);font-weight:700}
+.warn{color:#8a4b00;background:#fff6e5;border:1px solid #f3d19c;border-radius:10px;padding:8px 10px;margin:8px 0}
+.ok{color:var(--ok);font-weight:700}
+.note{font-size:.9em;color:var(--muted)}
+.tbl{overflow:auto;max-width:100%}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:4px;text-align:center}
+.tbl th{background:var(--pri2);font-size:.9em}
+.tbl input,.tbl select{min-height:40px;padding:6px;font-size:16px;border-radius:8px}
+.tbl td.c{font-weight:700;color:var(--pri);white-space:nowrap}
+.tbl td.del button{min-height:44px;padding:2px 10px;border-color:var(--bad);color:var(--bad)}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:10px}
+.sum div{background:var(--pri2);border-radius:10px;padding:8px 10px}
+.sum b{display:block;font-size:1.25em;color:var(--pri);direction:ltr;unicode-bidi:isolate}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px;font-size:20px;direction:ltr}
+.sheet .q{padding:6px 4px;border-bottom:1px dashed var(--line);white-space:nowrap}
+.sheet .q i{color:var(--muted);font-style:normal;font-size:.75em;margin-inline-end:6px}
+.ans{color:var(--ok);font-weight:700}
+.big{font-size:clamp(48px,14vw,120px);text-align:center;font-weight:700;direction:ltr;color:var(--pri)}
+.picked{font-size:clamp(28px,8vw,56px);text-align:center;font-weight:700;color:var(--acc);min-height:1.5em}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.groups ol{margin:0;padding-inline-start:22px}
+.promo{border:2px solid var(--acc);background:#fffaf0;padding:10px 12px;margin:10px 0}.promo .ph{margin:0 0 4px;font-weight:700;color:#8a4b00}.promo .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 12px}
+.promo h2{margin-top:0;color:#8a4b00}
+.promo .item{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border-top:1px dashed #f1d3a1;padding:8px 0}
+.promo .item:first-of-type{border-top:0}.promo .items .item{border-top:0;padding:4px 0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.related ul{columns:2;padding-inline-start:20px}
+footer{color:var(--muted);font-size:.85em;margin-top:24px;border-top:1px solid var(--line);padding-top:10px}
+.toast{position:fixed;inset-inline:0;bottom:16px;margin:auto;width:max-content;max-width:90%;background:#1d2433;color:#fff;padding:8px 16px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.hide{display:none!important}
+.drop{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;min-height:150px;border:3px dashed var(--acc);border-radius:16px;padding:18px;text-align:center;background:#fffdf7;cursor:pointer;font-size:1.15em}.drop.over{background:#fff3d6}.drop input{max-width:100%}
+@media print{header.top,nav.crumbs,.btns,.promo,.faq,.related,footer,.noprint,.drop,.toast{display:none!important}body{background:#fff;font-size:14px}.card{border:0;box-shadow:none;padding:0}.tbl input,.tbl select{border:0}.tbl td.del,.tbl th.del{display:none}}
+.tiles{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);height:100%}
+.tiles a b{display:block;color:var(--pri)}
+.tiles a span{display:block;font-size:.85em;color:var(--muted)}
+.langs a{font-size:1.1em}
+
+.docs .doc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:12px 0;line-height:1.9;color:#111}
+.doc .hd{text-align:center;font-weight:700;line-height:1.6}.doc .hd2{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700;margin-top:6px}
+.doc h2{text-align:center;margin:14px 0 10px;font-size:1.45em;text-decoration:underline}
+.doc h3{margin:12px 0 4px;font-size:1.08em}
+.doc table{border-collapse:collapse;width:100%;margin:6px 0}.doc th,.doc td{border:1px solid #444;padding:3px 6px;text-align:center}
+.doc .sig{display:flex;justify-content:space-between;gap:16px;margin-top:22px}.doc .sig div{min-width:42%;text-align:center}.doc .sig .box{height:80px;border:1px dashed #999;border-radius:6px;margin-top:6px;color:#999;font-size:.8em;display:flex;align-items:center;justify-content:center}
+.doc .dots{letter-spacing:2px;color:#666}.doc .lines div{border-bottom:1px dotted #888;height:30px}
+.doc.half{padding:12px 16px}
+@media print{.kdoc main>*:not(#tool),.kdoc #tool>*:not(#res),.kdoc #res>.note{display:none!important}.kdoc #tool{border:0;padding:0}.docs .doc{border:0;border-radius:0;margin:0;padding:0 0 10px;page-break-after:always;break-after:page}.docs .doc.half{page-break-after:auto;break-after:auto;page-break-inside:avoid;break-inside:avoid;border-bottom:1px dashed #999;padding:8px 0 14px;margin-bottom:14px}.docs .doc:last-child{page-break-after:auto;break-after:auto}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Exam seating plan","alternateName":"Exam seating plan generator","url":"https://math.getyaquen.com/tools2/tools/en/exam-seating-plan/","description":"Paste the candidate list and the seats per room to get a numbered list for every room plus a summary to post on the doors.","applicationCategory":"EducationalApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"audience":{"@type":"EducationalAudience","educationalRole":"admin, teacher"},"dateModified":"2026-12-13"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the calculation work?","acceptedAnswer":{"@type":"Answer","text":"The tool uses as few rooms as possible, keeps room sizes within one of each other and never above the seats you set, then numbers candidates in order (or alphabetically in the optional settings)."}},{"@type":"Question","name":"Is this tool free?","acceptedAnswer":{"@type":"Answer","text":"Yes, completely free with no sign-up."}},{"@type":"Question","name":"Is my data sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser and what you type stays on your device."}},{"@type":"Question","name":"Can I paste from Excel or import a file?","acceptedAnswer":{"@type":"Answer","text":"Yes. Paste cells straight from Excel or import an xlsx, csv or txt file, then download the result as Excel or CSV."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Yaquen free tools","item":"https://math.getyaquen.com/tools2/"},{"@type":"ListItem","position":2,"name":"All tools","item":"https://math.getyaquen.com/tools2/tools/en/"},{"@type":"ListItem","position":3,"name":"Exam seating plan","item":"https://math.getyaquen.com/tools2/tools/en/exam-seating-plan/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="../../../">Yaquen free tools</a><a href="../">All tools</a></div></header>
+<main class="wrap">
+<aside id="promo" class="card promo noprint" aria-live="off"></aside>
+<nav class="crumbs" aria-label="breadcrumb"><a href="../../../">Yaquen free tools</a> › <a href="../">All tools</a> › <span>Exam seating plan</span></nav>
+<h1>Exam seating plan generator</h1>
+<p class="lead">Paste the candidate list and the seats per room to get a numbered list for every room plus a summary to post on the doors.</p>
+<section id="tool" class="card tool" aria-label="Exam seating plan"><noscript>JavaScript</noscript></section>
+<section class="card how"><h2>How does it work?</h2><p>The tool uses as few rooms as possible, keeps room sizes within one of each other and never above the seats you set, then numbers candidates in order (or alphabetically in the optional settings).</p></section>
+<section class="faq"><h2>Frequently asked questions</h2><details><summary>How does the calculation work?</summary><p>The tool uses as few rooms as possible, keeps room sizes within one of each other and never above the seats you set, then numbers candidates in order (or alphabetically in the optional settings).</p></details><details><summary>Is this tool free?</summary><p>Yes, completely free with no sign-up.</p></details><details><summary>Is my data sent anywhere?</summary><p>No. Everything runs in your browser and what you type stays on your device.</p></details><details><summary>Can I paste from Excel or import a file?</summary><p>Yes. Paste cells straight from Excel or import an xlsx, csv or txt file, then download the result as Excel or CSV.</p></details></section>
+<nav class="related noprint" aria-label="Related tools"><h2>Related tools</h2><ul><li><a href="../exam-supervision-rota/">Supervision rota</a></li><li><a href="../percentage-calculator/">Percentage calculator</a></li><li><a href="../what-percent-is-x-of-y/">What percent is X of Y</a></li><li><a href="../percentage-change-calculator/">Percentage change calculator</a></li><li><a href="../score-to-percentage/">Test score to percentage</a></li><li><a href="../grade-scale-converter/">Grade scale converter</a></li><li><a href="../test-grade-calculator/">Test grade calculator</a></li><li><a href="../simplify-fractions/">Simplify fractions</a></li></ul><p class="note">Other languages: <a href="../../ar/tawzi-talamidh-qaat-imtihan/" hreflang="ar" lang="ar">توزيع القاعات</a> · <a href="../../fr/repartition-salles-examen/" hreflang="fr" lang="fr">Répartition des salles d’examen</a> · <a href="../../es/distribucion-aulas-examen/" hreflang="es" lang="es">Distribución por aulas</a></p></nav>
 </main>
 <footer class="wrap"><p>Everything is calculated on your device. No data is sent to any server.</p><p><a href="../">All tools</a></p></footer>
 <script src="../../../assets/config.js"></script>
@@ -25,7 +142,7 @@
   const sum = '<h2>' + W[6] + '</h2><table><tr><th>' + W[0] + '</th><th>' + W[1] + '</th><th>' + W[2] + '</th><th>' + W[3] + '</th></tr>' + rooms.map((r) => '<tr><td>' + r.room + '</td><td>' + r.from + '</td><td>' + r.to + '</td><td>' + r.names.length + '</td></tr>').join('') + '<tr><th colspan="3">' + W[7] + '</th><th>' + all.length + '</th></tr></table>';
   const docs = [sum].concat(rooms.map((r) => '<h2>' + W[0] + ' ' + r.room + '</h2><p>' + W[1] + ' ' + r.from + ' ' + W[2] + ' ' + r.to + ' · ' + W[3] + ': ' + r.names.length + '</p><table><tr><th>' + W[4] + '</th><th>' + W[5] + '</th><th>' + W[10] + '</th></tr>' + r.names.map((nm, j) => '<tr><td>' + (r.from + j) + '</td><td>' + H.esc(nm) + '</td><td style="width:30%"></td></tr>').join('') + '</table>'));
   return { docs, data: { rooms } };
-}};window.__PAGE={"lang":"en","dir":"ltr","market":"en","promo":{"dz":{"dir":"rtl","lang":"ar","h":"من أستاذ الرياضيات صاحب سلسلة اليقين","items":[{"t":"سلسلة اليقين في الرياضيات","d":"تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن","b":"احجز نسختك الآن","k":"SITE_DZ"},{"t":"تطبيق التلميذ مجاني","d":"دروس وتمارين وتصحيح على هاتفك مجانا","b":"حمّل التطبيق مجانا","k":"APP_STUDENT","soon":"قريبا"},{"t":"تطبيق الأستاذ مجاني","d":"كشوف النقاط والتقويم والرقمنة في جيبك","b":"حمّل التطبيق مجانا","k":"APP_TEACHER","soon":"قريبا"}]},"ar":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات بالعربية","d":"دروس واضحة وتمارين محلولة لكل مستوى","b":"تصفّح الكتب","k":"BOOKS_AR","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"gulf":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات لطلاب الخليج","d":"شرح مبسط وتمارين محلولة","b":"تصفّح الكتب","k":"BOOKS_GULF","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_GULF"}]},"fr":{"dir":"ltr","lang":"fr","h":"Les livres de mathématiques de l’auteur de ces outils","items":[{"t":"Livres de mathématiques en français","d":"Cours clairs et exercices corrigés","b":"Voir les livres","k":"BOOKS_FR","soon":"Bientôt"},{"t":"Page mathématiques","d":"Tous les livres et outils au même endroit","b":"Visiter","k":"SITE_INTL"}]},"en":{"dir":"ltr","lang":"en","h":"Math books by the author of these tools","items":[{"t":"Math books in English","d":"Clear lessons and worked exercises","b":"See the books","k":"BOOKS_EN","soon":"Coming soon"},{"t":"Math page","d":"All books and tools in one place","b":"Visit","k":"SITE_INTL"}]},"es":{"dir":"ltr","lang":"es","h":"Libros de matemáticas del autor de estas herramientas","items":[{"t":"Libros de matemáticas en español","d":"Lecciones claras y ejercicios resueltos","b":"Ver los libros","k":"BOOKS_ES","soon":"Próximamente"},{"t":"Página de matemáticas","d":"Todos los libros y herramientas en un solo lugar","b":"Visitar","k":"SITE_INTL"}]}}};</script>
+}};window.__PAGE={"lang":"en","dir":"ltr","market":"en","promo":{"dz":{"dir":"rtl","lang":"ar","h":"من أستاذ الرياضيات صاحب سلسلة اليقين","items":[{"t":"سلسلة اليقين في الرياضيات","d":"تتوفر الكمية القادمة ابتداء من 9 جانفي 2027، احجز نسختك الآن","b":"احجز نسختك الآن","k":"SITE_DZ"},{"t":"تطبيق التلميذ","d":"دروس وتمارين وتصحيح على هاتفك","b":"حمّل التطبيق","k":"APP_STUDENT","soon":"قريبا"},{"t":"تطبيق الأستاذ مجاني","d":"كشوف النقاط والتقويم والرقمنة في جيبك","b":"حمّل التطبيق مجانا","k":"APP_TEACHER","soon":"قريبا"}]},"ar":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات بالعربية","d":"دروس واضحة وتمارين محلولة لكل مستوى","b":"تصفّح الكتب","k":"BOOKS_AR","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_INTL"}]},"gulf":{"dir":"rtl","lang":"ar","h":"كتب الرياضيات من مؤلف هذه الأدوات","items":[{"t":"كتب الرياضيات لطلاب الخليج","d":"شرح مبسط وتمارين محلولة","b":"تصفّح الكتب","k":"BOOKS_GULF","soon":"قريبا"},{"t":"صفحة الرياضيات","d":"كل الكتب والأدوات في مكان واحد","b":"زيارة الصفحة","k":"SITE_INTL"}]},"fr":{"dir":"ltr","lang":"fr","h":"Les livres de mathématiques de l’auteur de ces outils","items":[{"t":"Livres de mathématiques en français","d":"Cours clairs et exercices corrigés","b":"Voir les livres","k":"BOOKS_FR","soon":"Bientôt"},{"t":"Page mathématiques","d":"Tous les livres et outils au même endroit","b":"Visiter","k":"SITE_INTL"}]},"en":{"dir":"ltr","lang":"en","h":"Math books by the author of these tools","items":[{"t":"Math books in English","d":"Clear lessons and worked exercises","b":"See the books","k":"BOOKS_EN","soon":"Coming soon"},{"t":"Math page","d":"All books and tools in one place","b":"Visit","k":"SITE_INTL"}]},"es":{"dir":"ltr","lang":"es","h":"Libros de matemáticas del autor de estas herramientas","items":[{"t":"Libros de matemáticas en español","d":"Lecciones claras y ejercicios resueltos","b":"Ver los libros","k":"BOOKS_ES","soon":"Próximamente"},{"t":"Página de matemáticas","d":"Todos los libros y herramientas en un solo lugar","b":"Visitar","k":"SITE_INTL"}]}}};</script>
 
 <script>/* Yaquen free tools engine. Runs fully in the browser. No data leaves the device. */
 (function () {
