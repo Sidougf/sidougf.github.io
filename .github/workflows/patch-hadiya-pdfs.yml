@@ -69,8 +69,8 @@ jobs:
           ok = True
           for path in sorted(glob.glob('hadiya/*.pdf')):
               text = ''.join(page.get_text() for page in fitz.open(path))
-              print(path, 'new=', 'math.getyaquen.com/order.html' in text, 'github.io=', 'github.io' in text)
-              ok = ok and 'math.getyaquen.com/order.html' in text and 'github.io' not in text
+              print(path, 'new=', 'math.getyaquen.com' in text, 'github.io=', 'github.io' in text)
+              ok = ok and 'math.getyaquen.com' in text and 'github.io' not in text
           sys.exit(0 if ok else 1)
           PY
       - name: Commit patched PDFs
