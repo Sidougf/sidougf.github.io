@@ -1,0 +1,41 @@
+name: Fix domain and QR
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q segno
+      - name: Replace domain and regenerate QR
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, segno
+          exts={'.html','.js','.json','.md','.txt','.xml','.css'}
+          pat=re.compile(r'(?<![\w/.-])sidougf\.github\.io')
+          changed=[]
+          for p in pathlib.Path('.').rglob('*'):
+            if '.git' in p.parts or '.github' in p.parts: continue
+            if p.is_file() and p.suffix.lower() in exts:
+              t=p.read_text(errors='ignore')
+              n=pat.sub('math.getyaquen.com',t)
+              if n!=t:
+                p.write_text(n); changed.append(str(p))
+          print('changed',changed)
+          segno.make('https://math.getyaquen.com/',error='m').save('img/qr-aljami.svg',scale=8,border=2)
+          rem=[]
+          for p in pathlib.Path('.').rglob('*'):
+            if '.git' in p.parts or '.github' in p.parts: continue
+            if p.is_file() and p.suffix.lower() in exts and pat.search(p.read_text(errors='ignore')):
+              rem.append(str(p))
+          print('remaining',rem)
+          assert not rem
+          PY
+      - run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git diff --cached --stat
+          git commit -m "Replace old domain with math.getyaquen.com and regenerate QR" || echo nochange
+          git push
