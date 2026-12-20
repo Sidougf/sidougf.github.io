@@ -1,0 +1,82 @@
+name: Patch hadiya PDFs order link
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pymupdf
+      - name: Replace old domain in hadiya PDFs
+        run: |
+          python - <<'PY'
+          import fitz, glob, os
+          OLD = 'sidougf.github.io'
+          NEW = 'math.getyaquen.com'
+          for path in sorted(glob.glob('hadiya/*.pdf')):
+              doc = fitz.open(path)
+              changed = 0
+              for page in doc:
+                  for link in page.get_links():
+                      uri = link.get('uri') or ''
+                      if OLD in uri:
+                          link['uri'] = uri.replace(OLD, NEW)
+                          page.update_link(link)
+                          changed += 1
+                  rects = page.search_for(OLD)
+                  spans = []
+                  for block in page.get_text('dict')['blocks']:
+                      for line in block.get('lines', []):
+                          spans.extend(line['spans'])
+                  jobs = []
+                  for rect in rects:
+                      center = fitz.Point((rect.x0 + rect.x1) / 2, (rect.y0 + rect.y1) / 2)
+                      span = next((s for s in spans if fitz.Rect(s['bbox']).contains(center)), None)
+                      size = span['size'] if span else rect.height * 0.8
+                      color = span['color'] if span else 0
+                      origin_y = span['origin'][1] if span else rect.y1 - 2
+                      jobs.append((rect, size, color, origin_y))
+                      page.add_redact_annot(rect)
+                  if jobs:
+                      page.apply_redactions()
+                  for rect, size, color, origin_y in jobs:
+                      rgb = ((color >> 16 & 255) / 255, (color >> 8 & 255) / 255, (color & 255) / 255)
+                      fs = size
+                      while fs > 6 and fitz.get_text_length(NEW, fontname='helv', fontsize=fs) > rect.width * 1.1:
+                          fs -= 0.5
+                      page.insert_text((rect.x0, origin_y), NEW, fontsize=fs, fontname='helv', color=rgb)
+                      changed += 1
+              print(path, 'changed', changed)
+              if changed:
+                  doc.save(path + '.tmp', garbage=4, deflate=True)
+                  doc.close()
+                  os.replace(path + '.tmp', path)
+              else:
+                  doc.close()
+          PY
+      - name: Verify PDFs contain no github.io
+        run: |
+          python - <<'PY'
+          import fitz, glob, sys
+          ok = True
+          for path in sorted(glob.glob('hadiya/*.pdf')):
+              text = ''.join(page.get_text() for page in fitz.open(path))
+              print(path, 'new=', 'math.getyaquen.com/order.html' in text, 'github.io=', 'github.io' in text)
+              ok = ok and 'math.getyaquen.com/order.html' in text and 'github.io' not in text
+          sys.exit(0 if ok else 1)
+          PY
+      - name: Commit patched PDFs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hadiya/*.pdf
+          git diff --cached --quiet || git commit -m 'Update hadiya PDFs to math.getyaquen.com/order.html'
+          git push
