@@ -1,79 +1,47 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maths 3e et 4e | Boussole des Maths — cours et exercices corrigés</title>
-<meta name="description" content="Cours de mathématiques 3e et 4e pas à pas : fractions, théorème de Pythagore, nombres relatifs, pourcentages et équations, avec exercices corrigés chaque jour.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Maths 3e et 4e | Boussole des Maths — cours et exercices corrigés">
-<meta property="og:description" content="Cours de mathématiques 3e et 4e pas à pas : fractions, théorème de Pythagore, nombres relatifs, pourcentages et équations, avec exercices corrigés chaque jour.">
-<meta property="og:url" content="https://math.getyaquen.com/fr.html">
-<meta property="og:image" content="teacher.jpg">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%230a1a38' stroke='%23d9a93b' stroke-width='8'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%23f0c75e'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--gold:#d9a93b;--gold2:#f0c75e;--ink:#f5eeda;--mut:#b9c4dd;--card:rgba(255,255,255,.05);--line:rgba(217,169,59,.45)}
-html{scroll-behavior:smooth}
-body{font-family:'Amiri',serif;background:radial-gradient(1200px 620px at 50% -10%,#16305e 0%,#0a1a38 55%,#06122a 100%);color:var(--ink);min-height:100vh;line-height:1.6}
-.wrap{max-width:880px;margin:0 auto;padding:44px 20px 36px}
-.hero{text-align:center;padding:14px 0 8px}
-.photo{width:168px;height:168px;object-fit:cover;border-radius:50%;border:5px solid var(--gold);box-shadow:0 0 0 8px rgba(217,169,59,.16),0 18px 40px rgba(0,0,0,.45);background:#fff}
-h1{font-size:46px;line-height:1.25;color:#fff;margin-top:18px}
-.promise{font-size:22px;color:#e8d9ae;margin:10px auto 24px;max-width:640px}
-.cta{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;text-decoration:none;font-size:22px;font-weight:700;padding:15px 34px;border-radius:14px;box-shadow:0 10px 24px rgba(217,169,59,.35);transition:transform .15s,box-shadow .15s}
-.cta:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(217,169,59,.45)}
-.trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:28px 0 6px}
-.trust span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 18px;font-size:18px;color:#e8d9ae}
-section{margin-top:38px}
-h2{font-size:30px;color:var(--gold2);text-align:center;margin-bottom:6px}
-.sub{text-align:center;color:var(--mut);font-size:19px;margin-bottom:20px}
-.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.book{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center;transition:transform .15s,border-color .15s}
-.book:hover{transform:translateY(-3px);border-color:var(--gold2)}
-.book img{width:150px;max-width:80%;border-radius:8px;box-shadow:0 12px 26px rgba(0,0,0,.5)}
-.book h3{font-size:23px;color:#fff;margin:12px 0 4px}
-.book p{color:var(--mut);font-size:17px;margin-bottom:14px}
-.buy{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;text-decoration:none;font-weight:700;font-size:19px;padding:10px 26px;border-radius:11px;transition:transform .15s}
-.buy:hover{transform:translateY(-2px)}
-.soon{display:flex;align-items:center;justify-content:center;min-height:190px;font-size:26px;color:var(--gold2);border:1px dashed var(--line);border-radius:18px;background:var(--card);text-align:center;padding:20px}
-.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.lesson{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 14px;text-align:center;text-decoration:none;color:var(--ink);font-size:20px;font-weight:700;transition:transform .15s,border-color .15s,background .15s}
-.lesson:hover{transform:translateY(-3px);border-color:var(--gold2);background:rgba(217,169,59,.1)}
-.lesson small{display:block;font-weight:400;color:var(--mut);font-size:16px;margin-top:5px}
-.gift{background:linear-gradient(160deg,rgba(217,169,59,.18),rgba(217,169,59,.05));border:1px solid var(--gold);border-radius:20px;padding:28px 24px;text-align:center}
-.gift p{font-size:20px;color:#e8d9ae;max-width:600px;margin:0 auto 18px}
-.channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.btn{display:block;text-align:center;background:#122a55;color:var(--ink);border:1px solid var(--gold);text-decoration:none;font-size:20px;font-weight:700;padding:14px 16px;border-radius:14px;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px);background:#1a3868}
-.btn.main{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1405;border:none}
-footer{margin-top:44px;padding-top:20px;border-top:1px solid rgba(217,169,59,.3);text-align:center;font-size:17px;color:var(--mut)}
-@media(max-width:520px){h1{font-size:34px}.promise{font-size:20px}.photo{width:140px;height:140px}h2{font-size:26px}}
-.lvlpick{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}.lvlpick a{border:1px solid var(--gold);border-radius:999px;padding:9px 22px;color:var(--gold2);text-decoration:none;font-size:20px;font-weight:700;background:var(--card)}.lvlpick a:hover{background:rgba(217,169,59,.15)}section[id]{scroll-margin-top:18px}
-</style>
-</head>
+<title>Aljami : les maths du collège en jouant</title>
+<meta name="description" content="L&#x27;édition française d&#x27;Aljami : des questions tirées des livres « Maths 6e » à « Maths 3e » de la collection Yaqin, en français.">
+<meta property="og:title" content="Aljami : les maths du collège en jouant">
+<meta property="og:description" content="L&#x27;édition française d&#x27;Aljami : des questions tirées des livres « Maths 6e » à « Maths 3e » de la collection Yaqin, en français.">
+<meta property="og:image" content="https://sidougf.github.io/img/feature.jpg">
+<meta name="theme-color" content="#5B21B6">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script>(function(){var E="",q=new URLSearchParams(location.search),U=["utm_source", "utm_medium", "utm_campaign", "utm_content"],keep=[];
+U.forEach(function(k){if(q.get(k))keep.push(k+'='+encodeURIComponent(q.get(k).slice(0,80)))});
+window.yqSend=function(ev,t){if(!E)return;var d={ev:ev,page:(location.pathname.split('/').pop()||'index').slice(0,40),target:(t||'').slice(0,60),
+src:q.get('utm_source')||'',med:q.get('utm_medium')||'',camp:q.get('utm_campaign')||'',content:q.get('utm_content')||'',ref:(document.referrer||'').slice(0,120)};
+try{navigator.sendBeacon(E,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){yqSend('view');
+if(keep.length)document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');
+if(/^(https?:|mailto:|tel:|#)/.test(h)||h.indexOf('.html')<0)return;var p=h.split('#');a.setAttribute('href',p[0]+(p[0].indexOf('?')<0?'?':'&')+keep.join('&')+(p[1]?'#'+p[1]:''))});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-track]');if(a)yqSend('click',a.getAttribute('data-track'))});
+document.addEventListener('submit',function(e){yqSend('submit',(e.target&&e.target.id)||'form')},true)});})();</script></head>
 <body>
-<main class="wrap">
-<header class="hero">
-<img class="photo" src="teacher.jpg" alt="Boussole des Maths" width="168" height="168">
-<h1>Boussole des Maths</h1>
-<p class="promise">Les mathématiques du collège expliquées pas à pas, avec des exemples résolus chaque jour pour progresser et réussir le brevet.</p>
-<a class="cta" href="https://boussoledesmaths.blogspot.com/">Voir les leçons sur le blog</a>
-<div class="trust"><span>Professeur de mathématiques</span><span>Leçons chaque jour</span><span>Exercices corrigés pas à pas</span></div>
-</header>
-<section id="levels"><h2>Choisis ta classe 👇</h2><div class="lvlpick"><a href="#6e">6e</a><a href="#5e">5e</a><a href="#4e">4e</a><a href="#3e">3e</a></div></section>
-<section><h2>Nos livres</h2><p class="sub">Cours, exercices et sujets type brevet, avec corrigés détaillés</p><div class="books"><div class="book"><img src="book-fr-3e.jpg" alt="Maths 3e" loading="lazy"><h3>Maths 3e</h3><p>Cours, exercices et sujets type brevet, corrigés détaillés.</p><a class="buy" href="https://www.amazon.fr/dp/B0HTZQ51VP">Commander sur Amazon</a></div><div class="book"><img src="book-fr-4e.jpg" alt="Maths 4e" loading="lazy"><h3>Maths 4e</h3><p>Leçons courtes et claires, exemples résolus pas à pas.</p><a class="buy" href="https://www.amazon.fr/dp/B0HV2BQMC6">Commander sur Amazon</a></div></div></section>
-<section><h2>Leçons essentielles</h2><p class="sub">Les chapitres qui comptent le plus au collège</p><div class="lessons"><a class="lesson" href="https://boussoledesmaths.blogspot.com/">Fractions<small>addition, multiplication, division</small></a><a class="lesson" href="https://boussoledesmaths.blogspot.com/">Théorème de Pythagore<small>calculer une longueur</small></a><a class="lesson" href="https://boussoledesmaths.blogspot.com/">Nombres relatifs<small>addition et soustraction</small></a><a class="lesson" href="https://boussoledesmaths.blogspot.com/">Pourcentages<small>remises et augmentations</small></a><a class="lesson" href="https://boussoledesmaths.blogspot.com/">Équations<small>résoudre pas à pas</small></a></div></section>
-<section id="6e"><h2>Classe de 6e</h2><p class="sub">Les leçons de 6e arrivent bientôt. Suis la chaîne pour les recevoir dès leur sortie.</p></section>
-<section id="5e"><h2>Classe de 5e</h2><p class="sub">Les leçons de 5e sont disponibles sur nos chaînes. Commence par les leçons essentielles ci-dessus.</p></section>
-<section id="4e"><h2>Classe de 4e</h2><p class="sub">Le livre <a href="https://www.amazon.fr/dp/B0HV2BQMC6">Maths 4e</a> est disponible : leçons, exercices et solutions détaillées.</p></section>
-<section id="3e"><h2>Classe de 3e</h2><p class="sub">Le livre <a href="https://www.amazon.fr/dp/B0HTZQ51VP">Maths 3e</a> est disponible, pour préparer le brevet sereinement.</p></section>
-<section class="gift"><h2>Cadeau gratuit</h2><p>Des exercices corrigés nouveaux chaque jour sur Telegram et le blog, sans rien payer, pour réviser et progresser.</p><a class="cta" href="https://t.me/boussoledesmaths">Recevoir le cadeau sur Telegram</a></section>
-<section><h2>Suivez-nous partout</h2><div class="channels"><a class="btn main" href="https://boussoledesmaths.blogspot.com/">Le blog : leçons et exercices écrits</a><a class="btn" href="https://www.instagram.com/boussoledesmaths">Instagram</a><a class="btn" href="https://t.me/boussoledesmaths">Canal Telegram</a><a class="btn" href="https://www.pinterest.com/boussoledesmaths">Pinterest</a></div></section>
-<footer>Boussole des Maths — Sid Ahmed Gueffaf, professeur de mathématiques</footer>
-</main>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="brand"><img src="img/icon-128.png" alt="">Aljami</div>
+    <h1>Les maths de la 6e à la 3e… en jouant</h1>
+    <p class="lead">L&#x27;édition française d&#x27;Aljami : des questions tirées des livres « Maths 6e » à « Maths 3e » de la collection Yaqin, en français.</p>
+    <div class="btns"><span class="btn soon">Bientôt sur Google Play</span></div>
+  </div>
+  <div class="phones"><img class="eagle" src="img/logo.webp" alt="Aljami"></div>
+</div></header>
+<section><div class="wrap"><h2>4 niveaux · 35 mondes · 239 questions</h2>
+<div class="grid"><div class="card"><h3>6e</h3><p>Maths 6e</p></div><div class="card"><h3>5e</h3><p>Maths 5e</p></div><div class="card"><h3>4e</h3><p>Maths 4e</p></div><div class="card"><h3>3e</h3><p>Maths 3e</p></div></div></div></section>
+<section class="parents"><div class="wrap"><h2>Ce qu&#x27;il contient</h2>
+<ul><li>Une carte d&#x27;aventure : un monde par chapitre du livre, des étapes et un défi à la fin.</li><li>Un indice avant la solution, puis la solution pas à pas.</li><li>Fonctionne sans Internet (quota quotidien) ; la progression reste sur le téléphone, sans compte.</li><li>Aucune publicité, aucun achat, aucune donnée de l&#x27;enfant envoyée.</li></ul>
+<p class="note">Toutes les questions viennent des exercices des livres, avec leurs nombres ; ce qui demande une figure ou un tableau reste dans le livre.</p>
+</div></section>
+<footer><div class="wrap">
+<p>Par Sid Ahmed Gueffaf (قفاف سيد أحمد), auteur de la collection Yaqin.</p>
+<p><a href="privacy.html">Politique de confidentialité</a> · <a href="index.html">Édition algérienne (en arabe)</a></p>
+</div></footer>
+
 </body>
 </html>
