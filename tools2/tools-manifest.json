@@ -1512,66 +1512,6 @@
   "file": "tools/es/progresion-geometrica/index.html"
  },
  {
-  "id": "interest",
-  "kind": "calc",
-  "lang": "ar",
-  "market": "ar",
-  "cat": "algebra",
-  "aud": [
-   "student",
-   "parent"
-  ],
-  "name": "حساب الفائدة البسيطة والمركبة",
-  "q": "حساب الفائدة البسيطة والمركبة",
-  "url": "https://math.getyaquen.com/tools2/tools/ar/faida-basita-murakkaba/",
-  "file": "tools/ar/faida-basita-murakkaba/index.html"
- },
- {
-  "id": "interest",
-  "kind": "calc",
-  "lang": "fr",
-  "market": "fr",
-  "cat": "algebra",
-  "aud": [
-   "student",
-   "parent"
-  ],
-  "name": "Intérêts simples et composés",
-  "q": "Calcul intérêts simples et intérêts composés",
-  "url": "https://math.getyaquen.com/tools2/tools/fr/interets-simples-composes/",
-  "file": "tools/fr/interets-simples-composes/index.html"
- },
- {
-  "id": "interest",
-  "kind": "calc",
-  "lang": "en",
-  "market": "en",
-  "cat": "algebra",
-  "aud": [
-   "student",
-   "parent"
-  ],
-  "name": "Simple and compound interest",
-  "q": "Simple and compound interest calculator",
-  "url": "https://math.getyaquen.com/tools2/tools/en/simple-compound-interest/",
-  "file": "tools/en/simple-compound-interest/index.html"
- },
- {
-  "id": "interest",
-  "kind": "calc",
-  "lang": "es",
-  "market": "es",
-  "cat": "algebra",
-  "aud": [
-   "student",
-   "parent"
-  ],
-  "name": "Interés simple y compuesto",
-  "q": "Calculadora de interés simple y compuesto",
-  "url": "https://math.getyaquen.com/tools2/tools/es/interes-simple-compuesto/",
-  "file": "tools/es/interes-simple-compuesto/index.html"
- },
- {
   "id": "speed",
   "kind": "calc",
   "lang": "ar",
@@ -3330,20 +3270,6 @@
   "q": "Generador de turnos de vigilancia de exámenes",
   "url": "https://math.getyaquen.com/tools2/tools/es/turnos-vigilancia-examenes/",
   "file": "tools/es/turnos-vigilancia-examenes/index.html"
- },
- {
-  "id": "raqmana",
-  "kind": "digit",
-  "lang": "ar",
-  "market": "dz",
-  "cat": "dz",
-  "aud": [
-   "teacher"
-  ],
-  "name": "أداة إدراج ملاحظات الرقمنة (التقديرات)",
-  "q": "إدراج ملاحظات الرقمنة",
-  "url": "https://math.getyaquen.com/tools2/tools/ar/idraj-mulahazat-raqmana/",
-  "file": "tools/ar/idraj-mulahazat-raqmana/index.html"
  },
  {
   "id": "bem-calc",
